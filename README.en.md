@@ -1,15 +1,13 @@
 <div align="center">
 
-<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-ff9ecd?style=flat-square" alt="中文" /></a>
-<a href="https://github.com/Epiphany1024"><img src="https://img.shields.io/badge/English-33333f?style=flat-square" alt="English" /></a>
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/banner-cyber.svg" width="100%" alt="banner" />
 
-<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/banner-anime.svg" width="100%" alt="banner" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=22D3EE&center=true&vCenter=true&width=620&lines=Hello%2C+world.;One+commit+a+day.;Keep+shipping." alt="typing" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=FFB7D5&center=true&vCenter=true&width=620&lines=Slowly+but+surely.;One+small+commit+a+day.;Keep+learning%2C+keep+growing." alt="typing" />
-
-![visitors](https://komarev.com/ghpvc/?username=Epiphany1024&label=visitors&color=ff9ecd&style=flat-square)
-[![Email](https://img.shields.io/badge/gxl2020%40126.com-ff9ecd?style=flat-square&logo=minutemailer&logoColor=white)](mailto:gxl2020@126.com)
-![Status](https://img.shields.io/badge/status-growing%20slowly-a0e7e5?style=flat-square)
+<a href="https://github.com/Epiphany1024"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-5b7fa6?style=flat-square&labelColor=0b1b2e" alt="中文" /></a>
+<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="https://img.shields.io/badge/EN-22d3ee?style=flat-square&labelColor=0b1b2e" alt="English" /></a>
+![visitors](https://komarev.com/ghpvc/?username=Epiphany1024&label=visitors&color=22d3ee&style=flat-square)
+[![Email](https://img.shields.io/badge/gxl2020%40126.com-0b1b2e?style=flat-square&logo=minutemailer&logoColor=22d3ee)](mailto:gxl2020@126.com)
 
 <sub>Hohhot, China · Field service / industrial equipment sourcing · self-taught coding</sub>
 
@@ -17,36 +15,41 @@
 
 ---
 
-## 🎴 Character Card
+## 🖥 whoami
 
-| Field | Value |
-| :-- | :-- |
-| **Name** | 天才小熊猫 (Epiphany1024) |
-| **Class** | By day: industrial equipment sourcing / field service<br>By night: a self-taught code trainee |
-| **Base** | Hohhot, China |
-| **Type** | Slow starter · long-term thinker · commits over streaks |
-| **Gear** | Python · Git · Markdown · AI-assisted tools |
-| **Main quest** | Turn this empty account into a readable growth log |
-| **Weakness** | Short videos eat my evenings (working on it) |
+```bash
+$ whoami
+Epiphany1024 — equipment sourcing by day, code by night
 
-## 🌸 Skill Tree
+$ cat status.txt
+[learning]  Python / Git / LeetCode
+[building]  my LeetCode solutions repo
+[offline]   asleep the moment I hit the pillow
 
-| Skill | Level | Note |
+$ uptime
+online · occasionally slacking · zero downtime so far
+```
+
+## 🎮 Character Sheet
+
+| Stat | Level | Note |
 | :-- | :-- | :-- |
-| Algorithms · LeetCode | ▰▰▰▱▱ | Organizing my solutions repo |
-| Python basics | ▰▰▱▱▱ | Syntax + small scripts |
-| Git / GitHub | ▰▱▱▱▱ | Just started, learning conventions |
-| Breaking work into steps | ▰▰▰▰▱ | Learned on the job — counts as a perk |
+| STR | ▰▰▰▰▱ | Trained by hauling equipment |
+| INT | ▰▰▰▱▱ | Still loading |
+| DEX | ▰▰▱▱▱ | Hands average, brain arrives first |
+| CON | ▰▰▰▰▱ | Slow, never stopped |
+| CHA | ▰▱▱▱▱ | Dies in daylight (｡•́︿•̀｡) |
 
-> Levels are self-assessed, no padding (๑•̀ㅂ•́)و✧
+> No max level. Just one point a day.
 
-## 📜 Current Quests
+## 🏆 Achievements
 
-- [x] Build a profile worth looking at (this page)
-- [ ] Finish organizing the LeetCode repo by difficulty
-- [ ] Write my first genuinely useful Python tool
-- [ ] Turn `Epiphany.github.io` into a personal site
-- [ ] 30 days, one commit a day
+- [x] Build a profile worth looking at
+- [x] Make my first Git commit
+- [ ] First 100 commits
+- [ ] First tool I actually use
+- [ ] First star from a stranger
+- [ ] 30 days without breaking the streak
 
 ## 🗂 Repositories
 
@@ -56,42 +59,42 @@
 | [Epiphany.github.io](https://github.com/Epiphany1024/Epiphany.github.io) | Personal page (GitHub Pages) |
 | [Epiphany1024](https://github.com/Epiphany1024/Epiphany1024) | The page you're reading |
 
-## 📊 A Little Data
+## 📊 Data Panel
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Epiphany1024&show_icons=true&hide_border=true&theme=radical&card_width=340" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Epiphany1024&layout=compact&hide_border=true&theme=radical" alt="top langs" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Epiphany1024&show_icons=true&hide_border=true&theme=tokyonight&card_width=340" alt="stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Epiphany1024&layout=compact&hide_border=true&theme=tokyonight" alt="top langs" />
 
-<img src="https://streak-stats.demolab.com?user=Epiphany1024&theme=radical&hide_border=true&card_width=560" alt="streak" />
+<img src="https://streak-stats.demolab.com?user=Epiphany1024&theme=tokyonight&hide_border=true&card_width=560" alt="streak" />
 
 </div>
 
-## 💬 Today's Line
+## 💬 Lines I Live By
 
 <div align="center">
 
-> "Slow is smooth, smooth is fast."
+> "Make it run, then make it right."
 >
-> "One commit a day beats a hundred in one night."
+> "Skip today, and tomorrow gets heavier."
 
 </div>
 
-## 💌 Find Me
+## 📮 Contact
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-gxl2020%40126.com-ff9ecd?style=for-the-badge&logo=minutemailer&logoColor=white)](mailto:gxl2020@126.com)
-[![GitHub](https://img.shields.io/badge/Epiphany1024-33333f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Epiphany1024)
-[![Issue](https://img.shields.io/badge/Say%20hi-Issues-a0e7e5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Epiphany1024/Epiphany1024/issues)
+[![Email](https://img.shields.io/badge/Email-gxl2020%40126.com-22d3ee?style=for-the-badge&labelColor=0b1b2e&logo=minutemailer&logoColor=22d3ee)](mailto:gxl2020@126.com)
+[![GitHub](https://img.shields.io/badge/Epiphany1024-0b1b2e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Epiphany1024)
+[![Issue](https://img.shields.io/badge/Say%20hi-Issues-5b7fa6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Epiphany1024/Epiphany1024/issues)
 
 </div>
 
-## 🥚 Hidden Stuff
+## 🥚 Easter Eggs
 
-- 🌸 The petals in the banner really fall — stare for five seconds and you'll catch one
-- 🐼 The panda from v1 is still on standby in `assets/banner.svg`
-- 🍬 Drop anything in [Issues](https://github.com/Epiphany1024/Epiphany1024/issues), I'll reply
-- 🌙 The glow around the moon breathes — refresh if you don't believe it
+- 🌌 A shooting star crosses the banner now and then — patience required
+- 🐼 The panda banner from v1 is retired in `assets/banner.svg`
+- 🍬 Drop anything in [Issues](https://github.com/Epiphany1024/Epiphany1024/issues), I reply
+- 🎧 When it's too much, close the laptop and come back tomorrow
 
-<div align="center"><sub>✧･ﾟ one step a day ･ﾟ✧</sub></div>
+<div align="center"><sub>✧･ﾟ keep shipping ･ﾟ✧</sub></div>
