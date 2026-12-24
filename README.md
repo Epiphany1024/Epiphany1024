@@ -67,6 +67,12 @@ $ uptime
 
 </div>
 
+## 🔘 按钮实验室
+
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/buttons.svg" width="100%" alt="button lab" />
+
+> 照着 [emilkowalski/skills](https://github.com/emilkowalski/skills) 的《UI Cheatsheet》做的：实边框换成柔和阴影、缓动只走 ease-out、按下缩到 0.97、数字用等宽、大标题收紧字距。
+
 ## 📜 年表
 
 | 时间 | 发生了什么 |
@@ -150,6 +156,7 @@ $ uptime
 - 🌌 banner 里偶尔会划过一颗流星，等它出现需要一点耐心
 - 📊 数据面板里雷达图会呼吸，曲线上的 2026 节点在跳
 - 📡 实时数据条上那排频谱会一直动，是真的在「跳」
+- 🔘 按钮实验室里的分段控件会自己切换，开关会自己拨，toast 会自己蹦出来
 - 🐼 第一版的熊猫 banner 没删，躺在 `assets/banner.svg` 里退役
 - 🍬 在 [Issues](https://github.com/Epiphany1024/Epiphany1024/issues) 说句话，我会认真回
 
