@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://aka.doubaocdn.com/s/nqVlUds5gY" width="100%" alt="field by day, code by night" />
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/day-night.jpg" width="100%" alt="field by day, code by night" />
 
 <a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/%E2%98%80%EF%B8%8F-Light-f4f7fb?style=for-the-badge&labelColor=0b1b2e" alt="Light" /></a>
 <a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/%F0%9F%8C%99-Dark-0b1b2e?style=for-the-badge&labelColor=22d3ee" alt="Dark" /></a>
@@ -161,7 +161,7 @@ Stuck? Ask in [Issues](https://github.com/Epiphany1024/Epiphany1024/issues). Hin
 ## 🥚 Easter Eggs
 
 - 🌌 A shooting star crosses the banner now and then — patience required
-- 🌗 The panda's notebook in the top image is blank, because generated text always comes out crooked
+- 🌗 The top image now lives in `assets/day-night.jpg`; no more dead external link
 - 📊 The radar breathes and the 2026 node keeps pulsing
 - 📡 The spectrum bars on the live header never stop moving
 - 🔘 In the button lab the segmented control switches itself, the toggle flips, and the toast pops up
