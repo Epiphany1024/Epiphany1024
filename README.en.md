@@ -165,19 +165,28 @@
 | [Epiphany.github.io](https://github.com/Epiphany1024/Epiphany.github.io) | Personal page (GitHub Pages) |
 | [Epiphany1024](https://github.com/Epiphany1024/Epiphany1024) | The page you're reading |
 
-## 🔭 Showcase
+## 🌾 Stardew Save
 
-<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/showcase-astroterm.svg" width="100%" alt="astroterm" />
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/stardew-save.svg" width="100%" alt="stardew save" />
 
-**astroterm** is a real star map that runs in your terminal — pure C, drawing stars, planets and constellations with plain characters, moon phases included.
+Farming by day, mining by night. That is the loop in Stardew Valley, and roughly my loop too: field work in daylight, code after dark.
 
-Not my repo. It's the source I've been picking apart lately, for three things:
+**Quest Board · Spring, Day 3**
 
-- how spherical coordinates get flattened into a character grid
-- how it holds dozens of frames per second in pure text
-- how a CLI should write `--help` and tab completion
+| Quest | Type | Progress |
+| :-- | :-- | :-- |
+| Reach my first 100 commits | Main | ▰▰▱▱▱ in progress |
+| Solve 50 LeetCode problems | Side | ▰▱▱▱▱ just started |
+| Write 30 minutes a day | Daily | ▰▰▰▱▱ day 3 |
+| Get a star from a stranger | Secret | locked |
 
-<p align="right"><a href="https://github.com/da-luce/astroterm"><img src="https://img.shields.io/badge/Open%20the%20repo-5b7fa6?style=for-the-badge&labelColor=0b1b2e&logo=github&logoColor=7fe3ff" alt="open repo" /></a></p>
+- Three plots of land = my three repos; nothing planted for 19 months, freshly tilled now
+- Stamina: full in the morning, coffee after 11pm
+- Hearts: 6/10 for the code, 4/10 for myself
+
+> Fun fact: this game was essentially built by one person (ConcernedApe) over four and a half years, art and music included. When I get stuck in someone else's code, I think about that: slow is fine, quitting is not.
+
+<p align="right"><a href="https://www.stardewvalley.net/"><img src="https://img.shields.io/badge/Visit%20Stardew%20Valley-5b7fa6?style=for-the-badge&labelColor=0b1b2e&logo=steam&logoColor=7fe3ff" alt="stardew" /></a></p>
 
 ## 💬 Lines I Live By
 
