@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="232" viewBox="0 0 900 232" role="img">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070E17"/><stop offset=".6" stop-color="#0A1826"/><stop offset="1" stop-color="#0B2133"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#08131F"/><stop offset="1" stop-color="#0D2A3F"/></linearGradient>
+<linearGradient id="moon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EAF6FF"/><stop offset="1" stop-color="#8FC7EA"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#22D3EE" stop-opacity=".28"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="900" height="232" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="900" height="232" fill="url(#bg)"/>
+<ellipse cx="120" cy="30" rx="300" ry="150" fill="url(#glow)"/>
+<rect x="18" y="18" width="330" height="196" rx="14" fill="url(#sky)" stroke="#16405A" stroke-width="1.2"/>
+<circle cx="128.4" cy="54.5" r="1.5" fill="#7FE3FF" opacity="0.28"/>
+<circle cx="57.2" cy="130.6" r="1.2" fill="#EAF6FF" opacity="0.40"/>
+<circle cx="157.6" cy="70.4" r="1.2" fill="#7FE3FF" opacity="0.55"/>
+<circle cx="66.4" cy="67.3" r="1.5" fill="#EAF6FF" opacity="0.66"/>
+<circle cx="209.5" cy="36.7" r="0.8" fill="#7FE3FF" opacity="0.28"/>
+<circle cx="117.8" cy="53.4" r="0.7" fill="#EAF6FF" opacity="0.65"/>
+<circle cx="239.4" cy="46.1" r="1.2" fill="#EAF6FF" opacity="0.70"/>
+<circle cx="197.8" cy="39.1" r="0.7" fill="#EAF6FF" opacity="0.68"/>
+<circle cx="192.8" cy="164.8" r="1.0" fill="#EAF6FF" opacity="0.66"/>
+<circle cx="120.9" cy="167.8" r="1.5" fill="#EAF6FF" opacity="0.80"/>
+<circle cx="121.1" cy="115.1" r="0.9" fill="#EAF6FF" opacity="0.76"/>
+<circle cx="331.9" cy="48.8" r="1.0" fill="#EAF6FF" opacity="0.37"/>
+<circle cx="317.3" cy="102.2" r="1.5" fill="#EAF6FF" opacity="0.30"/>
+<circle cx="272.6" cy="172.0" r="0.9" fill="#EAF6FF" opacity="0.74"/>
+<circle cx="207.8" cy="108.3" r="0.7" fill="#EAF6FF" opacity="0.91"/>
+<circle cx="233.9" cy="38.7" r="1.5" fill="#EAF6FF" opacity="0.47"/>
+<circle cx="239.2" cy="106.4" r="1.5" fill="#EAF6FF" opacity="0.52"/>
+<circle cx="35.0" cy="109.3" r="0.8" fill="#EAF6FF" opacity="0.68"/>
+<circle cx="95.6" cy="78.6" r="1.5" fill="#EAF6FF" opacity="0.42"/>
+<circle cx="298.1" cy="42.2" r="1.0" fill="#EAF6FF" opacity="0.53"/>
+<circle cx="70.4" cy="103.8" r="1.2" fill="#EAF6FF" opacity="0.44"/>
+<circle cx="139.2" cy="183.6" r="0.8" fill="#EAF6FF" opacity="0.36"/>
+<circle cx="99.9" cy="69.1" r="1.0" fill="#EAF6FF" opacity="0.83"/>
+<circle cx="115.4" cy="53.6" r="1.2" fill="#EAF6FF" opacity="0.51"/>
+<circle cx="323.5" cy="149.5" r="1.2" fill="#EAF6FF" opacity="0.92"/>
+<circle cx="257.3" cy="108.4" r="1.5" fill="#EAF6FF" opacity="0.81"/>
+<circle cx="151.7" cy="46.2" r="1.5" fill="#EAF6FF" opacity="0.53"/>
+<circle cx="333.2" cy="105.6" r="0.7" fill="#EAF6FF" opacity="0.49"/>
+<circle cx="28.1" cy="54.6" r="0.7" fill="#EAF6FF" opacity="0.91"/>
+<circle cx="49.8" cy="64.6" r="1.0" fill="#EAF6FF" opacity="0.35"/>
+<circle cx="135.7" cy="92.1" r="0.7" fill="#EAF6FF" opacity="0.33"/>
+<circle cx="331.1" cy="112.5" r="0.9" fill="#EAF6FF" opacity="0.31"/>
+<circle cx="134.2" cy="74.6" r="1.5" fill="#EAF6FF" opacity="0.36"/>
+<circle cx="322.8" cy="121.0" r="0.8" fill="#7FE3FF" opacity="0.73"/>
+<circle cx="263.0" cy="80.5" r="1.5" fill="#EAF6FF" opacity="0.85"/>
+<circle cx="108.9" cy="92.5" r="0.8" fill="#EAF6FF" opacity="0.50"/>
+<circle cx="195.9" cy="116.5" r="1.5" fill="#7FE3FF" opacity="0.41"/>
+<circle cx="333.3" cy="178.1" r="0.8" fill="#EAF6FF" opacity="0.82"/>
+<circle cx="98.3" cy="119.1" r="0.9" fill="#7FE3FF" opacity="0.76"/>
+<circle cx="272.9" cy="111.1" r="0.8" fill="#7FE3FF" opacity="0.73"/>
+<circle cx="166.6" cy="192.9" r="0.9" fill="#EAF6FF" opacity="0.92"/>
+<circle cx="96.3" cy="67.9" r="0.8" fill="#EAF6FF" opacity="0.49"/>
+<circle cx="333.4" cy="135.4" r="0.7" fill="#EAF6FF" opacity="0.59"/>
+<circle cx="275.9" cy="42.9" r="1.5" fill="#EAF6FF" opacity="0.33"/>
+<circle cx="248.6" cy="63.1" r="0.8" fill="#EAF6FF" opacity="0.55"/>
+<circle cx="54.9" cy="194.5" r="1.5" fill="#EAF6FF" opacity="0.53"/>
+<circle cx="321.5" cy="155.6" r="0.8" fill="#EAF6FF" opacity="0.95"/>
+<circle cx="211.2" cy="109.9" r="1.5" fill="#7FE3FF" opacity="0.35"/>
+<circle cx="331.9" cy="143.7" r="0.9" fill="#EAF6FF" opacity="0.36"/>
+<circle cx="34.6" cy="168.7" r="1.5" fill="#EAF6FF" opacity="0.70"/>
+<circle cx="317.4" cy="104.4" r="0.8" fill="#EAF6FF" opacity="0.83"/>
+<circle cx="106.1" cy="79.6" r="0.8" fill="#EAF6FF" opacity="0.78"/>
+<polyline points="96,74 128,96 112,130 150,146 186,124 206,92" fill="none" stroke="#22D3EE" stroke-width="1.3" opacity=".55"/>
+<circle cx="96" cy="74" r="2.6" fill="#EAF6FF"/>
+<circle cx="96" cy="74" r="6" fill="none" stroke="#22D3EE" stroke-width=".9" opacity=".5"><animate attributeName="r" values="4;9;4" dur="3.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".55;0;.55" dur="3.4s" repeatCount="indefinite"/></circle>
+<circle cx="128" cy="96" r="2.6" fill="#EAF6FF"/>
+<circle cx="112" cy="130" r="2.6" fill="#EAF6FF"/>
+<circle cx="150" cy="146" r="2.6" fill="#EAF6FF"/>
+<circle cx="150" cy="146" r="6" fill="none" stroke="#22D3EE" stroke-width=".9" opacity=".5"><animate attributeName="r" values="4;9;4" dur="3.4s" repeatCount="indefinite" begin="-1.8s"/><animate attributeName="opacity" values=".55;0;.55" dur="3.4s" repeatCount="indefinite" begin="-1.8s"/></circle>
+<circle cx="186" cy="124" r="2.6" fill="#EAF6FF"/>
+<circle cx="206" cy="92" r="2.6" fill="#EAF6FF"/>
+<circle cx="206" cy="92" r="6" fill="none" stroke="#22D3EE" stroke-width=".9" opacity=".5"><animate attributeName="r" values="4;9;4" dur="3.4s" repeatCount="indefinite" begin="-3.0s"/><animate attributeName="opacity" values=".55;0;.55" dur="3.4s" repeatCount="indefinite" begin="-3.0s"/></circle>
+<path d="M292 46 a20 20 0 1 0 14 34 a16 16 0 1 1 -14 -34 z" fill="url(#moon)" opacity=".95"/>
+<circle cx="300" cy="60" r="1.6" fill="#0B2133" opacity=".25"/>
+<line x1="40" y1="204" x2="40" y2="209" stroke="#2C5876" stroke-width="1"/>
+<line x1="96" y1="204" x2="96" y2="209" stroke="#2C5876" stroke-width="1"/>
+<line x1="152" y1="204" x2="152" y2="209" stroke="#2C5876" stroke-width="1"/>
+<line x1="208" y1="204" x2="208" y2="209" stroke="#2C5876" stroke-width="1"/>
+<line x1="264" y1="204" x2="264" y2="209" stroke="#2C5876" stroke-width="1"/>
+<line x1="320" y1="204" x2="320" y2="209" stroke="#2C5876" stroke-width="1"/>
+</g>
+<text x="380" y="62" font-family="'Fira Code','SF Mono',ui-monospace,Menlo,Consolas,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',monospace" font-size="11.5" fill="#5B7FA6" letter-spacing="2.4">项目展示 / SHOWCASE  01</text>
+<text x="380" y="106" font-family="'Fira Code','SF Mono',ui-monospace,Menlo,Consolas,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',monospace" font-size="31" font-weight="700" fill="#EAF6FF">astroterm</text>
+<text x="380" y="132" font-family="'Fira Code','SF Mono',ui-monospace,Menlo,Consolas,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',monospace" font-size="13.5" fill="#A8C8DE">终端里的星空：一个用 C 写的 ASCII 星图</text>
+<rect x="380" y="148" width="24" height="24" rx="12" fill="#0E2A3D" stroke="#22D3EE" stroke-opacity=".45"/>
+<text x="392" y="164.5" text-anchor="middle" font-family="'Fira Code','SF Mono',ui-monospace,Menlo,Consolas,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',monospace" font-size="11.5" fill="#22D3EE">C</text>
+<rect x="411.6" y="148" width="70" height="24" rx="12" fill="#0E2A3D" stroke="#7FE3FF" stroke-opacity=".45"/>
+<text x="447" y="164.5" text-anchor="middle" font-family="'Fira Code','SF Mono',ui-monospace,Menlo,Consolas,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',monospace" font-size="11.5" fill="#7FE3FF">实时星图</text>
+<rect x="489.6" y="148" width="43" height="24" rx="12" fill="#0E2A3D" stroke="#7FE3FF" stroke-opacity=".45"/>
+<text x="511" y="164.5" text-anchor="middle" font-family="'Fira Code','SF Mono',ui-monospace,Menlo,Consolas,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',monospace" font-size="11.5" fill="#7FE3FF">月相</text>
+<rect x="540.6" y="148" width="39" height="24" rx="12" fill="#0E2A3D" stroke="#34D399" stroke-opacity=".45"/>
+<text x="560" y="164.5" text-anchor="middle" font-family="'Fira Code','SF Mono',ui-monospace,Menlo,Consolas,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',monospace" font-size="11.5" fill="#34D399">MIT</text>
+<text x="380" y="200" font-family="'Fira Code','SF Mono',ui-monospace,Menlo,Consolas,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',monospace" font-size="12.5" fill="#22D3EE">github.com/da-luce/astroterm</text>
+<text x="874" y="200" text-anchor="end" font-family="'Fira Code','SF Mono',ui-monospace,Menlo,Consolas,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',monospace" font-size="11" fill="#3E6480">star map in your terminal</text>
+<rect x=".75" y=".75" width="898.5" height="230.5" rx="17.5" fill="none" stroke="#16405A" stroke-width="1.5"/>
+</svg>
