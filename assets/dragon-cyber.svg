@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280">
+<defs>
+<linearGradient id="body" gradientUnits="userSpaceOnUse" x1="-210" y1="0" x2="320" y2="0">
+<stop offset="0" stop-color="#7C3AED"/><stop offset=".55" stop-color="#F472B6"/><stop offset="1" stop-color="#22D3EE"/>
+</linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#05070E"/><stop offset=".55" stop-color="#080D1A"/><stop offset="1" stop-color="#0B1120"/>
+</linearGradient>
+<linearGradient id="skull" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1E3358"/><stop offset="1" stop-color="#0E1A2E"/>
+</linearGradient>
+<radialGradient id="halo" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="#22D3EE" stop-opacity=".13"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+</radialGradient>
+<filter id="neon" x="-20%" y="-70%" width="140%" height="240%">
+<feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<clipPath id="cp"><rect x="2" y="2" width="896" height="276" rx="14"/></clipPath>
+</defs>
+
+<rect width="900" height="280" rx="16" fill="url(#sky)"/>
+<rect x="1" y="1" width="898" height="278" rx="15.5" fill="none" stroke="#1E2A44" stroke-width="1.4"/>
+
+<g clip-path="url(#cp)">
+  <g fill="#8FE9FF">
+    <circle cx="64" cy="30" r="1.2" opacity=".3"/><circle cx="148" cy="66" r="1" opacity=".2"/>
+    <circle cx="232" cy="26" r="1.4" opacity=".34"/><circle cx="318" cy="58" r="1" opacity=".18"/>
+    <circle cx="402" cy="22" r="1.2" opacity=".28"/><circle cx="470" cy="72" r="1" opacity=".2"/>
+    <circle cx="556" cy="34" r="1.3" opacity=".3"/><circle cx="642" cy="64" r="1" opacity=".18"/>
+    <circle cx="726" cy="28" r="1.2" opacity=".26"/><circle cx="808" cy="58" r="1.4" opacity=".32"/>
+    <circle cx="866" cy="112" r="1" opacity=".2"/><circle cx="90" cy="238" r="1.2" opacity=".24"/>
+    <circle cx="330" cy="246" r="1" opacity=".2"/><circle cx="700" cy="240" r="1.2" opacity=".22"/>
+  </g>
+  <ellipse cx="450" cy="150" rx="420" ry="110" fill="url(#halo)"/>
+
+  <g fill="#22D3EE">
+    <g opacity=".9"><animateTransform attributeName="transform" type="translate" values="-16,0;16,0;-16,0" dur="34s" repeatCount="indefinite"/>
+      <ellipse cx="120" cy="46" rx="66" ry="19" opacity=".07"/><ellipse cx="98" cy="40" rx="42" ry="15" opacity=".06"/><ellipse cx="146" cy="36" rx="30" ry="13" opacity=".05"/>
+      <path d="M62 42 Q120 30 178 40" fill="none" stroke="#22D3EE" stroke-width=".7" stroke-opacity=".16"/>
+    </g>
+    <g opacity=".85"><animateTransform attributeName="transform" type="translate" values="12,0;-12,0;12,0" dur="29s" repeatCount="indefinite"/>
+      <ellipse cx="770" cy="52" rx="72" ry="20" opacity=".07"/><ellipse cx="742" cy="44" rx="44" ry="16" opacity=".06"/><ellipse cx="800" cy="40" rx="32" ry="14" opacity=".05"/>
+      <path d="M706 48 Q770 34 836 44" fill="none" stroke="#22D3EE" stroke-width=".7" stroke-opacity=".16"/>
+    </g>
+    <g opacity=".8"><animateTransform attributeName="transform" type="translate" values="-12,0;12,0;-12,0" dur="38s" repeatCount="indefinite"/>
+      <ellipse cx="600" cy="248" rx="70" ry="18" opacity=".05"/><ellipse cx="566" cy="242" rx="40" ry="14" opacity=".055"/><ellipse cx="640" cy="240" rx="28" ry="12" opacity=".045"/>
+    </g>
+    <g opacity=".75"><animateTransform attributeName="transform" type="translate" values="10,0;-10,0;10,0" dur="42s" repeatCount="indefinite"/>
+      <ellipse cx="228" cy="242" rx="62" ry="17" opacity=".045"/><ellipse cx="198" cy="236" rx="36" ry="13" opacity=".05"/>
+    </g>
+  </g>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="-700,0;1500,0;1500,0;-700,0" keyTimes="0;.46;.54;1" dur="17s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,-8;0,8;0,-8" dur="9s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+      <g>
+        <animateTransform attributeName="transform" type="scale" values="1,1;1,1;-1,1;-1,1;1,1" keyTimes="0;.47;.48;.99;1" dur="17s" repeatCount="indefinite"/>
+        <g transform="translate(0,150)">
+          <path d="M-214 0 L-194 -9.5 L-194 9.5 Z" fill="#7C3AED" opacity=".95"/><path filter="url(#neon)" fill="none" stroke="url(#body)" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"
+            d="M-210 0 L-190 10 L-170 20 L-150 27 L-130 32 L-110 34 L-90 32 L-70 28 L-50 20 L-30 11 L-10 1 L10 -10 L30 -19 L50 -27 L70 -32 L90 -34 L110 -33 L130 -28 L150 -21 L170 -12 L190 -1 L206 7">
+            <animate attributeName="d" dur="4.8s" repeatCount="indefinite" calcMode="spline"
+              keyTimes="0;.25;.5;.75;1" keySplines=".42 0 .58 1;.42 0 .58 1;.42 0 .58 1;.42 0 .58 1"
+              values="M-210 0 L-190 10 L-170 20 L-150 27 L-130 32 L-110 34 L-90 32 L-70 28 L-50 20 L-30 11 L-10 1 L10 -10 L30 -19 L50 -27 L70 -32 L90 -34 L110 -33 L130 -28 L150 -21 L170 -12 L190 -1 L206 7; M-210 0 L-190 7 L-170 14 L-150 19 L-130 22 L-110 24 L-90 22 L-70 20 L-50 14 L-30 8 L-10 1 L10 -7 L30 -13 L50 -19 L70 -22 L90 -24 L110 -23 L130 -20 L150 -15 L170 -8 L190 -1 L206 7; M-210 0 L-190 -9 L-170 -18 L-150 -25 L-130 -30 L-110 -32 L-90 -30 L-70 -26 L-50 -19 L-30 -10 L-10 -1 L10 9 L30 18 L50 25 L70 30 L90 32 L110 31 L130 26 L150 19 L170 11 L190 1 L206 7; M-210 0 L-190 7 L-170 14 L-150 19 L-130 22 L-110 24 L-90 22 L-70 20 L-50 14 L-30 8 L-10 1 L10 -7 L30 -13 L50 -19 L70 -22 L90 -24 L110 -23 L130 -20 L150 -15 L170 -8 L190 -1 L206 7; M-210 0 L-190 10 L-170 20 L-150 27 L-130 32 L-110 34 L-90 32 L-70 28 L-50 20 L-30 11 L-10 1 L10 -10 L30 -19 L50 -27 L70 -32 L90 -34 L110 -33 L130 -28 L150 -21 L170 -12 L190 -1 L206 7"/>
+          </path>
+
+          <g transform="translate(204,6) scale(1.02)">
+            <path d="M-30 -8 Q-56 -26 -74 -10" fill="none" stroke="#F472B6" stroke-width="2.4" stroke-linecap="round" opacity=".32"/><path d="M-28 10 Q-54 26 -72 10" fill="none" stroke="#F472B6" stroke-width="2.4" stroke-linecap="round" opacity=".26"/><circle cx="-14" cy="-6" r="9.6" fill="#22D3EE"/>
+            <circle cx="0" cy="-10" r="9.5" fill="#1FC8E4"/>
+            <path d="M2 -20 L-10 -42 L12 -26 Z" fill="#22D3EE"/>
+            <path d="M20 -22 L18 -44 L36 -26 Z" fill="#0891B2"/>
+            <path d="M-8 -19 L14 -25 L46 -19 L76 -13 L94 -6 L76 -2 L46 2 L12 0 L-10 -2 Z" fill="url(#skull)" stroke="#22D3EE" stroke-width="2"/>
+            <path d="M-4 4 L40 6 L84 4 L94 9 L70 17 L32 19 L-6 11 Z" fill="#12203A" stroke="#F472B6" stroke-width="1.8"/>
+            <path d="M86 -7 L93 -3 L84 0 Z" fill="#E6F1FF" opacity=".95"/>
+            <path d="M66 -2 l2 6 l3.4 -5.4 Z" fill="#E6F1FF" opacity=".8"/>
+            <path d="M48 0 l2 6 l3.4 -5.6 Z" fill="#E6F1FF" opacity=".7"/>
+            <circle cx="34" cy="-12" r="7" fill="#22D3EE" opacity=".18"/>
+            <path d="M28 -15 L46 -11 L34 -5 Z" fill="#E6F1FF"/>
+            <path d="M26 -20 L48 -15" fill="none" stroke="#F472B6" stroke-width="2" stroke-linecap="round"/>
+            <path d="M62 -22 l5 -8 l-2 8 l6 -5" fill="none" stroke="#22D3EE" stroke-width="1.2" opacity=".6"/><path d="M4 -6 L22 -3 L34 -5" fill="none" stroke="#22D3EE" stroke-width="1" opacity=".55"/>
+            <circle cx="22" cy="-3" r="1.6" fill="#A3E635"/>
+            <circle cx="92" cy="-7" r="1.5" fill="#F472B6"/>
+            <path d="M96 -6 l11 -6 l-3 6 l11 -4" fill="none" stroke="#F472B6" stroke-width="1.5" stroke-linecap="round" opacity=".85"/>
+            <path d="M88 9 l11 6 l-3 -6 l11 4" fill="none" stroke="#F472B6" stroke-width="1.5" stroke-linecap="round" opacity=".55"/>
+          </g>
+
+          <g font-family="ui-monospace,Menlo,monospace" font-size="11">
+            <text x="-238" y="-14" fill="#A78BFA" opacity=".8">{</text>
+            <text x="-262" y="10" fill="#22D3EE" opacity=".6">&gt;</text>
+            <text x="-286" y="-6" fill="#A3E635" opacity=".55">1</text>
+            <text x="-308" y="14" fill="#F472B6" opacity=".45">;</text>
+            <text x="-330" y="-8" fill="#FBBF24" opacity=".35">#</text>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <text x="24" y="265" font-family="ui-monospace,Menlo,monospace" font-size="10" letter-spacing="1.5" fill="#7C8CA8" opacity=".8">// CODEDRAGON.EXE</text>
+  <text x="876" y="265" text-anchor="end" font-family="ui-monospace,Menlo,monospace" font-size="10" letter-spacing="1.3" fill="#7C8CA8" opacity=".6">SWIMMING IN THE CLOUDS &#183; 云间穿梭中</text>
+  <path d="M10 30 L10 10 L30 10 M870 10 L890 10 L890 30 M10 250 L10 270 L30 270 M870 270 L890 270 L890 250" fill="none" stroke="#F472B6" stroke-width="1.5" opacity=".5"/>
+</g>
+</svg>
