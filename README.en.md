@@ -1,111 +1,104 @@
+### 👋 Hi there
+
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/day-night.jpg" width="100%" alt="Field service by day, code at night" />
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=7000&pause=3000&color=22D3EE&center=true&vCenter=true&width=620&height=60&lines=%3C%2F%3E;field%20service%20by%20day%2C%20code%20at%20night;slow%20is%20fine%2C%20just%20don%27t%20go%20offline)](https://github.com/Epiphany1024)
 
-<a href="https://github.com/Epiphany1024/Epiphany1024"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/zh-cyber.svg" width="38" alt="中文" /></a>
-<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/en-cyber.svg" width="38" alt="English" /></a>
-<a href="https://github.com/settings/appearance"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/sun-cyber.svg" width="38" alt="light" /></a>
-<a href="https://github.com/settings/appearance"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/moon-cyber.svg" width="38" alt="dark" /></a>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/banner-cyber2.svg" width="100%" alt="PANDA.OS" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=22D3EE&center=true&vCenter=true&width=620&height=90&lines=%3C%2F%3E;%7B%20Epiphany1024%20%7D;Java%20%C2%B7%20Python%20%C2%B7%20LeetCode;printf(%22keep%20shipping%22);" alt="typing" />
-
-![visitors](https://komarev.com/ghpvc/?username=Epiphany1024&label=visitors&color=0891b2&style=flat-square)
-[![Email](https://img.shields.io/badge/gxl2020%40126.com-0B1120?style=flat-square&logo=minutemailer&logoColor=22D3EE)](mailto:gxl2020@126.com)
-
-<sub>Inner Mongolia, China · PANDA.OS v3.0 · Field service / industrial equipment · learning to code</sub>
+<img src="./assets/divider-cyber.svg" width="100%">
 
 </div>
 
----
+<img align='right' src="./assets/day-night.jpg" width="420" />
 
-> 🌃 **Boot notice**: this page just went cyberpunk. Field work by day, code at night — my schedule was always Night City anyway, except I have no cyberware, only coffee.
+I'm not a programmer — at least not on my business card. By day I'm on industrial equipment sites in Inner Mongolia: hard hat, tape measure, quotations. By night I open the laptop and write Java, grind LeetCode, and keep editing this page.
 
-## 🖥 whoami
+Thirty, junior-college diploma, a major that has nothing to do with computers. The first time code felt interesting was when I realised I could hand a repetitive spreadsheet job to a loop — that "I can actually direct a machine" feeling beats any tutorial.
 
-<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/board-cyber-en.svg" width="100%" alt="whoami terminal" />
+Xunzi wrote: **a gentleman is not born different; he is good at making use of tools.** My reading is plain: whether you're clever is one thing, whether you actually put the tools to work is the dividing line. So what I do now is simple — take the clumsy manual ways on site, and replace them one by one with code.
 
-<p align="right"><a href="https://github.com/Epiphany1024?tab=repositories"><img src="https://img.shields.io/badge/all%20repos-0891B2?style=for-the-badge&labelColor=0B1120&logo=github&logoColor=22D3EE" alt="all repos" /></a></p>
+This page is my practice ground. It isn't finished, and it keeps changing.
 
-## 🧬 Specs
+### 🤗 Welcome
 
-| Module | Power | Note |
-| :-- | :-- | :-- |
-| STR | ▰▰▰▰▱ | built by hauling equipment |
-| INT | ▰▰▰▱▱ | drivers still loading |
-| DEX | ▰▰▱▱▱ | hands are average, brain arrives first |
-| CON | ▰▰▰▰▱ | slow, never shuts down |
-| CHA | ▰▱▱▱▱ | dies in daylight (｡•́︿•̀｡) |
+>[![](https://img.shields.io/github/stars/Epiphany1024/Epiphany1024?color=22d3ee&logo=github)](https://github.com/Epiphany1024/Epiphany1024)
+[![](https://img.shields.io/github/followers/Epiphany1024?color=f472b6&logo=github)](https://github.com/Epiphany1024?tab=followers)
+[![](https://img.shields.io/badge/LeetCode-solutions-ffa116?logo=leetcode&logoColor=white)](https://github.com/Epiphany1024/LeetCode)
+[![](https://img.shields.io/badge/Email-gxl2020%40126.com-0b1120?logo=minutemailer&logoColor=22d3ee)](mailto:gxl2020@126.com)
+![visitors](https://komarev.com/ghpvc/?username=Epiphany1024&label=visitors&color=0891b2&style=flat)
 
-## 🧰 Gear slots
+### 🖥 whoami
 
-<div align="center">
+<img src="./assets/board-cyber-en.svg" width="100%" alt="whoami" />
 
-<kbd>
-<kbd>main</kbd><br/><br/>
-<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" />
-&nbsp;
-<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" />
-</kbd>
+### 🧰 Languages & tools
 
-&nbsp;&nbsp;
+[![My Skills](https://skillicons.dev/icons?i=java,python,git,github,vscode,idea,mysql,linux,md,bash,windows)](https://github.com/Epiphany1024)
 
-<kbd>
-<kbd>plugins</kbd><br/><br/>
-<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" />
-&nbsp;
-<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code" />
-&nbsp;
-<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" alt="IntelliJ" />
-</kbd>
+<table>
+  <tr>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="46" height="46" alt="Java" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="46" height="46" alt="Python" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" width="46" height="46" alt="IntelliJ" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="46" height="46" alt="VS Code" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="46" height="46" alt="Git" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="46" height="46" alt="MySQL" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="46" height="46" alt="Linux" /></td>
+  </tr>
+</table>
 
-&nbsp;&nbsp;
+### 💻 Stats
 
-<kbd>
-<kbd>pending</kbd><br/><br/>
-<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" />
-&nbsp;
-<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" />
-&nbsp;
-<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/markdown/markdown-original.svg" alt="Markdown" />
-</kbd>
-
-<br/><br/>
-
-<sub>Java is the main weapon, Python the pocket knife; the rest are installed but untested in battle.</sub>
-
-</div>
-
-## 📊 System panel
-
-<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/panel-cyber.svg" width="100%" alt="system panel" />
-
-<p align="right"><a href="https://github.com/Epiphany1024/Epiphany1024/commits/main"><img src="https://img.shields.io/badge/real%20commits-0891B2?style=for-the-badge&labelColor=0B1120&logo=git&logoColor=22D3EE" alt="real commits" /></a></p>
-
-## 📡 Live data · contrib matrix
-
-<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/contrib-cyber.svg" width="100%" alt="contrib matrix" />
+<details open>
+<summary>click to expand ...</summary>
 
 <div align="center">
+
+[![](./profile-3d-contrib/profile-night-rainbow.svg)](https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/profile-3d-contrib/profile-night-rainbow.svg)
+
+<img src="./assets/contrib-cyber.svg" width="100%" alt="contrib matrix" />
 
 <img src="https://img.shields.io/github/last-commit/Epiphany1024/Epiphany1024?label=last%20commit&color=0891B2&labelColor=0B1120&style=for-the-badge" alt="last commit" />
 <img src="https://img.shields.io/github/stars/Epiphany1024/Epiphany1024?label=star&color=0891B2&labelColor=0B1120&style=for-the-badge" alt="stars" />
 <img src="https://img.shields.io/github/followers/Epiphany1024?label=followers&color=0891B2&labelColor=0B1120&style=for-the-badge" alt="followers" />
 
-<sub>Every bar is real, one cell per day; the three numbers are pulled live from GitHub. Nineteen months offline, just rebooted.</sub>
+<sub>The 3D chart above is generated hourly by GitHub Actions — one cell per day, real data. The one below is the same data drawn by hand. Nineteen months without a commit, so most of the field is dark.</sub>
 
 </div>
 
-## 🏆 Achievements
+</details>
 
-<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/matrix-cyber.svg" width="100%" alt="achievements" />
+### 🏊 More repos
 
-<sub>Four are actually unlocked, three still locked. It counts commits, not talk.</sub>
+<details open>
+<summary>click to expand ...</summary>
 
-## 🕒 Timeline
+| Project | Stars | Forks | Remark |
+| :-- | :-- | :-- | :-- |
+| [LeetCode](https://github.com/Epiphany1024/LeetCode) | ![](https://img.shields.io/github/stars/Epiphany1024/LeetCode?color=22d3ee&logo=github) | ![](https://img.shields.io/github/forks/Epiphany1024/LeetCode?color=f472b6&logo=github) | solutions and notes, sorted by difficulty |
+| [Epiphany.github.io](https://github.com/Epiphany1024/Epiphany.github.io) | ![](https://img.shields.io/github/stars/Epiphany1024/Epiphany.github.io?color=22d3ee&logo=github) | ![](https://img.shields.io/github/forks/Epiphany1024/Epiphany.github.io?color=f472b6&logo=github) | personal site (GitHub Pages) |
+| [Epiphany1024](https://github.com/Epiphany1024/Epiphany1024) | ![](https://img.shields.io/github/stars/Epiphany1024/Epiphany1024?color=22d3ee&logo=github) | ![](https://img.shields.io/github/forks/Epiphany1024/Epiphany1024?color=f472b6&logo=github) | the page you're reading |
+
+</details>
+
+### 📝 Currently
+
+- growing the LeetCode repo from "a README only" into real solutions, one folder per problem
+- re-skinned this page from farm style to cyberpunk, every asset drawn as SVG by hand
+- wired GitHub Actions to render my contributions as a 3D chart every hour
+- learning: Java collections and concurrency, SQL basics, automating site reports
+
+### 🥇 Badges
+
+<img align='right' src="./assets/matrix-cyber.svg" width="560" />
+
+Four are actually unlocked: joined, first profile page, first commit, and rebooting after nineteen months offline. Three are still locked — 100 commits, first stranger star, 30-day streak.
+
+The wall counts commits, not talk. So it's fairly empty right now — but every cell is real.
+
+<br clear="right"/>
+
+<details>
+<summary>More (timeline / hotkeys / error museum)</summary>
 
 | Timestamp | Event |
 | :-- | :-- |
@@ -114,85 +107,23 @@
 | 2025.05 | last commit, then offline for nineteen months |
 | 2026.12 | rebooted, rewrote this page from scratch |
 
-## 🚀 Upgrade progress
-
-- [x] a profile page that actually renders
-- [x] learn to commit with Git
-- [ ] first 100 commits
-- [ ] first tool I wrote myself
-- [ ] get starred by a stranger
-- [ ] 30-day streak
-
-## 🔐 Runtime rules
-
-1. `git pull` before committing — don't fight yourself
-2. no keys in repos, `.env` is always ignored
-3. name branches clearly, never `test1` `test2`
-
-## ⚡ Hotkeys
-
 | Key | Actually does |
 | :-- | :-- |
 | `Ctrl + S` | save progress, then go to bed |
 | `Ctrl + Z` | undo yesterday's dumb sentence (no effect) |
 | `Ctrl + A` | select all todos, then close |
-| `Ctrl + C` | see someone's approach, then make it mine |
 | `F5` | refresh the mood |
-
-## 🐞 Error museum
 
 | Symptom | Cause | Fix |
 | :-- | :-- | :-- |
 | `NullPointerException` | the object is null | check for null first |
 | `IndexError` | index out of range | count the indices in your head |
-| `IndentationError` | tabs mixed with spaces | one style per file |
-| change didn't apply | not saved / not pulled | Ctrl+S and `git pull` are two soaps |
+| change didn't apply | not saved / not pushed | Ctrl+S and `git pull` are two soaps |
 | works locally | different environment | ask "what version are you on" |
 
-## 🧩 Puzzle
+</details>
 
-> There's a line of code: delete it and the program still runs, keep it and the program still runs — but without it you can't sleep. What is it?
-
-<p align="right"><a href="https://github.com/Epiphany1024/Epiphany1024/issues/new"><img src="https://img.shields.io/badge/stuck%3F%20ask%20in%20issues-0891B2?style=for-the-badge&labelColor=0B1120&logo=github&logoColor=22D3EE" alt="ask in issues" /></a></p>
-
-<sub>Hint: a comment.</sub>
-
-## 📦 Repos
-
-| Repo | What's inside |
-| :-- | :-- |
-| [LeetCode](https://github.com/Epiphany1024/LeetCode) | solutions and notes, sorted by difficulty |
-| [Epiphany.github.io](https://github.com/Epiphany1024/Epiphany.github.io) | personal site (GitHub Pages) |
-| [Epiphany1024](https://github.com/Epiphany1024/Epiphany1024) | the page you're reading |
-
-## 🎯 Task queue
-
-**RUNNING · current processes**
-
-| Task | Type | Progress |
-| :-- | :-- | :-- |
-| reach 100 commits | long | ▰▰▱▱▱ in progress |
-| 50 LeetCode problems | short | ▰▱▱▱▱ just started |
-| write 30 min a day | daily | ▰▰▰▱▱ day 3 |
-| get starred by a stranger | hidden | locked |
-
-- the three repos are three daemons; they were down for nineteen months and just restarted
-- battery: full by day, coffee-powered after 11pm
-- self-review: 6/10 for the code, 4/10 for myself
-
-> Trivia: the word "cyberpunk" comes from a 1980 short story by Bruce Bethke; "cyberspace" was popularised by Neuromancer in 1984. Forty-odd years later I'm still up late for code that compiles — same human, new neon.
-
-## 💬 Lines
-
-<div align="center">
-
-<i>"Make it run first, make it good later."</i><br/>
-<i>"Skip today, and tomorrow is harder."</i><br/>
-<i>"Slow is fine. Just don't go offline."</i>
-
-</div>
-
-## 📡 Contact
+### 📮 Contact
 
 <div align="center">
 
@@ -202,12 +133,13 @@
 
 <br/>
 
-<a href="https://github.com/Epiphany1024/Epiphany1024"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/zh-cyber.svg" width="32" alt="中文" /></a>
-&nbsp;
-<a href="https://github.com/settings/appearance"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/moon-cyber.svg" width="32" alt="dark" /></a>
+<a href="https://github.com/Epiphany1024/Epiphany1024"><img src="./assets/zh-cyber.svg" width="34" alt="中文" /></a>
+<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="./assets/en-cyber.svg" width="34" alt="English" /></a>
+<a href="https://github.com/settings/appearance"><img src="./assets/sun-cyber.svg" width="34" alt="light" /></a>
+<a href="https://github.com/settings/appearance"><img src="./assets/moon-cyber.svg" width="34" alt="dark" /></a>
 
 </div>
 
-<div align="center"><sub>Or just email me: <a href="mailto:gxl2020@126.com">gxl2020@126.com</a></sub></div>
+<div align="center"><sub>Or just email me: <a href="mailto:gxl2020@126.com">gxl2020@126.com</a> · Inner Mongolia, China</sub></div>
 
 <div align="center"><sub>✧･ﾟ signal still up, see you tomorrow ･ﾟ✧</sub></div>
