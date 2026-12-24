@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=7000&pause=3000&color=22D3EE&center=true&vCenter=true&width=620&height=60&lines=%3C%2F%3E;%E7%99%BD%E5%A4%A9%E8%B7%91%E7%8E%B0%E5%9C%BA%20%C2%B7%20%E6%99%9A%E4%B8%8A%E5%86%99%E4%BB%A3%E7%A0%81;%E6%85%A2%E4%B8%80%E7%82%B9%E6%B2%A1%E4%BA%8B%EF%BC%8C%E5%88%AB%E4%B8%8B%E7%BA%BF)](https://github.com/Epiphany1024)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=7000&pause=3000&color=22D3EE&center=true&vCenter=true&width=620&height=60&lines=%3C%2F%3E;%E7%99%BD%E5%A4%A9%E5%B9%B2%E6%B4%BB%20%C2%B7%20%E6%99%9A%E4%B8%8A%E5%86%99%E4%BB%A3%E7%A0%81;%E6%85%A2%E4%B8%80%E7%82%B9%E6%B2%A1%E4%BA%8B%EF%BC%8C%E5%88%AB%E4%B8%8B%E7%BA%BF)](https://github.com/Epiphany1024)
 
 <img src="./assets/divider-cyber.svg" width="100%">
 
@@ -14,11 +14,11 @@
 
 <img align='right' src="./assets/day-night.jpg" width="420" />
 
-我不是程序员，至少名片上不是。白天在内蒙古跑工业设备的现场，安全帽、卷尺、报价单；晚上回住处开电脑，写 Java、刷 LeetCode、改这个主页。
+我不是程序员，至少名片上不是。白天忙的是跟代码无关的活，晚上回住处开电脑，写 Java、刷 LeetCode、改这个主页，两摊子互不打扰。
 
-三十岁，大专，学的东西跟计算机八竿子打不着。第一次觉得写代码有意思，是发现自己能把一段重复的表格整理工作交给一个循环——那种"原来我可以指挥机器"的感觉，比任何教程都管用。
+我学的东西跟计算机八竿子打不着。第一次觉得写代码有意思，是发现自己能把一段重复的表格整理交给一个循环——那种"原来我可以指挥机器"的感觉，比任何教程都管用。
 
-《劝学》里说：**君子生非异也，善假于物也**。我理解得很朴素：聪明不聪明是另一回事，会不会把工具用起来才是分水岭。所以我现在做的事很简单——把现场那些笨办法，一个一个换成代码。
+《孟子》里说：**天将降大任于斯人也，必先苦其心志，劳其筋骨**。我不觉得这是在许诺什么大任，它更像在讲一件很土的事：想干成点什么，先得把那些枯燥、费劲、没人愿意接的活扛下来。所以我现在做的也很简单——把手头那些笨办法，一个一个换成代码。
 
 这个主页就是练习场。它不完美，但它一直在更新。
 
@@ -93,13 +93,11 @@
 
 ### 🥇 Badges
 
-<img align='right' src="./assets/matrix-cyber.svg" width="560" />
+<img src="./assets/matrix-cyber.svg" width="100%" alt="成就矩阵 · 4/7 已点亮" />
 
 亮着的四枚是真做出来了：注册、第一版主页、第一次 commit、以及在荒了十九个月之后重新开机。灰的三枚还锁着——100 次 commit、第一次被 star、连续 30 天。
 
 这面墙只认提交记录，不认嘴。所以它现在挺空的，但每一格都是真的。
-
-<br clear="right"/>
 
 <details>
 <summary>更多（时间线 / 快捷键 / 错误博物馆）</summary>
@@ -140,7 +138,3 @@
 <div align="center"><sub>也欢迎写信：<a href="mailto:gxl2020@126.com">gxl2020@126.com</a> · 内蒙古自治区</sub></div>
 
 <div align="center"><sub>✧･ﾟ 信号还在，明天见 ･ﾟ✧</sub></div>
-
-<div align="center">
-<img src="./assets/dragon-cyber.svg" width="100%" alt="code dragon swimming in the clouds" />
-</div>
