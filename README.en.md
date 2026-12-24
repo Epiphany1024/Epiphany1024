@@ -118,7 +118,7 @@ The wall counts commits, not talk. So it's fairly empty right now — but every 
 | :-- | :-- | :-- |
 | `NullPointerException` | the object is null | check for null first |
 | `IndexError` | index out of range | count the indices in your head |
-| change didn't apply | not saved / not pushed | Ctrl+S and `git pull` are two soaps |
+| change didn't apply | not saved / not pulled | Ctrl+S and `git pull` are two soaps |
 | works locally | different environment | ask "what version are you on" |
 
 </details>
