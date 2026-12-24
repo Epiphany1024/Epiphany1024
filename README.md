@@ -2,50 +2,50 @@
 
 <img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/day-night.jpg" width="100%" alt="白天跑现场 · 晚上写代码" />
 
-<a href="https://github.com/Epiphany1024/Epiphany1024"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/zh.svg" width="38" alt="中文" /></a>
-<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/en.svg" width="38" alt="English" /></a>
-<a href="https://github.com/settings/appearance"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/sun.svg" width="38" alt="亮色" /></a>
-<a href="https://github.com/settings/appearance"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/moon.svg" width="38" alt="暗色" /></a>
+<a href="https://github.com/Epiphany1024/Epiphany1024"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/zh-cyber.svg" width="38" alt="中文" /></a>
+<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/en-cyber.svg" width="38" alt="English" /></a>
+<a href="https://github.com/settings/appearance"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/sun-cyber.svg" width="38" alt="亮色" /></a>
+<a href="https://github.com/settings/appearance"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/moon-cyber.svg" width="38" alt="暗色" /></a>
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/banner-farm.svg" width="100%" alt="熊猫谷农场" />
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/banner-cyber2.svg" width="100%" alt="PANDA.OS" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=E0A63C&center=true&vCenter=true&width=620&height=90&lines=%3C%2F%3E;%7B%20%E5%A4%A9%E6%89%8D%E5%B0%8F%E7%86%8A%E7%8C%AB%20%7D;Java%20%C2%B7%20Python%20%C2%B7%20LeetCode;printf(%22keep%20shipping%22);" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=22D3EE&center=true&vCenter=true&width=620&height=90&lines=%3C%2F%3E;%7B%20%E5%A4%A9%E6%89%8D%E5%B0%8F%E7%86%8A%E7%8C%AB%20%7D;Java%20%C2%B7%20Python%20%C2%B7%20LeetCode;printf(%22keep%20shipping%22);" alt="typing" />
 
-![visitors](https://komarev.com/ghpvc/?username=Epiphany1024&label=visitors&color=8b5a2b&style=flat-square)
-[![Email](https://img.shields.io/badge/gxl2020%40126.com-3b2415?style=flat-square&logo=minutemailer&logoColor=f5cc72)](mailto:gxl2020@126.com)
+![visitors](https://komarev.com/ghpvc/?username=Epiphany1024&label=visitors&color=0891b2&style=flat-square)
+[![Email](https://img.shields.io/badge/gxl2020%40126.com-0B1120?style=flat-square&logo=minutemailer&logoColor=22D3EE)](mailto:gxl2020@126.com)
 
-<sub>内蒙古自治区 · 熊猫谷农场 FARM 001 · 现场服务 / 工业设备采购 · 自学编程中</sub>
+<sub>内蒙古自治区 · PANDA.OS v3.0 · 现场服务 / 工业设备采购 · 自学编程中</sub>
 
 </div>
 
 ---
 
-> 🌱 **农场公告**：这一页照着《星露谷物语》做的。游戏里白天种地、晚上下矿，我这儿是白天跑现场、晚上写代码。慢一点没事，别弃坑。
+> 🌃 **启动公告**：这一页换成了赛博朋克。白天跑现场、晚上写代码，我的作息本来就挻夜之城，只是这里没有义体，只有一杯接一杯的咖啡。
 
-## 🪧 whoami
+## 🖥 whoami
 
-<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/board-whoami.svg" width="100%" alt="whoami 木牌" />
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/board-cyber.svg" width="100%" alt="whoami 终端" />
 
-<p align="right"><a href="https://github.com/Epiphany1024?tab=repositories"><img src="https://img.shields.io/badge/%E5%85%A8%E9%83%A8%E4%BB%93%E5%BA%93-8B5A2B?style=for-the-badge&labelColor=3B2415&logo=github&logoColor=F5CC72" alt="all repos" /></a></p>
+<p align="right"><a href="https://github.com/Epiphany1024?tab=repositories"><img src="https://img.shields.io/badge/%E5%85%A8%E9%83%A8%E4%BB%93%E5%BA%93-0891B2?style=for-the-badge&labelColor=0B1120&logo=github&logoColor=22D3EE" alt="all repos" /></a></p>
 
-## 🧑‍🌾 农场主属性
+## 🧬 系统规格
 
-| 属性 | 等级 | 说明 |
+| 模块 | 算力 | 备注 |
 | :-- | :-- | :-- |
-| 体力 STR | ▰▰▰▰▱ | 扛设备练出来的 |
-| 智力 INT | ▰▰▰▱▱ | 正在加载 |
+| 体力 STR | ▰▰▰▰▱ | 扛设备扛出来的，耐用 |
+| 智力 INT | ▰▰▰▱▱ | 正在加载驱动 |
 | 敏捷 DEX | ▰▰▱▱▱ | 手速一般，脑子先到 |
-| 毅力 CON | ▰▰▰▰▱ | 慢，但不停 |
+| 耐力 CON | ▰▰▰▰▱ | 慢，但从不关机 |
 | 魅力 CHA | ▰▱▱▱▱ | 见光死 (｡•́︿•̀｡) |
 
-## 🎒 三个口袋
+## 🧰 装备槽
 
 <div align="center">
 
 <kbd>
-<kbd>常用工具</kbd><br/><br/>
+<kbd>主武器</kbd><br/><br/>
 <img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" />
 &nbsp;
 <img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" />
@@ -54,7 +54,7 @@
 &nbsp;&nbsp;
 
 <kbd>
-<kbd>干活家伙</kbd><br/><br/>
+<kbd>常用插件</kbd><br/><br/>
 <img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" />
 &nbsp;
 <img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code" />
@@ -65,7 +65,7 @@
 &nbsp;&nbsp;
 
 <kbd>
-<kbd>刚买回来</kbd><br/><br/>
+<kbd>待安装</kbd><br/><br/>
 <img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" />
 &nbsp;
 <img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" />
@@ -75,61 +75,61 @@
 
 <br/><br/>
 
-<sub>Java 是手里的锄头，Python 是顺手的小刀，其余几个还在「刚装好环境」这一格。</sub>
+<sub>Java 是主武器，Python 是随身刀，剩下几件还在「驱动装好了但没实战」的格子里。</sub>
 
 </div>
 
-## 📒 农场账本
+## 📊 数据面板
 
-<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/farm-ledger.svg" width="100%" alt="农场账本" />
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/panel-cyber.svg" width="100%" alt="数据面板" />
 
-<p align="right"><a href="https://github.com/Epiphany1024/Epiphany1024/commits/main"><img src="https://img.shields.io/badge/%E7%9C%8B%E7%9C%9F%E5%AE%9E%E6%8F%90%E4%BA%A4-8B5A2B?style=for-the-badge&labelColor=3B2415&logo=git&logoColor=F5CC72" alt="real commits" /></a></p>
+<p align="right"><a href="https://github.com/Epiphany1024/Epiphany1024/commits/main"><img src="https://img.shields.io/badge/%E7%9C%8B%E7%9C%9F%E5%AE%9E%E6%8F%90%E4%BA%A4-0891B2?style=for-the-badge&labelColor=0B1120&logo=git&logoColor=22D3EE" alt="real commits" /></a></p>
 
-## 📈 实时数据 · 贡献田块
+## 📡 实时数据 · 贡献矩阵
 
-<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/farm-contrib.svg" width="100%" alt="近一年贡献田块" />
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/contrib-cyber.svg" width="100%" alt="近一年贡献矩阵" />
 
 <div align="center">
 
-<img src="https://img.shields.io/github/last-commit/Epiphany1024/Epiphany1024?label=%E6%9C%80%E8%BF%91%E6%8F%90%E4%BA%A4&color=8B5A2B&labelColor=3B2415&style=for-the-badge" alt="last commit" />
-<img src="https://img.shields.io/github/stars/Epiphany1024/Epiphany1024?label=star&color=8B5A2B&labelColor=3B2415&style=for-the-badge" alt="stars" />
-<img src="https://img.shields.io/github/followers/Epiphany1024?label=%E5%85%B3%E6%B3%A8%E8%80%85&color=8B5A2B&labelColor=3B2415&style=for-the-badge" alt="followers" />
+<img src="https://img.shields.io/github/last-commit/Epiphany1024/Epiphany1024?label=%E6%9C%80%E8%BF%91%E6%8F%90%E4%BA%A4&color=0891B2&labelColor=0B1120&style=for-the-badge" alt="last commit" />
+<img src="https://img.shields.io/github/stars/Epiphany1024/Epiphany1024?label=star&color=0891B2&labelColor=0B1120&style=for-the-badge" alt="stars" />
+<img src="https://img.shields.io/github/followers/Epiphany1024?label=%E5%85%B3%E6%B3%A8%E8%80%85&color=0891B2&labelColor=0B1120&style=for-the-badge" alt="followers" />
 
-<sub>田块是真的，一格就是一天；三个数字是 GitHub 现拉的。荒了一年，最近才开始翻土。</sub>
+<sub>柱子是真的，一格一天；右边三个数字是 GitHub 现拉的。断电了十九个月，最近刚重新上线。</sub>
 
 </div>
 
-## 🏅 徽章墙
+## 🏆 成就矩阵
 
-<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/farm-badges.svg" width="100%" alt="徽章墙" />
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/matrix-cyber.svg" width="100%" alt="成就矩阵" />
 
-<sub>亮着的四枚是真的交出来了，灰的三枚还在等。它只认真实提交，不认嘴。</sub>
+<sub>亮着的四枚是真做出来了，灰的三枚还锁着。它只认提交记录，不认嘴。</sub>
 
-## 📜 农场年表
+## 🕒 时间线
 
-| 时间 | 发生了什么 |
+| 时间戳 | 事件 |
 | :-- | :-- |
 | 2021.10 | 注册 GitHub，建了第一个仓库 `Epiphany.github.io` |
 | 2024.02 | 建 LeetCode 仓库，开始刷题 |
-| 2025.05 | 最后一波提交，然后田里荒了十九个月 |
-| 2026.12 | 重新开张，把主页从头做了一遍 |
+| 2025.05 | 最后一次提交，然后下线十九个月 |
+| 2026.12 | 重新开机，把主页从头写了一遍 |
 
-## 🌱 成长进度
+## 🚀 升级进度
 
-- [x] 建立一个能看的主页
+- [x] 跑通一个能看的主页
 - [x] 学会用 Git 提交第一版
 - [ ] 第一个 100 次 commit
 - [ ] 第一个自己写的工具
 - [ ] 第一次被人 star
 - [ ] 连续 30 天不断更
 
-## 📌 农场规矩
+## 🔐 运行守则
 
-1. 提交前先 `git pull`，不找自己麻烦
+1. 提交前先 `git pull`，不给自己制造冲突
 2. 密钥不进仓库，`.env` 一律 ignore
 3. 分支名写清楚，不叫 `test1` `test2`
 
-## ⌨️ 人生快捷键
+## ⚡ 快捷键
 
 | 快捷键 | 实际作用 |
 | :-- | :-- |
@@ -139,7 +139,7 @@
 | `Ctrl + C` | 看见别人的方案，然后改成自己的 |
 | `F5` | 刷新心情 |
 
-## 🐛 虫害博物馆
+## 🐞 错误博物馆
 
 | 症状 | 病因 | 药方 |
 | :-- | :-- | :-- |
@@ -149,15 +149,15 @@
 | 改了没生效 | 没保存 / 没 pull | Ctrl+S 和 `git pull` 是两块肥皂 |
 | 本地好好的 | 环境不一样 | 先问「你什么版本」 |
 
-## 🧩 谷仓谜题
+## 🧩 谜题
 
 > 有一行代码，删了程序能跑，留着也能跑，但少了它你就睡不着。它是什么？
 
-<p align="right"><a href="https://github.com/Epiphany1024/Epiphany1024/issues/new"><img src="https://img.shields.io/badge/%E6%83%B3%E4%B8%8D%E5%87%BA%E6%9D%A5%EF%BC%9F%E5%8E%BB%E9%97%AE-8B5A2B?style=for-the-badge&labelColor=3B2415&logo=github&logoColor=F5CC72" alt="ask in issues" /></a></p>
+<p align="right"><a href="https://github.com/Epiphany1024/Epiphany1024/issues/new"><img src="https://img.shields.io/badge/%E6%83%B3%E4%B8%8D%E5%87%BA%E6%9D%A5%EF%BC%9F%E5%8E%BB%E9%97%AE-0891B2?style=for-the-badge&labelColor=0B1120&logo=github&logoColor=22D3EE" alt="ask in issues" /></a></p>
 
 <sub>提示：一个注释。</sub>
 
-## 🗂 谷仓里的仓库
+## 📦 仓库列表
 
 | 仓库 | 里面有什么 |
 | :-- | :-- |
@@ -165,51 +165,49 @@
 | [Epiphany.github.io](https://github.com/Epiphany1024/Epiphany.github.io) | 个人主页（GitHub Pages） |
 | [Epiphany1024](https://github.com/Epiphany1024/Epiphany1024) | 就是你现在看的这一页 |
 
-## 🌾 任务板
+## 🎯 任务队列
 
-**春季 第 3 天 · 手头这几件**
+**RUNNING · 手头这几件**
 
 | 任务 | 类型 | 进度 |
 | :-- | :-- | :-- |
-| 攒够第一个 100 次 commit | 主线 | ▰▰▱▱▱ 进行中 |
-| 把 LeetCode 刷到 50 题 | 支线 | ▰▱▱▱▱ 刚开坑 |
+| 攒够第一个 100 次 commit | 长期 | ▰▰▱▱▱ 进行中 |
+| 把 LeetCode 刷到 50 题 | 短期 | ▰▱▱▱▱ 刚开坑 |
 | 每天写 30 分钟 | 日常 | ▰▰▰▱▱ 连到第 3 天 |
 | 被陌生人 star 一次 | 隐藏 | 未解锁 |
 
-- 农场三块地就是那三个仓库，十九个月没种东西，最近刚翻土
-- 体力：白天满格，晚上 11 点以后靠咖啡续
-- 好感度：给代码 6/10，给自己 4/10
+- 三个仓库就是三个常驻进程，中间断了十九个月，最近刚重启
+- 电量：白天满格，晚上 11 点以后靠咖啡续
+- 自评：给代码 6/10，给自己 4/10
 
-> 冷知识：这游戏基本是一个人写的（ConcernedApe，四年半），像素画和音乐也自己弄。我啃代码卡住的时候就想这个：慢一点没事，别弃坑。
+> 冷知识：「cyberpunk」这个词来自 1980 年 Bruce Bethke 一篇同名短篇，「赛博空间」则是 1984 年《神经漫游者》带火的。四十多年过去，我还在为一段能跑的代码熬夜——人没变，霓虹换了。
 
-<p align="right"><a href="https://www.stardewvalley.net/"><img src="https://img.shields.io/badge/%E5%8E%BB%E7%9C%8B%E7%9C%8B%E6%98%9F%E9%9C%B2%E8%B0%B7-8B5A2B?style=for-the-badge&labelColor=3B2415&logo=steam&logoColor=F5CC72" alt="stardew" /></a></p>
-
-## 💬 台词本
+## 💬 台词
 
 <div align="center">
 
 <i>「先跑通，再优化。」</i><br/>
 <i>「今天不写，明天更难。」</i><br/>
-<i>「今天种下的，明天才长出来。」</i>
+<i>「慢一点没事，别下线。」</i>
 
 </div>
 
-## 📮 联系
+## 📡 联系
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/Epiphany1024-8B5A2B?style=for-the-badge&logo=github&logoColor=F5CC72)](https://github.com/Epiphany1024)
-[![Issue](https://img.shields.io/badge/%E7%95%99%E8%A8%80-Issues-8B5A2B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Epiphany1024/Epiphany1024/issues)
-[![Top](https://img.shields.io/badge/%E5%9B%9E%E5%88%B0%E9%A1%B6%E9%83%A8-3B2415?style=for-the-badge&logo=github&logoColor=F5CC72)](https://github.com/Epiphany1024/Epiphany1024)
+[![GitHub](https://img.shields.io/badge/Epiphany1024-0891B2?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/Epiphany1024)
+[![Issue](https://img.shields.io/badge/%E7%95%99%E8%A8%80-Issues-0891B2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Epiphany1024/Epiphany1024/issues)
+[![Top](https://img.shields.io/badge/%E5%9B%9E%E5%88%B0%E9%A1%B6%E9%83%A8-0B1120?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/Epiphany1024/Epiphany1024)
 
 <br/>
 
-<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/en.svg" width="32" alt="English" /></a>
+<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/en-cyber.svg" width="32" alt="English" /></a>
 &nbsp;
-<a href="https://github.com/settings/appearance"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/moon.svg" width="32" alt="暗色" /></a>
+<a href="https://github.com/settings/appearance"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/moon-cyber.svg" width="32" alt="暗色" /></a>
 
 </div>
 
 <div align="center"><sub>也欢迎写信：<a href="mailto:gxl2020@126.com">gxl2020@126.com</a></sub></div>
 
-<div align="center"><sub>✧･ﾟ 明天见，记得浇地 ･ﾟ✧</sub></div>
+<div align="center"><sub>✧･ﾟ 信号还在，明天见 ･ﾟ✧</sub></div>
