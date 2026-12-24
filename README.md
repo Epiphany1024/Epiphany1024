@@ -50,17 +50,17 @@ $ uptime
 | 🤖 AI 工具 | 查资料、改代码、把活干掉得快一点 |
 | 📚 LeetCode | 当前的练功房 |
 
-## 📊 数据面板 · 3D
+## 📊 数据面板
 
-<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/data-3d.svg" width="100%" alt="3D skill panel" />
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/data-3d.svg" width="100%" alt="data panel" />
+
+## 📡 实时数据
 
 <div align="center">
 
 <img height="160" src="https://github-readme-stats.vercel.app/api?username=Epiphany1024&show_icons=true&hide_border=true&theme=tokyonight&locale=cn&card_width=290" alt="stats" />
 <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Epiphany1024&layout=compact&hide_border=true&theme=tokyonight&locale=cn&card_width=290" alt="langs" />
 <img height="160" src="https://streak-stats.demolab.com?user=Epiphany1024&theme=tokyonight&hide_border=true&locale=zh_Hans&card_width=290" alt="streak" />
-
-<sub>↑ 立体图是自我评估的技能值，下面三张是 GitHub 实时数据</sub>
 
 </div>
 
@@ -144,7 +144,7 @@ $ uptime
 ## 🥚 彩蛋
 
 - 🌌 banner 里偶尔会划过一颗流星，等它出现需要一点耐心
-- 📊 3D 面板里的柱子是逐根长出来的，四根从左到右依次起跳
+- 📊 数据面板里雷达图会呼吸，曲线上的 2026 节点在跳
 - 🐼 第一版的熊猫 banner 没删，躺在 `assets/banner.svg` 里退役
 - 🍬 在 [Issues](https://github.com/Epiphany1024/Epiphany1024/issues) 说句话，我会认真回
 
