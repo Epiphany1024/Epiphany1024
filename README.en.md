@@ -18,7 +18,7 @@ I'm not a programmer — at least not on my business card. My days go to work th
 
 My background has nothing to do with computers. The first time code felt interesting was when I realised I could hand a repetitive spreadsheet job to a loop — that "I can actually direct a machine" feeling beats any tutorial.
 
-Mencius (Gaozi II) put it as “**thrive in adversity, perish in comfort**”: before heaven hands anyone a heavy charge, it first wears out his will, strains his sinews, starves him and trips up everything he tries — and uses all of that to harden his temper and grow his ability. I don't read that as a promise of greatness. It sounds like something plainer: to get anything done, you first carry the dull, heavy work nobody wants. So what I do is simple — take the clumsy manual ways at hand and replace them, one at a time, with code.
+Mencius (Gaozi II) wrote a long sentence about it: “**When heaven is about to lay a great charge on a man, it first tortures his will, wears out his sinews, starves his body, leaves him empty-handed, and crosses whatever he sets out to do — so as to stir his heart, harden his temper, and add to what he could not yet do.**” In plain words: whoever is handed something big gets his will ground down, his body worn out, his stomach emptied and his plans wrecked first, and that is how the temper is hardened and the ability grows. I don't read it as a promise of greatness. It sounds like something plainer: to get anything done, you first carry the dull, heavy work nobody wants. So what I do is simple — take the clumsy manual ways at hand and replace them, one at a time, with code.
 
 This page is my practice ground. It isn't finished, and it keeps changing.
 
