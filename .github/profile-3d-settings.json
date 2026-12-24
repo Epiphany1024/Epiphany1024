@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "backgroundColor": "#F7E9C9",
+  "foregroundColor": "#3B2415",
+  "strongColor": "#4C8C3F",
+  "weakColor": "#DCC199",
+  "radarColor": "#E0A63C",
+  "contribColors": [
+    "#E3CEA6",
+    "#C9D9A0",
+    "#A8CC72",
+    "#6FA84A",
+    "#4C8C3F"
+  ],
+  "growingAnimation": true,
+  "fileName": "profile-farm.svg"
+}
