@@ -47,11 +47,11 @@
     <line x1="860" y1="120" x2="860" y2="500"/>
   </g>
 
-  <g font-family="'Segoe UI','PingFang SC','Microsoft YaHei',Arial,sans-serif">
-    <text x="60" y="50" font-size="12" letter-spacing="5" fill="#5b7fa6">DATA PANEL</text>
-    <text x="60" y="84" font-size="24" font-weight="700" fill="#eaf6ff">数据面板</text>
-    <text x="860" y="50" font-size="11" fill="#3f5f7a" text-anchor="end">SELF-ASSESSED &#183; 2026.12</text>
-    <text x="650" y="84" font-size="14" fill="#5b7fa6">角色雷达 / 成长曲线</text>
+  <g font-family="'Inter','SF Pro Display','PingFang SC','Hiragino Sans GB','Noto Sans SC','Microsoft YaHei',sans-serif">
+    <text x="60" y="50" font-size="11" letter-spacing="4.5" fill="#5b7fa6" font-weight="500">DATA PANEL</text>
+    <text x="59" y="86" font-size="26" font-weight="800" fill="#eaf6ff" letter-spacing="0.5">数据面板</text>
+    <text x="860" y="50" font-size="10" letter-spacing="2" fill="#3f5f7a" text-anchor="end" font-weight="500">SELF-ASSESSED &#183; 2026.12</text>
+    <text x="646" y="86" font-size="13" fill="#5b7fa6">角色雷达 / 成长曲线</text>
   </g>
 
   <line x1="510" y1="118" x2="510" y2="500" stroke="#22d3ee" stroke-opacity="0.1"/>
@@ -68,8 +68,8 @@
     <rect x="70" y="260" width="70" height="120" fill="url(#front)"/>
     <polygon points="70,260 86,248 156,248 140,260" fill="#4df0ff" opacity="0.92"/>
     <polygon points="140,260 156,248 156,368 140,380" fill="#062733"/>
-    <text x="113" y="238" font-size="14" font-weight="700" fill="#7fe3ff" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif">3/5</text>
-    <text x="113" y="405" font-size="13" fill="#a8c8de" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',Arial,sans-serif">算法</text>
+    <text x="113" y="238" font-size="14" font-weight="700" fill="#7fe3ff" text-anchor="middle" font-family="'Inter','Segoe UI',Arial,sans-serif">3/5</text>
+    <text x="113" y="405" font-size="12.5" fill="#a8c8de" text-anchor="middle" font-family="'Inter','PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif">算法</text>
   </g>
 
   <g opacity="0">
@@ -79,8 +79,8 @@
     <rect x="170" y="300" width="70" height="80" fill="url(#front)"/>
     <polygon points="170,300 186,288 256,288 240,300" fill="#4df0ff" opacity="0.92"/>
     <polygon points="240,300 256,288 256,368 240,380" fill="#062733"/>
-    <text x="213" y="278" font-size="14" font-weight="700" fill="#7fe3ff" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif">2/5</text>
-    <text x="213" y="405" font-size="13" fill="#a8c8de" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',Arial,sans-serif">Python</text>
+    <text x="213" y="278" font-size="14" font-weight="700" fill="#7fe3ff" text-anchor="middle" font-family="'Inter','Segoe UI',Arial,sans-serif">2/5</text>
+    <text x="213" y="405" font-size="12.5" fill="#a8c8de" text-anchor="middle" font-family="'Inter','PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif">Python</text>
   </g>
 
   <g opacity="0">
@@ -90,8 +90,8 @@
     <rect x="270" y="340" width="70" height="40" fill="url(#front)"/>
     <polygon points="270,340 286,328 356,328 340,340" fill="#4df0ff" opacity="0.92"/>
     <polygon points="340,340 356,328 356,368 340,380" fill="#062733"/>
-    <text x="313" y="318" font-size="14" font-weight="700" fill="#7fe3ff" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif">1/5</text>
-    <text x="313" y="405" font-size="13" fill="#a8c8de" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',Arial,sans-serif">Git</text>
+    <text x="313" y="318" font-size="14" font-weight="700" fill="#7fe3ff" text-anchor="middle" font-family="'Inter','Segoe UI',Arial,sans-serif">1/5</text>
+    <text x="313" y="405" font-size="12.5" fill="#a8c8de" text-anchor="middle" font-family="'Inter','PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif">Git</text>
   </g>
 
   <g opacity="0">
@@ -101,8 +101,8 @@
     <rect x="370" y="220" width="70" height="160" fill="url(#front)"/>
     <polygon points="370,220 386,208 456,208 440,220" fill="#4df0ff" opacity="0.92"/>
     <polygon points="440,220 456,208 456,368 440,380" fill="#062733"/>
-    <text x="413" y="198" font-size="14" font-weight="700" fill="#7fe3ff" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif">4/5</text>
-    <text x="413" y="405" font-size="13" fill="#a8c8de" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',Arial,sans-serif">拆步骤</text>
+    <text x="413" y="198" font-size="14" font-weight="700" fill="#7fe3ff" text-anchor="middle" font-family="'Inter','Segoe UI',Arial,sans-serif">4/5</text>
+    <text x="413" y="405" font-size="12.5" fill="#a8c8de" text-anchor="middle" font-family="'Inter','PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif">拆步骤</text>
   </g>
 
   <line x1="60" y1="380" x2="470" y2="380" stroke="#22d3ee" stroke-opacity="0.4" stroke-width="1.5"/>
@@ -128,7 +128,7 @@
     <circle cx="657.7" cy="263.2" r="3.5"/>
     <circle cx="682.9" cy="199.4" r="3.5"/>
   </g>
-  <g font-size="12" fill="#8fb6cf" font-family="'Segoe UI',Arial,sans-serif">
+  <g font-size="11" fill="#8fb6cf" font-family="'Inter','Segoe UI',Arial,sans-serif" letter-spacing="1.2">
     <text x="700" y="103" text-anchor="middle">STR</text>
     <text x="797" y="172">INT</text>
     <text x="762" y="294">DEX</text>
@@ -136,9 +136,8 @@
     <text x="602" y="172" text-anchor="end">CHA</text>
   </g>
 
-  <g font-family="'PingFang SC','Microsoft YaHei',Arial,sans-serif">
-    <text x="540" y="330" font-size="13" fill="#8fb6cf">成长曲线</text>
-  </g>
+  <text x="540" y="330" font-size="13" fill="#8fb6cf" font-family="'Inter','PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif">成长曲线</text>
+
   <path d="M560,424 L660,394 L740,442 L830,358 L830,470 L560,470 Z" fill="url(#area)"/>
   <polyline points="560,424 660,394 740,442 830,358" fill="none" stroke="url(#line)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
     <animate attributeName="stroke-opacity" values="0.65;1;0.65" dur="4.5s" repeatCount="indefinite"/>
@@ -152,15 +151,15 @@
       <animate attributeName="r" values="5;7;5" dur="2.4s" repeatCount="indefinite"/>
     </circle>
   </g>
-  <g font-size="11" fill="#5b7fa6" font-family="'Segoe UI',Arial,sans-serif" text-anchor="middle">
-    <text x="560" y="488">2021</text>
-    <text x="660" y="488">2024</text>
-    <text x="740" y="488">2025</text>
-    <text x="830" y="488">2026</text>
+  <g font-size="10.5" fill="#5b7fa6" font-family="'Inter','Segoe UI',Arial,sans-serif" text-anchor="middle" letter-spacing="0.6">
+    <text x="560" y="489">2021</text>
+    <text x="660" y="489">2024</text>
+    <text x="740" y="489">2025</text>
+    <text x="830" y="489">2026</text>
   </g>
-  <text x="746" y="462" font-size="10" fill="#f2b8a0" font-family="'PingFang SC','Microsoft YaHei',Arial,sans-serif">19 个月没提交</text>
+  <text x="746" y="462" font-size="10" fill="#f2b8a0" font-family="'Inter','PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif">19 个月没提交</text>
 
-  <g font-family="'PingFang SC','Microsoft YaHei',Arial,sans-serif">
+  <g font-family="'Inter','PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif">
     <text x="60" y="432" font-size="11" fill="#3f5f7a">左：技能自评（满格 5）· 右上：角色属性雷达 · 右下：开号以来的活跃曲线</text>
     <text x="60" y="452" font-size="11" fill="#2f4a5e">数据均为自我评估，不装成 API 真数据 ;)</text>
   </g>
