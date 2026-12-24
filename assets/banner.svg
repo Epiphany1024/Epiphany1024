@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="天才小熊猫 banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe6f2"/>
+      <stop offset="0.45" stop-color="#ece7ff"/>
+      <stop offset="1" stop-color="#d8f6ee"/>
+    </linearGradient>
+    <linearGradient id="cloud" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="240" rx="26" fill="url(#bg)"/>
+
+  <g fill="#ffffff" opacity="0.6">
+    <circle cx="118" cy="34" r="5"/><circle cx="288" cy="24" r="3"/>
+    <circle cx="352" cy="206" r="4"/><circle cx="470" cy="60" r="3"/>
+    <circle cx="612" cy="214" r="5"/><circle cx="852" cy="70" r="3"/>
+  </g>
+
+  <g fill="url(#cloud)">
+    <g>
+      <ellipse cx="150" cy="202" rx="54" ry="19"/>
+      <ellipse cx="182" cy="190" rx="36" ry="17"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 14 0; 0 0" dur="9s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <ellipse cx="672" cy="44" rx="46" ry="16"/>
+      <ellipse cx="696" cy="34" rx="30" ry="14"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0; -12 0; 0 0" dur="11s" repeatCount="indefinite"/>
+    </g>
+    <g opacity="0.75">
+      <ellipse cx="412" cy="224" rx="62" ry="16"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 10 0; 0 0" dur="13s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <g fill="#ffd166">
+    <path d="M58 92 l3.5 9 9 3.5 -9 3.5 -3.5 9 -3.5 -9 -9 -3.5 9 -3.5 z">
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="3.2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M520 34 l2.5 6.5 6.5 2.5 -6.5 2.5 -2.5 6.5 -2.5 -6.5 -6.5 -2.5 6.5 -2.5 z">
+      <animate attributeName="opacity" values="1;0.2;1" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M614 76 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2 z">
+      <animate attributeName="opacity" values="0.3;0.95;0.3" dur="2.6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <ellipse cx="736" cy="208" rx="64" ry="10" fill="#5b4a63" opacity="0.1"/>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -5; 0 0" dur="4.2s" repeatCount="indefinite"/>
+
+    <path d="M736 84 C 736 70 736 62 736 54" stroke="#7bc47f" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <ellipse cx="726" cy="50" rx="11" ry="6" fill="#9fdc9f" transform="rotate(-32 726 50)"/>
+    <ellipse cx="746" cy="44" rx="10" ry="5.5" fill="#c3ecb0" transform="rotate(28 746 44)"/>
+
+    <circle cx="690" cy="88" r="24" fill="#33333f"/>
+    <circle cx="782" cy="88" r="24" fill="#33333f"/>
+    <circle cx="690" cy="88" r="12" fill="#4a4a58"/>
+    <circle cx="782" cy="88" r="12" fill="#4a4a58"/>
+
+    <ellipse cx="736" cy="138" rx="72" ry="60" fill="#ffffff" stroke="#33333f" stroke-width="4"/>
+
+    <ellipse cx="708" cy="128" rx="17" ry="21" fill="#33333f" transform="rotate(-12 708 128)"/>
+    <ellipse cx="764" cy="128" rx="17" ry="21" fill="#33333f" transform="rotate(12 764 128)"/>
+    <circle cx="710" cy="130" r="5" fill="#ffffff">
+      <animate attributeName="r" values="5;5;0.8;5;5" keyTimes="0;0.9;0.94;0.98;1" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="762" cy="130" r="5" fill="#ffffff">
+      <animate attributeName="r" values="5;5;0.8;5;5" keyTimes="0;0.9;0.94;0.98;1" dur="5s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="694" cy="152" r="9" fill="#ffb3c9" opacity="0.55"/>
+    <circle cx="778" cy="152" r="9" fill="#ffb3c9" opacity="0.55"/>
+
+    <ellipse cx="736" cy="152" rx="9" ry="6" fill="#33333f"/>
+    <path d="M726 164 q10 9 20 0" stroke="#33333f" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <g stroke="#8ecf8e" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M852 228 C 848 196 856 168 850 138"/>
+    <path d="M851 196 C 862 190 868 182 870 172"/>
+  </g>
+  <ellipse cx="874" cy="168" rx="10" ry="5" fill="#a8dda8" transform="rotate(-40 874 168)"/>
+  <ellipse cx="860" cy="182" rx="9" ry="4.5" fill="#c3ecb0" transform="rotate(-20 860 182)"/>
+
+  <g font-family="'PingFang SC','Microsoft YaHei','Segoe UI',Arial,sans-serif">
+    <text x="64" y="78" font-size="13" letter-spacing="5" fill="#9b8fb5">HELLO, I AM</text>
+    <text x="62" y="126" font-size="42" font-weight="700" fill="#3b3b4d" letter-spacing="2">天才小熊猫</text>
+    <text x="64" y="160" font-size="17" fill="#6f6b8a">自学编程中 · 每天进步一点点</text>
+    <text x="64" y="192" font-size="13" fill="#9b8fb5" letter-spacing="1">Keep learning, keep growing.</text>
+  </g>
+</svg>
