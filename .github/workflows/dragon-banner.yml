@@ -1,0 +1,31 @@
+name: dragon-banner
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/dragon-banner.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Download banner
+        run: |
+          mkdir -p assets
+          curl -fsSL "https://aka.doubaocdn.com/s/UL0vVWA1Sz" -o /tmp/d.jpg
+          if command -v convert >/dev/null 2>&1; then
+            convert /tmp/d.jpg -resize 1600x -strip -quality 82 assets/dragon-real.png
+          else
+            cp /tmp/d.jpg assets/dragon-real.png
+          fi
+      - name: Commit
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add assets/dragon-real.png
+          if git commit -m "assets: 写实青龙 banner"; then git push; fi
