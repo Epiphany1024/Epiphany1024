@@ -93,9 +93,9 @@
 
 ### 🥇 Badges
 
-<img src="./assets/badges-cyber.svg" width="100%" alt="六枚自制徽章：入坑五年、刷题中、咖啡驱动、蟒蛇一条、第一声问候、呼和浩特" />
+<img src="./assets/badges-cyber.svg" width="100%" alt="六枚自制徽章：入坑五年、刷题中、咖啡驱动、蟒蛇一条、第一声问候、内蒙古" />
 
-六枚都是自己给自己发的，没等谁批：入坑五年、LeetCode 刷题中、Java 配咖啡、Python 一条蛇、第一声 Hello World，还有呼和浩特这个坐标。
+六枚都是自己给自己发的，没等谁批：入坑五年、LeetCode 刷题中、Java 配咖啡、Python 一条蛇、第一声 Hello World，还有一顶内蒙古的蒙古包。
 
 没有一枚是抽奖抽来的，也没有一枚是买的。后面还有几枚在画，画好了再挂上来。
 
