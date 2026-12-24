@@ -56,11 +56,13 @@ $ uptime
 
 ## 📡 实时数据
 
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/live-data.svg" width="100%" alt="live data" />
+
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Epiphany1024&show_icons=true&hide_border=true&theme=tokyonight&locale=cn&card_width=290" alt="stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Epiphany1024&layout=compact&hide_border=true&theme=tokyonight&locale=cn&card_width=290" alt="langs" />
-<img height="160" src="https://streak-stats.demolab.com?user=Epiphany1024&theme=tokyonight&hide_border=true&locale=zh_Hans&card_width=290" alt="streak" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Epiphany1024&show_icons=true&hide_border=false&border_color=0B2133&border_radius=14&bg_color=20,05090F,0B2133&title_color=22D3EE&text_color=A8C8DE&icon_color=7FE3FF&locale=cn&card_width=285" alt="stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Epiphany1024&layout=compact&hide_border=false&border_color=0B2133&border_radius=14&bg_color=20,05090F,0B2133&title_color=22D3EE&text_color=A8C8DE&locale=cn&card_width=285" alt="langs" />
+<img height="165" src="https://streak-stats.demolab.com?user=Epiphany1024&background=0B2133&border=0B2133&border_radius=14&stroke=22D3EE&ring=22D3EE&fire=7FE3FF&currStreakNum=EAF6FF&currStreakLabel=22D3EE&sideNums=A8C8DE&sideLabels=5B7FA6&dates=5B7FA6&locale=zh_Hans&card_width=285" alt="streak" />
 
 </div>
 
@@ -145,6 +147,7 @@ $ uptime
 
 - 🌌 banner 里偶尔会划过一颗流星，等它出现需要一点耐心
 - 📊 数据面板里雷达图会呼吸，曲线上的 2026 节点在跳
+- 📡 实时数据条上那排频谱会一直动，是真的在「跳」
 - 🐼 第一版的熊猫 banner 没删，躺在 `assets/banner.svg` 里退役
 - 🍬 在 [Issues](https://github.com/Epiphany1024/Epiphany1024/issues) 说句话，我会认真回
 
