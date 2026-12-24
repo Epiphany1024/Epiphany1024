@@ -1,17 +1,11 @@
 {
   "type": "normal",
-  "backgroundColor": "#F7E9C9",
-  "foregroundColor": "#3B2415",
-  "strongColor": "#4C8C3F",
-  "weakColor": "#DCC199",
-  "radarColor": "#E0A63C",
-  "contribColors": [
-    "#E3CEA6",
-    "#C9D9A0",
-    "#A8CC72",
-    "#6FA84A",
-    "#4C8C3F"
-  ],
+  "backgroundColor": "#0B1120",
+  "foregroundColor": "#E6F1FF",
+  "strongColor": "#22D3EE",
+  "weakColor": "#1E2A44",
+  "radarColor": "#F472B6",
+  "contribColors": ["#1E2A44", "#0E7490", "#0891B2", "#22D3EE", "#A5F3FC"],
   "growingAnimation": true,
-  "fileName": "profile-farm.svg"
+  "fileName": "profile-cyber.svg"
 }
