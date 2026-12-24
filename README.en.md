@@ -2,8 +2,10 @@
 
 <img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/day-night.jpg" width="100%" alt="field by day, code by night" />
 
-<a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/%E2%98%80%EF%B8%8F-Light-f4f7fb?style=for-the-badge&labelColor=0b1b2e" alt="Light" /></a>
-<a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/%F0%9F%8C%99-Dark-0b1b2e?style=for-the-badge&labelColor=22d3ee" alt="Dark" /></a>
+<a href="https://github.com/Epiphany1024"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-5b7fa6?style=for-the-badge&labelColor=0b1b2e" alt="中文" /></a>
+<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="https://img.shields.io/badge/EN-22d3ee?style=for-the-badge&labelColor=0b1b2e" alt="English" /></a>
+<a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/Light-f4f7fb?style=for-the-badge&labelColor=0b1b2e" alt="Light" /></a>
+<a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/Dark-0b1b2e?style=for-the-badge&labelColor=22d3ee" alt="Dark" /></a>
 
 <br/>
 
@@ -11,8 +13,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=22D3EE&center=true&vCenter=true&width=620&lines=Hello%2C+world.;Java+%26+Python.;Keep+shipping." alt="typing" />
 
-<a href="https://github.com/Epiphany1024"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-5b7fa6?style=flat-square&labelColor=0b1b2e" alt="中文" /></a>
-<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="https://img.shields.io/badge/EN-22d3ee?style=flat-square&labelColor=0b1b2e" alt="English" /></a>
 ![visitors](https://komarev.com/ghpvc/?username=Epiphany1024&label=visitors&color=22d3ee&style=flat-square)
 [![Email](https://img.shields.io/badge/gxl2020%40126.com-0b1b2e?style=flat-square&logo=minutemailer&logoColor=22d3ee)](mailto:gxl2020@126.com)
 
@@ -36,6 +36,8 @@ $ cat status.txt
 $ uptime
 online · occasionally slacking · zero downtime so far
 ```
+
+<p align="right"><a href="https://github.com/Epiphany1024?tab=repositories"><img src="https://img.shields.io/badge/All%20repos-5b7fa6?style=for-the-badge&labelColor=0b1b2e&logo=github&logoColor=7fe3ff" alt="all repos" /></a></p>
 
 ## 🎮 Character Sheet
 
@@ -62,6 +64,8 @@ online · occasionally slacking · zero downtime so far
 
 <img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/data-3d.svg" width="100%" alt="data panel" />
 
+<p align="right"><a href="https://github.com/Epiphany1024/Epiphany1024/commits/main"><img src="https://img.shields.io/badge/Real%20commits-5b7fa6?style=for-the-badge&labelColor=0b1b2e&logo=git&logoColor=7fe3ff" alt="real commits" /></a></p>
+
 ## 📡 Live Data
 
 <img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/live-data.svg" width="100%" alt="live data" />
@@ -73,12 +77,6 @@ online · occasionally slacking · zero downtime so far
 <img height="165" src="https://streak-stats.demolab.com?user=Epiphany1024&background=0B2133&border=0B2133&border_radius=14&stroke=22D3EE&ring=22D3EE&fire=7FE3FF&currStreakNum=EAF6FF&currStreakLabel=22D3EE&sideNums=A8C8DE&sideLabels=5B7FA6&dates=5B7FA6&card_width=285" alt="streak" />
 
 </div>
-
-## 🔘 Button Lab
-
-<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/buttons.svg" width="100%" alt="button lab" />
-
-> Built by following the *UI Cheatsheet* in [emilkowalski/skills](https://github.com/emilkowalski/skills): soft shadows instead of hard borders, `ease-out` only, `scale(0.97)` on press, tabular numbers, tighter tracking on big headings.
 
 ## 📜 Timeline
 
@@ -128,7 +126,9 @@ online · occasionally slacking · zero downtime so far
 
 > One line of code. Delete it and the program still runs. Keep it and the program still runs. But without it, you can't sleep. What is it?
 
-Stuck? Ask in [Issues](https://github.com/Epiphany1024/Epiphany1024/issues). Hint: it's a comment.
+<p align="right"><a href="https://github.com/Epiphany1024/Epiphany1024/issues/new"><img src="https://img.shields.io/badge/Stuck%3F%20Ask%20in%20Issues-5b7fa6?style=for-the-badge&labelColor=0b1b2e&logo=github&logoColor=7fe3ff" alt="ask in issues" /></a></p>
+
+<sub>Hint: it's a comment.</sub>
 
 ## 🗂 Repositories
 
@@ -155,16 +155,21 @@ Stuck? Ask in [Issues](https://github.com/Epiphany1024/Epiphany1024/issues). Hin
 [![Email](https://img.shields.io/badge/Email-gxl2020%40126.com-22d3ee?style=for-the-badge&labelColor=0b1b2e&logo=minutemailer&logoColor=22d3ee)](mailto:gxl2020@126.com)
 [![GitHub](https://img.shields.io/badge/Epiphany1024-0b1b2e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Epiphany1024)
 [![Issue](https://img.shields.io/badge/Say%20hi-Issues-5b7fa6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Epiphany1024/Epiphany1024/issues)
+[![Top](https://img.shields.io/badge/Back%20to%20top-0b1b2e?style=for-the-badge&logo=github&logoColor=7fe3ff)](https://github.com/Epiphany1024/Epiphany1024)
+
+<br/>
+
+<a href="https://github.com/Epiphany1024"><img src="https://img.shields.io/badge/%E5%88%87%E6%8D%A2%E5%88%B0%E4%B8%AD%E6%96%87-5b7fa6?style=flat-square&labelColor=0b1b2e" alt="chinese" /></a>
+<a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/Change%20theme-0b1b2e?style=flat-square&labelColor=22d3ee" alt="theme" /></a>
 
 </div>
 
 ## 🥚 Easter Eggs
 
 - 🌌 A shooting star crosses the banner now and then — patience required
-- 🌗 The top image now lives in `assets/day-night.jpg`; no more dead external link
+- 🌗 The top image lives in `assets/day-night.jpg`; no more dead external link
 - 📊 The radar breathes and the 2026 node keeps pulsing
 - 📡 The spectrum bars on the live header never stop moving
-- 🔘 In the button lab the segmented control switches itself, the toggle flips, and the toast pops up
 - 🐼 The panda banner from v1 is retired in `assets/banner.svg`
 - 🍬 Drop anything in [Issues](https://github.com/Epiphany1024/Epiphany1024/issues), I reply
 
