@@ -165,13 +165,9 @@
 | [Epiphany.github.io](https://github.com/Epiphany1024/Epiphany.github.io) | Personal page (GitHub Pages) |
 | [Epiphany1024](https://github.com/Epiphany1024/Epiphany1024) | The page you're reading |
 
-## 🌾 Stardew save
+## 🌾 Quest board
 
-<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/stardew-save.svg" width="100%" alt="stardew save" />
-
-Farming by day, mining by night. That is the loop in Stardew Valley, and roughly my loop too: field work in daylight, code after dark.
-
-**Quest board · Spring, Day 3**
+**Spring, Day 3 — what is on the bench**
 
 | Quest | Type | Progress |
 | :-- | :-- | :-- |

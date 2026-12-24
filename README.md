@@ -165,13 +165,9 @@
 | [Epiphany.github.io](https://github.com/Epiphany1024/Epiphany.github.io) | 个人主页（GitHub Pages） |
 | [Epiphany1024](https://github.com/Epiphany1024/Epiphany1024) | 就是你现在看的这一页 |
 
-## 🌾 星露谷存档
+## 🌾 任务板
 
-<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/stardew-save.svg" width="100%" alt="星露谷存档" />
-
-白天在田里，晚上下矿。游戏里是这样，我这儿也差不多：白天跑现场，晚上写代码。
-
-**任务板 · 春季 第 3 天**
+**春季 第 3 天 · 手头这几件**
 
 | 任务 | 类型 | 进度 |
 | :-- | :-- | :-- |
