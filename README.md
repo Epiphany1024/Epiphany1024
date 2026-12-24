@@ -24,18 +24,7 @@
 
 ## 🖥 whoami
 
-```bash
-$ whoami
-天才小熊猫 · 白天跑现场，晚上写代码
-
-$ cat status.txt
-[learning]  Java / Python / LeetCode
-[building]  LeetCode 题解仓库
-[offline]   一沾枕头就睡
-
-$ uptime
-在线中 · 偶尔摸鱼 · 暂无宕机
-```
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/terminal.svg" width="100%" alt="terminal: whoami" />
 
 <p align="right"><a href="https://github.com/Epiphany1024?tab=repositories"><img src="https://img.shields.io/badge/%E5%85%A8%E9%83%A8%E4%BB%93%E5%BA%93-5b7fa6?style=for-the-badge&labelColor=0b1b2e&logo=github&logoColor=7fe3ff" alt="all repos" /></a></p>
 
@@ -206,6 +195,7 @@ $ uptime
 
 - 🌌 banner 里偶尔会划过一颗流星，等它出现需要一点耐心
 - 🌗 头图来自 `assets/day-night.jpg`，现在已经不怕外链失效
+- 🖥 终端那一块是自己画的 `assets/terminal.svg`，会一行行打出来，最后光标一直闪
 - 🏅 奖杯墙是自动生成的，只看真实提交，不看你多会说
 - 📊 数据面板里雷达图会呼吸，曲线上的 2026 节点在跳
 - 📡 实时数据条上那排频谱会一直动，是真的在「跳」
