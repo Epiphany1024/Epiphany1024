@@ -2,8 +2,10 @@
 
 <img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/day-night.jpg" width="100%" alt="白天跑现场 · 晚上写代码" />
 
-<a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/%E2%98%80%EF%B8%8F-%E4%BA%AE%E8%89%B2-f4f7fb?style=for-the-badge&labelColor=0b1b2e" alt="亮色" /></a>
-<a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/%F0%9F%8C%99-%E6%9A%97%E8%89%B2-0b1b2e?style=for-the-badge&labelColor=22d3ee" alt="暗色" /></a>
+<a href="https://github.com/Epiphany1024/Epiphany1024"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-22d3ee?style=for-the-badge&labelColor=0b1b2e" alt="中文" /></a>
+<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="https://img.shields.io/badge/EN-5b7fa6?style=for-the-badge&labelColor=0b1b2e" alt="English" /></a>
+<a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/%E4%BA%AE%E8%89%B2-f4f7fb?style=for-the-badge&labelColor=0b1b2e" alt="亮色" /></a>
+<a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/%E6%9A%97%E8%89%B2-0b1b2e?style=for-the-badge&labelColor=22d3ee" alt="暗色" /></a>
 
 <br/>
 
@@ -11,8 +13,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=22D3EE&center=true&vCenter=true&width=620&lines=Hello%2C+world.;Java+%26+Python.;Keep+shipping." alt="typing" />
 
-<a href="https://github.com/Epiphany1024"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-22d3ee?style=flat-square&labelColor=0b1b2e" alt="中文" /></a>
-<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="https://img.shields.io/badge/EN-5b7fa6?style=flat-square&labelColor=0b1b2e" alt="English" /></a>
 ![visitors](https://komarev.com/ghpvc/?username=Epiphany1024&label=visitors&color=22d3ee&style=flat-square)
 [![Email](https://img.shields.io/badge/gxl2020%40126.com-0b1b2e?style=flat-square&logo=minutemailer&logoColor=22d3ee)](mailto:gxl2020@126.com)
 
@@ -36,6 +36,8 @@ $ cat status.txt
 $ uptime
 在线中 · 偶尔摸鱼 · 暂无宕机
 ```
+
+<p align="right"><a href="https://github.com/Epiphany1024?tab=repositories"><img src="https://img.shields.io/badge/%E5%85%A8%E9%83%A8%E4%BB%93%E5%BA%93-5b7fa6?style=for-the-badge&labelColor=0b1b2e&logo=github&logoColor=7fe3ff" alt="all repos" /></a></p>
 
 ## 🎮 角色面板
 
@@ -62,6 +64,8 @@ $ uptime
 
 <img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/data-3d.svg" width="100%" alt="data panel" />
 
+<p align="right"><a href="https://github.com/Epiphany1024/Epiphany1024/commits/main"><img src="https://img.shields.io/badge/%E7%9C%8B%E7%9C%9F%E5%AE%9E%E6%8F%90%E4%BA%A4-5b7fa6?style=for-the-badge&labelColor=0b1b2e&logo=git&logoColor=7fe3ff" alt="real commits" /></a></p>
+
 ## 📡 实时数据
 
 <img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/live-data.svg" width="100%" alt="live data" />
@@ -73,12 +77,6 @@ $ uptime
 <img height="165" src="https://streak-stats.demolab.com?user=Epiphany1024&background=0B2133&border=0B2133&border_radius=14&stroke=22D3EE&ring=22D3EE&fire=7FE3FF&currStreakNum=EAF6FF&currStreakLabel=22D3EE&sideNums=A8C8DE&sideLabels=5B7FA6&dates=5B7FA6&locale=zh_Hans&card_width=285" alt="streak" />
 
 </div>
-
-## 🔘 按钮实验室
-
-<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/buttons.svg" width="100%" alt="button lab" />
-
-> 照着 [emilkowalski/skills](https://github.com/emilkowalski/skills) 的《UI Cheatsheet》做的：实边框换成柔和阴影、缓动只走 ease-out、按下缩到 0.97、数字用等宽、大标题收紧字距。
 
 ## 📜 年表
 
@@ -128,7 +126,9 @@ $ uptime
 
 > 有一行代码，删了程序能跑，留着也能跑，但少了它你就睡不着。它是什么？
 
-想不出来就去 [Issues](https://github.com/Epiphany1024/Epiphany1024/issues) 问，提示：一个注释。
+<p align="right"><a href="https://github.com/Epiphany1024/Epiphany1024/issues/new"><img src="https://img.shields.io/badge/%E6%83%B3%E4%B8%8D%E5%87%BA%E6%9D%A5%EF%BC%9F%E5%8E%BB%E9%97%AE-5b7fa6?style=for-the-badge&labelColor=0b1b2e&logo=github&logoColor=7fe3ff" alt="ask in issues" /></a></p>
+
+<sub>提示：一个注释。</sub>
 
 ## 🗂 仓库
 
@@ -155,16 +155,21 @@ $ uptime
 [![Email](https://img.shields.io/badge/%E5%86%99%E9%82%AE%E4%BB%B6-gxl2020%40126.com-22d3ee?style=for-the-badge&labelColor=0b1b2e&logo=minutemailer&logoColor=22d3ee)](mailto:gxl2020@126.com)
 [![GitHub](https://img.shields.io/badge/Epiphany1024-0b1b2e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Epiphany1024)
 [![Issue](https://img.shields.io/badge/%E7%95%99%E8%A8%80-Issues-5b7fa6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Epiphany1024/Epiphany1024/issues)
+[![Top](https://img.shields.io/badge/%E5%9B%9E%E5%88%B0%E9%A1%B6%E9%83%A8-0b1b2e?style=for-the-badge&logo=github&logoColor=7fe3ff)](https://github.com/Epiphany1024/Epiphany1024)
+
+<br/>
+
+<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="https://img.shields.io/badge/Switch%20to%20English-5b7fa6?style=flat-square&labelColor=0b1b2e" alt="english" /></a>
+<a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/Change%20theme-0b1b2e?style=flat-square&labelColor=22d3ee" alt="theme" /></a>
 
 </div>
 
 ## 🥚 彩蛋
 
 - 🌌 banner 里偶尔会划过一颗流星，等它出现需要一点耐心
-- 🌗 头图现在是仓库自家的 `assets/day-night.jpg`，再也不怕外链失效
+- 🌗 头图来自 `assets/day-night.jpg`，现在已经不怕外链失效
 - 📊 数据面板里雷达图会呼吸，曲线上的 2026 节点在跳
 - 📡 实时数据条上那排频谱会一直动，是真的在「跳」
-- 🔘 按钮实验室里的分段控件会自己切换，开关会自己拨，toast 会自己蹦出来
 - 🐼 第一版的熊猫 banner 没删，躺在 `assets/banner.svg` 里退役
 - 🍬 在 [Issues](https://github.com/Epiphany1024/Epiphany1024/issues) 说句话，我会认真回
 
