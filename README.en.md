@@ -186,8 +186,9 @@
 
 <br/>
 
-<a href="https://github.com/Epiphany1024"><img src="https://img.shields.io/badge/%E5%88%87%E6%8D%A2%E5%88%B0%E4%B8%AD%E6%96%87-5b7fa6?style=flat-square&labelColor=0b1b2e" alt="chinese" /></a>
-<a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/Change%20theme-0b1b2e?style=flat-square&labelColor=22d3ee" alt="theme" /></a>
+<a href="https://github.com/Epiphany1024"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/zh.svg" width="32" alt="中文" /></a>
+&nbsp;
+<a href="https://github.com/settings/appearance"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/moon.svg" width="32" alt="Dark" /></a>
 
 </div>
 
@@ -195,8 +196,8 @@
 
 - 🌌 A shooting star crosses the banner now and then — patience required
 - 🌗 The top image lives in `assets/day-night.jpg`; no more dead external link
-- 🖥 The terminal block is `assets/terminal-en.svg`, typed line by line, cursor blinking at the end
-- ☀️ All four little icons up top are hand-drawn SVG: `assets/zh.svg`, `assets/en.svg`, `assets/sun.svg`, `assets/moon.svg` — no third-party badges
+- 🖥 The terminal block is `assets/terminal-en.svg` — the Hello，World！！！ title is hand-written, lines typed one by one, cursor blinking at the end
+- ☀️ All six little icons on this page are hand-drawn SVG: `assets/zh.svg`, `assets/en.svg`, `assets/sun.svg`, `assets/moon.svg` — four up top, two in the footer, zero third-party badges
 - 🏅 The trophy wall is generated — it only counts real commits, not how well you talk
 - 📊 The radar breathes and the 2026 node keeps pulsing
 - 📡 The spectrum bars on the live header never stop moving
