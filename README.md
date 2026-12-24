@@ -206,17 +206,4 @@
 
 </div>
 
-## 🥚 彩蛋
-
-- 🌌 banner 里偶尔会划过一颗流星，等它出现需要一点耐心
-- 🌗 头图来自 `assets/day-night.jpg`，现在已经不怕外链失效
-- 🖥 终端那一块是自己画的 `assets/terminal.svg`，标题栏那行 Hello，World！！！ 是手写的，内容会一行行打出来，最后光标一直闪
-- ☀️ 全页六个小图标全是手画的 SVG：`assets/zh.svg`、`assets/en.svg`、`assets/sun.svg`、`assets/moon.svg`，顶部四个、页脚两个，没用一个第三方徽章
-- 🔭 项目展示里那张星图卡片也是手画的，会呼吸的那三个点是我加的，原项目里没有
-- 🏅 奖杯墙是自动生成的，只看真实提交，不看你多会说
-- 📊 数据面板里雷达图会呼吸，曲线上的 2026 节点在跳
-- 📡 实时数据条上那排频谱会一直动，是真的在「跳」
-- 🐼 第一版的熊猫 banner 没删，躺在 `assets/banner.svg` 里退役
-- 🍬 在 [Issues](https://github.com/Epiphany1024/Epiphany1024/issues) 说句话，我会认真回
-
 <div align="center"><sub>✧･ﾟ keep shipping ･ﾟ✧</sub></div>
