@@ -50,11 +50,19 @@ $ uptime
 | 🤖 AI 工具 | 查资料、改代码、把活干掉得快一点 |
 | 📚 LeetCode | 当前的练功房 |
 
-## 📊 数据面板
+## 📊 数据面板 · 3D
 
-| 📈 概况 | 🧠 语言 | 🔥 连续 |
-| :--: | :--: | :--: |
-| <img height="160" src="https://github-readme-stats.vercel.app/api?username=Epiphany1024&show_icons=true&hide_border=true&theme=tokyonight&locale=cn&card_width=290" alt="stats" /> | <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Epiphany1024&layout=compact&hide_border=true&theme=tokyonight&locale=cn&card_width=290" alt="langs" /> | <img height="160" src="https://streak-stats.demolab.com?user=Epiphany1024&theme=tokyonight&hide_border=true&locale=zh_Hans&card_width=290" alt="streak" /> |
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/data-3d.svg" width="100%" alt="3D skill panel" />
+
+<div align="center">
+
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=Epiphany1024&show_icons=true&hide_border=true&theme=tokyonight&locale=cn&card_width=290" alt="stats" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Epiphany1024&layout=compact&hide_border=true&theme=tokyonight&locale=cn&card_width=290" alt="langs" />
+<img height="160" src="https://streak-stats.demolab.com?user=Epiphany1024&theme=tokyonight&hide_border=true&locale=zh_Hans&card_width=290" alt="streak" />
+
+<sub>↑ 立体图是自我评估的技能值，下面三张是 GitHub 实时数据</sub>
+
+</div>
 
 ## 📜 年表
 
@@ -79,6 +87,31 @@ $ uptime
 1. 提交前先 `git pull`，不找自己麻烦
 2. 密钥不进仓库，`.env` 一律 ignore
 3. 分支名写清楚，不叫 `test1` `test2`
+
+## ⌨️ 人生快捷键
+
+| 快捷键 | 实际作用 |
+| :-- | :-- |
+| `Ctrl + S` | 保存进度，然后去睡觉 |
+| `Ctrl + Z` | 撤回昨天那句蠢话（无效） |
+| `Ctrl + A` | 全选今日待办，然后关掉 |
+| `Ctrl + C` | 拄见别人的方案，然后改成自己的 |
+| `F5` | 刷新心情 |
+
+## 🐛 Bug 博物馆
+
+| 症状 | 病因 | 药方 |
+| :-- | :-- | :-- |
+| `IndexError` | 数组越界 | 先在脑子里数一遍下标 |
+| `IndentationError` | Tab 和空格混用 | 一个文件只用一种 |
+| 改了没生效 | 没保存 / 没 pull | Ctrl+S 和 `git pull` 是两块肥皂 |
+| 本地好好的 | 环境不一样 | 先问「你什么版本」 |
+
+## 🧩 本页小谜题
+
+> 有一行代码，删了程序能跑，留着也能跑，但少了它你就睡不着。它是什么？
+
+想不出来就去 [Issues](https://github.com/Epiphany1024/Epiphany1024/issues) 问，提示：一个注释。
 
 ## 🗂 仓库
 
@@ -111,8 +144,8 @@ $ uptime
 ## 🥚 彩蛋
 
 - 🌌 banner 里偶尔会划过一颗流星，等它出现需要一点耐心
+- 📊 3D 面板里的柱子是逐根长出来的，四根从左到右依次起跳
 - 🐼 第一版的熊猫 banner 没删，躺在 `assets/banner.svg` 里退役
 - 🍬 在 [Issues](https://github.com/Epiphany1024/Epiphany1024/issues) 说句话，我会认真回
-- 🎧 抗不住的时候就合上电脑，明天再来
 
 <div align="center"><sub>✧･ﾟ keep shipping ･ﾟ✧</sub></div>
