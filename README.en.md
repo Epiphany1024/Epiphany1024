@@ -40,7 +40,30 @@ online · occasionally slacking · zero downtime so far
 | CON | ▰▰▰▰▱ | Slow, never stopped |
 | CHA | ▰▱▱▱▱ | Dies in daylight (｡•́︿•̀｡) |
 
-> No max level. Just one point a day.
+## 🧰 Gear
+
+| Item | Purpose |
+| :-- | :-- |
+| 🐍 Python | Small scripts, slowly turning into tools |
+| 🌿 Git | Version control, learning the conventions |
+| 📝 Markdown | Docs, and this page |
+| 🤖 AI tools | Research, refactors, getting things done faster |
+| 📚 LeetCode | The current training ground |
+
+## 📊 Data Panel
+
+| 📈 Overview | 🧠 Languages | 🔥 Streak |
+| :--: | :--: | :--: |
+| <img height="160" src="https://github-readme-stats.vercel.app/api?username=Epiphany1024&show_icons=true&hide_border=true&theme=tokyonight&card_width=290" alt="stats" /> | <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Epiphany1024&layout=compact&hide_border=true&theme=tokyonight&card_width=290" alt="langs" /> | <img height="160" src="https://streak-stats.demolab.com?user=Epiphany1024&theme=tokyonight&hide_border=true&card_width=290" alt="streak" /> |
+
+## 📜 Timeline
+
+| When | What happened |
+| :-- | :-- |
+| 2021.10 | Joined GitHub, created my first repo `Epiphany.github.io` |
+| 2024.02 | Created the LeetCode repo, started practising |
+| 2025.05 | Last burst of commits — then 19 months of silence |
+| 2026.12 | Reopened the shop, rebuilt this profile from scratch |
 
 ## 🏆 Achievements
 
@@ -51,6 +74,12 @@ online · occasionally slacking · zero downtime so far
 - [ ] First star from a stranger
 - [ ] 30 days without breaking the streak
 
+## 📌 Three Rules
+
+1. `git pull` before you commit — don't create your own problems
+2. No secrets in the repo; `.env` is ignored, always
+3. Name branches properly, no `test1` / `test2`
+
 ## 🗂 Repositories
 
 | Repo | What's inside |
@@ -58,17 +87,6 @@ online · occasionally slacking · zero downtime so far
 | [LeetCode](https://github.com/Epiphany1024/LeetCode) | LeetCode practice and solutions, sorted by difficulty |
 | [Epiphany.github.io](https://github.com/Epiphany1024/Epiphany.github.io) | Personal page (GitHub Pages) |
 | [Epiphany1024](https://github.com/Epiphany1024/Epiphany1024) | The page you're reading |
-
-## 📊 Data Panel
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Epiphany1024&show_icons=true&hide_border=true&theme=tokyonight&card_width=340" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Epiphany1024&layout=compact&hide_border=true&theme=tokyonight" alt="top langs" />
-
-<img src="https://streak-stats.demolab.com?user=Epiphany1024&theme=tokyonight&hide_border=true&card_width=560" alt="streak" />
-
-</div>
 
 ## 💬 Lines I Live By
 
