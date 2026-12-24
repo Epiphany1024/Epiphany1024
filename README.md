@@ -186,8 +186,9 @@
 
 <br/>
 
-<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="https://img.shields.io/badge/Switch%20to%20English-5b7fa6?style=flat-square&labelColor=0b1b2e" alt="english" /></a>
-<a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/Change%20theme-0b1b2e?style=flat-square&labelColor=22d3ee" alt="theme" /></a>
+<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/en.svg" width="32" alt="English" /></a>
+&nbsp;
+<a href="https://github.com/settings/appearance"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/moon.svg" width="32" alt="暗色" /></a>
 
 </div>
 
@@ -195,8 +196,8 @@
 
 - 🌌 banner 里偶尔会划过一颗流星，等它出现需要一点耐心
 - 🌗 头图来自 `assets/day-night.jpg`，现在已经不怕外链失效
-- 🖥 终端那一块是自己画的 `assets/terminal.svg`，会一行行打出来，最后光标一直闪
-- ☀️ 顶上四个小图标全是手画的 SVG：`assets/zh.svg`、`assets/en.svg`、`assets/sun.svg`、`assets/moon.svg`，没用一个第三方徽章
+- 🖥 终端那一块是自己画的 `assets/terminal.svg`，标题栏那行 Hello，World！！！ 是手写的，内容会一行行打出来，最后光标一直闪
+- ☀️ 全页六个小图标全是手画的 SVG：`assets/zh.svg`、`assets/en.svg`、`assets/sun.svg`、`assets/moon.svg`，顶部四个、页脚两个，没用一个第三方徽章
 - 🏅 奖杯墙是自动生成的，只看真实提交，不看你多会说
 - 📊 数据面板里雷达图会呼吸，曲线上的 2026 节点在跳
 - 📡 实时数据条上那排频谱会一直动，是真的在「跳」
