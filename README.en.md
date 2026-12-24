@@ -56,11 +56,13 @@ online · occasionally slacking · zero downtime so far
 
 ## 📡 Live Data
 
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/live-data.svg" width="100%" alt="live data" />
+
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Epiphany1024&show_icons=true&hide_border=true&theme=tokyonight&card_width=290" alt="stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Epiphany1024&layout=compact&hide_border=true&theme=tokyonight&card_width=290" alt="langs" />
-<img height="160" src="https://streak-stats.demolab.com?user=Epiphany1024&theme=tokyonight&hide_border=true&card_width=290" alt="streak" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Epiphany1024&show_icons=true&hide_border=false&border_color=0B2133&border_radius=14&bg_color=20,05090F,0B2133&title_color=22D3EE&text_color=A8C8DE&icon_color=7FE3FF&card_width=285" alt="stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Epiphany1024&layout=compact&hide_border=false&border_color=0B2133&border_radius=14&bg_color=20,05090F,0B2133&title_color=22D3EE&text_color=A8C8DE&card_width=285" alt="langs" />
+<img height="165" src="https://streak-stats.demolab.com?user=Epiphany1024&background=0B2133&border=0B2133&border_radius=14&stroke=22D3EE&ring=22D3EE&fire=7FE3FF&currStreakNum=EAF6FF&currStreakLabel=22D3EE&sideNums=A8C8DE&sideLabels=5B7FA6&dates=5B7FA6&card_width=285" alt="streak" />
 
 </div>
 
@@ -145,6 +147,7 @@ Stuck? Ask in [Issues](https://github.com/Epiphany1024/Epiphany1024/issues). Hin
 
 - 🌌 A shooting star crosses the banner now and then — patience required
 - 📊 The radar breathes and the 2026 node keeps pulsing
+- 📡 The spectrum bars on the live header never stop moving
 - 🐼 The panda banner from v1 is retired in `assets/banner.svg`
 - 🍬 Drop anything in [Issues](https://github.com/Epiphany1024/Epiphany1024/issues), I reply
 
