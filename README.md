@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://aka.doubaocdn.com/s/nqVlUds5gY" width="100%" alt="白天跑现场 · 晚上写代码" />
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/day-night.jpg" width="100%" alt="白天跑现场 · 晚上写代码" />
 
 <a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/%E2%98%80%EF%B8%8F-%E4%BA%AE%E8%89%B2-f4f7fb?style=for-the-badge&labelColor=0b1b2e" alt="亮色" /></a>
 <a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/%F0%9F%8C%99-%E6%9A%97%E8%89%B2-0b1b2e?style=for-the-badge&labelColor=22d3ee" alt="暗色" /></a>
@@ -161,7 +161,7 @@ $ uptime
 ## 🥚 彩蛋
 
 - 🌌 banner 里偶尔会划过一颗流星，等它出现需要一点耐心
-- 🌗 最上面那张图里，熊猫抱的本子上没写字，因为文字总是生成歪的
+- 🌗 头图现在是仓库自家的 `assets/day-night.jpg`，再也不怕外链失效
 - 📊 数据面板里雷达图会呼吸，曲线上的 2026 节点在跳
 - 📡 实时数据条上那排频谱会一直动，是真的在「跳」
 - 🔘 按钮实验室里的分段控件会自己切换，开关会自己拨，toast 会自己蹦出来
