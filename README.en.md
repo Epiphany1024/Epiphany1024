@@ -18,7 +18,7 @@ I'm not a programmer — at least not on my business card. My days go to work th
 
 My background has nothing to do with computers. The first time code felt interesting was when I realised I could hand a repetitive spreadsheet job to a loop — that "I can actually direct a machine" feeling beats any tutorial.
 
-Mencius wrote: **when heaven is about to lay a great task on someone, it first tortures the will and wears out the sinews.** I don't read that as a promise of greatness. It sounds like something plainer: to get anything done, you first carry the dull, heavy work nobody else wants. So what I do is simple — take the clumsy manual ways at hand and replace them, one at a time, with code.
+Mencius (Gaozi II) put it as “**thrive in adversity, perish in comfort**”: before heaven hands anyone a heavy charge, it first wears out his will, strains his sinews, starves him and trips up everything he tries — and uses all of that to harden his temper and grow his ability. I don't read that as a promise of greatness. It sounds like something plainer: to get anything done, you first carry the dull, heavy work nobody wants. So what I do is simple — take the clumsy manual ways at hand and replace them, one at a time, with code.
 
 This page is my practice ground. It isn't finished, and it keeps changing.
 
@@ -93,11 +93,11 @@ This page is my practice ground. It isn't finished, and it keeps changing.
 
 ### 🥇 Badges
 
-<img src="./assets/matrix-cyber.svg" width="100%" alt="achievements · 4/7 lit" />
+<img src="./assets/badges-cyber.svg" width="100%" alt="Six hand-made badges: five years on GitHub, LeetCode grinding, Java with coffee, one Python snake, the first Hello World, Hohhot" />
 
-Four are actually unlocked: joined, first profile page, first commit, and rebooting after nineteen months offline. Three are still locked — 100 commits, first stranger star, 30-day streak.
+Six badges, all self-issued — nobody had to approve them: five years on GitHub, LeetCode grinding, Java with coffee, one Python snake, the first Hello World, and the coordinates of Hohhot.
 
-The wall counts commits, not talk. So it's fairly empty right now — but every cell is real.
+None were won by luck, none were bought. A few more are still being drawn; I'll hang them up when they're done.
 
 <details>
 <summary>More (timeline / hotkeys / error museum)</summary>
