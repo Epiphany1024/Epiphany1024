@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=7000&pause=3000&color=22D3EE&center=true&vCenter=true&width=620&height=60&lines=%3C%2F%3E;field%20service%20by%20day%2C%20code%20at%20night;slow%20is%20fine%2C%20just%20don%27t%20go%20offline)](https://github.com/Epiphany1024)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=7000&pause=3000&color=22D3EE&center=true&vCenter=true&width=620&height=60&lines=%3C%2F%3E;work%20by%20day%2C%20code%20at%20night;slow%20is%20fine%2C%20just%20don%27t%20go%20offline)](https://github.com/Epiphany1024)
 
 <img src="./assets/divider-cyber.svg" width="100%">
 
@@ -14,11 +14,11 @@
 
 <img align='right' src="./assets/day-night.jpg" width="420" />
 
-I'm not a programmer — at least not on my business card. By day I'm on industrial equipment sites in Inner Mongolia: hard hat, tape measure, quotations. By night I open the laptop and write Java, grind LeetCode, and keep editing this page.
+I'm not a programmer — at least not on my business card. My days go to work that has nothing to do with code; at night I open the laptop, write Java, grind LeetCode, and keep editing this page. The two never really mix.
 
-Thirty, junior-college diploma, a major that has nothing to do with computers. The first time code felt interesting was when I realised I could hand a repetitive spreadsheet job to a loop — that "I can actually direct a machine" feeling beats any tutorial.
+My background has nothing to do with computers. The first time code felt interesting was when I realised I could hand a repetitive spreadsheet job to a loop — that "I can actually direct a machine" feeling beats any tutorial.
 
-Xunzi wrote: **a gentleman is not born different; he is good at making use of tools.** My reading is plain: whether you're clever is one thing, whether you actually put the tools to work is the dividing line. So what I do now is simple — take the clumsy manual ways on site, and replace them one by one with code.
+Mencius wrote: **when heaven is about to lay a great task on someone, it first tortures the will and wears out the sinews.** I don't read that as a promise of greatness. It sounds like something plainer: to get anything done, you first carry the dull, heavy work nobody else wants. So what I do is simple — take the clumsy manual ways at hand and replace them, one at a time, with code.
 
 This page is my practice ground. It isn't finished, and it keeps changing.
 
@@ -93,13 +93,11 @@ This page is my practice ground. It isn't finished, and it keeps changing.
 
 ### 🥇 Badges
 
-<img align='right' src="./assets/matrix-cyber.svg" width="560" />
+<img src="./assets/matrix-cyber.svg" width="100%" alt="achievements · 4/7 lit" />
 
 Four are actually unlocked: joined, first profile page, first commit, and rebooting after nineteen months offline. Three are still locked — 100 commits, first stranger star, 30-day streak.
 
 The wall counts commits, not talk. So it's fairly empty right now — but every cell is real.
-
-<br clear="right"/>
 
 <details>
 <summary>More (timeline / hotkeys / error museum)</summary>
@@ -140,7 +138,3 @@ The wall counts commits, not talk. So it's fairly empty right now — but every 
 <div align="center"><sub>Or just email me: <a href="mailto:gxl2020@126.com">gxl2020@126.com</a> · Inner Mongolia, China</sub></div>
 
 <div align="center"><sub>✧･ﾟ signal still up, see you tomorrow ･ﾟ✧</sub></div>
-
-<div align="center">
-<img src="./assets/dragon-cyber.svg" width="100%" alt="code dragon swimming in the clouds" />
-</div>
