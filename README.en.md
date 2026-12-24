@@ -1,5 +1,12 @@
 <div align="center">
 
+<img src="https://aka.doubaocdn.com/s/k8hpzt7VVg" width="100%" alt="field by day, code by night" />
+
+<a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/%E2%98%80%EF%B8%8F-Light-f4f7fb?style=for-the-badge&labelColor=0b1b2e" alt="Light" /></a>
+<a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/%F0%9F%8C%99-Dark-0b1b2e?style=for-the-badge&labelColor=22d3ee" alt="Dark" /></a>
+
+<br/>
+
 <img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/banner-cyber.svg" width="100%" alt="banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=22D3EE&center=true&vCenter=true&width=620&lines=Hello%2C+world.;Java+%26+Python.;Keep+shipping." alt="typing" />
@@ -29,12 +36,6 @@ $ cat status.txt
 $ uptime
 online · occasionally slacking · zero downtime so far
 ```
-
-## 🌗 Day / Night
-
-<img src="https://aka.doubaocdn.com/s/nyYa3dJ0iC" width="100%" alt="field by day, code by night" />
-
-<sub>Left: daylight — trucks, equipment, dust in the air. Right: night shift — screen glow, coffee, code that still doesn't run. The panda in the middle makes sure neither side crashes.</sub>
 
 ## 🎮 Character Sheet
 
@@ -160,7 +161,7 @@ Stuck? Ask in [Issues](https://github.com/Epiphany1024/Epiphany1024/issues). Hin
 ## 🥚 Easter Eggs
 
 - 🌌 A shooting star crosses the banner now and then — patience required
-- 🌗 The panda's notebook in the Day / Night piece is blank, because generated text always comes out crooked
+- 🌗 The panda's notebook in the top image is blank, because generated text always comes out crooked
 - 📊 The radar breathes and the 2026 node keeps pulsing
 - 📡 The spectrum bars on the live header never stop moving
 - 🔘 In the button lab the segmented control switches itself, the toggle flips, and the toast pops up
