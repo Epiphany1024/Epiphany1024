@@ -30,6 +30,12 @@ $ uptime
 online · occasionally slacking · zero downtime so far
 ```
 
+## 🌗 Day / Night
+
+<img src="https://aka.doubaocdn.com/s/nyYa3dJ0iC" width="100%" alt="field by day, code by night" />
+
+<sub>Left: daylight — trucks, equipment, dust in the air. Right: night shift — screen glow, coffee, code that still doesn't run. The panda in the middle makes sure neither side crashes.</sub>
+
 ## 🎮 Character Sheet
 
 | Stat | Level | Note |
@@ -154,6 +160,7 @@ Stuck? Ask in [Issues](https://github.com/Epiphany1024/Epiphany1024/issues). Hin
 ## 🥚 Easter Eggs
 
 - 🌌 A shooting star crosses the banner now and then — patience required
+- 🌗 The panda's notebook in the Day / Night piece is blank, because generated text always comes out crooked
 - 📊 The radar breathes and the 2026 node keeps pulsing
 - 📡 The spectrum bars on the live header never stop moving
 - 🔘 In the button lab the segmented control switches itself, the toggle flips, and the toast pops up
