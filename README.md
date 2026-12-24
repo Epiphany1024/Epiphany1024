@@ -1,5 +1,8 @@
 <div align="center">
 
+<a href="https://github.com/Epiphany1024"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-ff9ecd?style=flat-square" alt="中文" /></a>
+<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="https://img.shields.io/badge/English-33333f?style=flat-square" alt="English" /></a>
+
 <img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/banner-anime.svg" width="100%" alt="banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=FFB7D5&center=true&vCenter=true&width=620&lines=Slowly+but+surely.;One+small+commit+a+day.;Keep+learning%2C+keep+growing." alt="typing" />
