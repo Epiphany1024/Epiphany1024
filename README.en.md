@@ -2,8 +2,8 @@
 
 <img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/day-night.jpg" width="100%" alt="field by day, code by night" />
 
-<a href="https://github.com/Epiphany1024"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-5b7fa6?style=for-the-badge&labelColor=0b1b2e" alt="中文" /></a>
-<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="https://img.shields.io/badge/EN-22d3ee?style=for-the-badge&labelColor=0b1b2e" alt="English" /></a>
+<a href="https://github.com/Epiphany1024"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/zh.svg" width="38" alt="中文" /></a>
+<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/en.svg" width="38" alt="English" /></a>
 <a href="https://github.com/settings/appearance"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/sun.svg" width="38" alt="Light" /></a>
 <a href="https://github.com/settings/appearance"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/moon.svg" width="38" alt="Dark" /></a>
 
@@ -196,7 +196,7 @@
 - 🌌 A shooting star crosses the banner now and then — patience required
 - 🌗 The top image lives in `assets/day-night.jpg`; no more dead external link
 - 🖥 The terminal block is `assets/terminal-en.svg`, typed line by line, cursor blinking at the end
-- ☀️ The little sun and moon up top are hand-drawn too (`assets/sun.svg` / `assets/moon.svg`) — they only take you to the theme setting
+- ☀️ All four little icons up top are hand-drawn SVG: `assets/zh.svg`, `assets/en.svg`, `assets/sun.svg`, `assets/moon.svg` — no third-party badges
 - 🏅 The trophy wall is generated — it only counts real commits, not how well you talk
 - 📊 The radar breathes and the 2026 node keeps pulsing
 - 📡 The spectrum bars on the live header never stop moving
