@@ -67,6 +67,12 @@ online · occasionally slacking · zero downtime so far
 
 </div>
 
+## 🔘 Button Lab
+
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/buttons.svg" width="100%" alt="button lab" />
+
+> Built by following the *UI Cheatsheet* in [emilkowalski/skills](https://github.com/emilkowalski/skills): soft shadows instead of hard borders, `ease-out` only, `scale(0.97)` on press, tabular numbers, tighter tracking on big headings.
+
 ## 📜 Timeline
 
 | When | What happened |
@@ -150,6 +156,7 @@ Stuck? Ask in [Issues](https://github.com/Epiphany1024/Epiphany1024/issues). Hin
 - 🌌 A shooting star crosses the banner now and then — patience required
 - 📊 The radar breathes and the 2026 node keeps pulsing
 - 📡 The spectrum bars on the live header never stop moving
+- 🔘 In the button lab the segmented control switches itself, the toggle flips, and the toast pops up
 - 🐼 The panda banner from v1 is retired in `assets/banner.svg`
 - 🍬 Drop anything in [Issues](https://github.com/Epiphany1024/Epiphany1024/issues), I reply
 
