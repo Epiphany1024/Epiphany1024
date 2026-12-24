@@ -50,17 +50,17 @@ online · occasionally slacking · zero downtime so far
 | 🤖 AI tools | Research, refactors, getting things done faster |
 | 📚 LeetCode | The current training ground |
 
-## 📊 Data Panel · 3D
+## 📊 Data Panel
 
-<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/data-3d.svg" width="100%" alt="3D skill panel" />
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/data-3d.svg" width="100%" alt="data panel" />
+
+## 📡 Live Data
 
 <div align="center">
 
 <img height="160" src="https://github-readme-stats.vercel.app/api?username=Epiphany1024&show_icons=true&hide_border=true&theme=tokyonight&card_width=290" alt="stats" />
 <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Epiphany1024&layout=compact&hide_border=true&theme=tokyonight&card_width=290" alt="langs" />
 <img height="160" src="https://streak-stats.demolab.com?user=Epiphany1024&theme=tokyonight&hide_border=true&card_width=290" alt="streak" />
-
-<sub>↑ the 3D chart is self-assessed skill levels; the three cards below are live GitHub data</sub>
 
 </div>
 
@@ -144,7 +144,7 @@ Stuck? Ask in [Issues](https://github.com/Epiphany1024/Epiphany1024/issues). Hin
 ## 🥚 Easter Eggs
 
 - 🌌 A shooting star crosses the banner now and then — patience required
-- 📊 The 3D bars grow in one by one, left to right
+- 📊 The radar breathes and the 2026 node keeps pulsing
 - 🐼 The panda banner from v1 is retired in `assets/banner.svg`
 - 🍬 Drop anything in [Issues](https://github.com/Epiphany1024/Epiphany1024/issues), I reply
 
