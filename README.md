@@ -165,19 +165,28 @@
 | [Epiphany.github.io](https://github.com/Epiphany1024/Epiphany.github.io) | 个人主页（GitHub Pages） |
 | [Epiphany1024](https://github.com/Epiphany1024/Epiphany1024) | 就是你现在看的这一页 |
 
-## 🔭 项目展示
+## 🌾 星露谷存档
 
-<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/showcase-astroterm.svg" width="100%" alt="astroterm" />
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/stardew-save.svg" width="100%" alt="星露谷存档" />
 
-**astroterm** 是在终端里跑的一张真星图，纯 C 写的，用字符画出星星、行星、星座，连月相都能算。
+白天在田里，晚上下矿。游戏里是这样，我这儿也差不多：白天跑现场，晚上写代码。
 
-不是我的仓库，是最近在一点点啃的源码。想从里面偷三样东西：
+**任务板 · 春季 第 3 天**
 
-- 球面坐标怎么投成一张字符画
-- 纯文本每秒几十帧，性能是怎么省出来的
-- 一个命令行工具的 `--help` 和 Tab 补全该怎么写
+| 任务 | 类型 | 进度 |
+| :-- | :-- | :-- |
+| 攒够第一个 100 次 commit | 主线 | ▰▰▱▱▱ 进行中 |
+| 把 LeetCode 刷到 50 题 | 支线 | ▰▱▱▱▱ 刚开坑 |
+| 每天写 30 分钟 | 日常 | ▰▰▰▱▱ 连到第 3 天 |
+| 被陌生人 star 一次 | 隐藏 | 未解锁 |
 
-<p align="right"><a href="https://github.com/da-luce/astroterm"><img src="https://img.shields.io/badge/%E6%89%93%E5%BC%80%E4%BB%93%E5%BA%93-5b7fa6?style=for-the-badge&labelColor=0b1b2e&logo=github&logoColor=7fe3ff" alt="open repo" /></a></p>
+- 农场三块地就是那三个仓库，十九个月没种东西，最近刚翻土
+- 体力：白天满格，晚上 11 点以后靠咖啡续
+- 好感度：给代码 6/10，给自己 4/10
+
+> 冷知识：这游戏基本是一个人写的（ConcernedApe，四年半），像素画和音乐也自己弄。我啃代码卡住的时候就想这个：慢一点没事，别弃坑。
+
+<p align="right"><a href="https://www.stardewvalley.net/"><img src="https://img.shields.io/badge/%E5%8E%BB%E7%9C%8B%E7%9C%8B%E6%98%9F%E9%9C%B2%E8%B0%B7-5b7fa6?style=for-the-badge&labelColor=0b1b2e&logo=steam&logoColor=7fe3ff" alt="stardew" /></a></p>
 
 ## 💬 台词本
 
