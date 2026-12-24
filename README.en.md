@@ -2,14 +2,14 @@
 
 <img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/banner-cyber.svg" width="100%" alt="banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=22D3EE&center=true&vCenter=true&width=620&lines=Hello%2C+world.;One+commit+a+day.;Keep+shipping." alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=22D3EE&center=true&vCenter=true&width=620&lines=Hello%2C+world.;Java+%26+Python.;Keep+shipping." alt="typing" />
 
 <a href="https://github.com/Epiphany1024"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-5b7fa6?style=flat-square&labelColor=0b1b2e" alt="中文" /></a>
 <a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="https://img.shields.io/badge/EN-22d3ee?style=flat-square&labelColor=0b1b2e" alt="English" /></a>
 ![visitors](https://komarev.com/ghpvc/?username=Epiphany1024&label=visitors&color=22d3ee&style=flat-square)
 [![Email](https://img.shields.io/badge/gxl2020%40126.com-0b1b2e?style=flat-square&logo=minutemailer&logoColor=22d3ee)](mailto:gxl2020@126.com)
 
-<sub>Hohhot, China · Field service / industrial equipment sourcing · self-taught coding</sub>
+<sub>Inner Mongolia, China · Field service / industrial equipment sourcing · self-taught coding</sub>
 
 </div>
 
@@ -22,7 +22,7 @@ $ whoami
 Epiphany1024 — equipment sourcing by day, code by night
 
 $ cat status.txt
-[learning]  Python / Git / LeetCode
+[learning]  Java / Python / LeetCode
 [building]  my LeetCode solutions repo
 [offline]   asleep the moment I hit the pillow
 
@@ -44,6 +44,7 @@ online · occasionally slacking · zero downtime so far
 
 | Item | Purpose |
 | :-- | :-- |
+| ☕ Java | Main language, starting from "it compiles" |
 | 🐍 Python | Small scripts, slowly turning into tools |
 | 🌿 Git | Version control, learning the conventions |
 | 📝 Markdown | Docs, and this page |
@@ -104,6 +105,7 @@ online · occasionally slacking · zero downtime so far
 
 | Symptom | Cause | Cure |
 | :-- | :-- | :-- |
+| `NullPointerException` | The object is null | Check for null before you reach |
 | `IndexError` | Out of range | Count the indices in your head first |
 | `IndentationError` | Tabs vs spaces | One file, one style |
 | Nothing changed | Didn't save / didn't pull | Ctrl+S and `git pull` are two bars of soap |
