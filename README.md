@@ -165,6 +165,20 @@
 | [Epiphany.github.io](https://github.com/Epiphany1024/Epiphany.github.io) | 个人主页（GitHub Pages） |
 | [Epiphany1024](https://github.com/Epiphany1024/Epiphany1024) | 就是你现在看的这一页 |
 
+## 🔭 项目展示
+
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/showcase-astroterm.svg" width="100%" alt="astroterm" />
+
+**astroterm** 是在终端里跑的一张真星图，纯 C 写的，用字符画出星星、行星、星座，连月相都能算。
+
+不是我的仓库，是最近在一点点啃的源码。想从里面偷三样东西：
+
+- 球面坐标怎么投成一张字符画
+- 纯文本每秒几十帧，性能是怎么省出来的
+- 一个命令行工具的 `--help` 和 Tab 补全该怎么写
+
+<p align="right"><a href="https://github.com/da-luce/astroterm"><img src="https://img.shields.io/badge/%E6%89%93%E5%BC%80%E4%BB%93%E5%BA%93-5b7fa6?style=for-the-badge&labelColor=0b1b2e&logo=github&logoColor=7fe3ff" alt="open repo" /></a></p>
+
 ## 💬 台词本
 
 <div align="center">
@@ -198,6 +212,7 @@
 - 🌗 头图来自 `assets/day-night.jpg`，现在已经不怕外链失效
 - 🖥 终端那一块是自己画的 `assets/terminal.svg`，标题栏那行 Hello，World！！！ 是手写的，内容会一行行打出来，最后光标一直闪
 - ☀️ 全页六个小图标全是手画的 SVG：`assets/zh.svg`、`assets/en.svg`、`assets/sun.svg`、`assets/moon.svg`，顶部四个、页脚两个，没用一个第三方徽章
+- 🔭 项目展示里那张星图卡片也是手画的，会呼吸的那三个点是我加的，原项目里没有
 - 🏅 奖杯墙是自动生成的，只看真实提交，不看你多会说
 - 📊 数据面板里雷达图会呼吸，曲线上的 2026 节点在跳
 - 📡 实时数据条上那排频谱会一直动，是真的在「跳」
