@@ -2,14 +2,14 @@
 
 <img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/banner-cyber.svg" width="100%" alt="banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=22D3EE&center=true&vCenter=true&width=620&lines=Hello%2C+world.;One+commit+a+day.;Keep+shipping." alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=22D3EE&center=true&vCenter=true&width=620&lines=Hello%2C+world.;Java+%26+Python.;Keep+shipping." alt="typing" />
 
 <a href="https://github.com/Epiphany1024"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-22d3ee?style=flat-square&labelColor=0b1b2e" alt="中文" /></a>
 <a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="https://img.shields.io/badge/EN-5b7fa6?style=flat-square&labelColor=0b1b2e" alt="English" /></a>
 ![visitors](https://komarev.com/ghpvc/?username=Epiphany1024&label=visitors&color=22d3ee&style=flat-square)
 [![Email](https://img.shields.io/badge/gxl2020%40126.com-0b1b2e?style=flat-square&logo=minutemailer&logoColor=22d3ee)](mailto:gxl2020@126.com)
 
-<sub>呼和浩特 · 现场服务 / 工业设备采购 · 自学编程中</sub>
+<sub>内蒙古自治区 · 现场服务 / 工业设备采购 · 自学编程中</sub>
 
 </div>
 
@@ -22,7 +22,7 @@ $ whoami
 天才小熊猫 · 白天跑现场，晚上写代码
 
 $ cat status.txt
-[learning]  Python / Git / LeetCode
+[learning]  Java / Python / LeetCode
 [building]  LeetCode 题解仓库
 [offline]   一沾枕头就睡
 
@@ -44,6 +44,7 @@ $ uptime
 
 | 装备 | 用途 |
 | :-- | :-- |
+| ☕ Java | 主力语言，从「能编译」开始练 |
 | 🐍 Python | 写小脚本，慢慢往「小工具」上靠 |
 | 🌿 Git | 版本管理，正在学提交规范 |
 | 📝 Markdown | 写文档、写这一页 |
@@ -97,13 +98,14 @@ $ uptime
 | `Ctrl + S` | 保存进度，然后去睡觉 |
 | `Ctrl + Z` | 撤回昨天那句蠢话（无效） |
 | `Ctrl + A` | 全选今日待办，然后关掉 |
-| `Ctrl + C` | 拄见别人的方案，然后改成自己的 |
+| `Ctrl + C` | 看见别人的方案，然后改成自己的 |
 | `F5` | 刷新心情 |
 
 ## 🐛 Bug 博物馆
 
 | 症状 | 病因 | 药方 |
 | :-- | :-- | :-- |
+| `NullPointerException` | 对象是 null | 先判空，再动手 |
 | `IndexError` | 数组越界 | 先在脑子里数一遍下标 |
 | `IndentationError` | Tab 和空格混用 | 一个文件只用一种 |
 | 改了没生效 | 没保存 / 没 pull | Ctrl+S 和 `git pull` 是两块肥皂 |
