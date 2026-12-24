@@ -4,10 +4,10 @@
 <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4C9A34"/><stop offset="1" stop-color="#6BC24A"/></linearGradient>
 <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE08A"/><stop offset="1" stop-color="#C98A1E"/></linearGradient>
 <clipPath id="sc"><rect x="34" y="84" width="300" height="206"/></clipPath>
-<g id="pl"><rect x="15" y="3" width="3" height="13" fill="#4C9A34"/><rect x="11" y="6" width="4" height="3" fill="#6BC24A"/><rect x="18" y="9" width="4" height="3" fill="#6BC24A"/><rect x="12" y="13" width="4" height="3" fill="#57A83C"/></g>
-<pattern id="c1" width="32" height="26" patternUnits="userSpaceOnUse"><rect x="0" y="16" width="32" height="10" fill="#74492C"/><rect x="0" y="16" width="32" height="2.5" fill="#8B5E3C"/><rect x="0" y="25" width="32" height="1" fill="#5E3A22"/><use xlink:href="#pl"/><rect x="14" y="1" width="5" height="5" fill="#E4593B"/></pattern>
-<pattern id="c2" width="32" height="26" patternUnits="userSpaceOnUse"><rect x="0" y="16" width="32" height="10" fill="#74492C"/><rect x="0" y="16" width="32" height="2.5" fill="#8B5E3C"/><rect x="0" y="25" width="32" height="1" fill="#5E3A22"/><use xlink:href="#pl"/><rect x="14" y="1" width="5" height="5" fill="#F2A33A"/></pattern>
-<pattern id="c3" width="32" height="26" patternUnits="userSpaceOnUse"><rect x="0" y="16" width="32" height="10" fill="#74492C"/><rect x="0" y="16" width="32" height="2.5" fill="#8B5E3C"/><rect x="0" y="25" width="32" height="1" fill="#5E3A22"/><use xlink:href="#pl"/><rect x="14" y="1" width="5" height="5" fill="#7B5CC4"/></pattern>
+<g id="pl"><rect x="13" y="5" width="3" height="9" fill="#4C9A34"/><rect x="9" y="8" width="4" height="3" fill="#6BC24A"/><rect x="16" y="10" width="4" height="3" fill="#6BC24A"/><rect x="12" y="12" width="4" height="2" fill="#57A83C"/></g>
+<pattern id="c1" width="30" height="24" patternUnits="userSpaceOnUse"><rect x="0" y="14" width="30" height="10" fill="#74492C"/><rect x="0" y="14" width="30" height="2" fill="#8B5E3C"/><rect x="3" y="18" width="7" height="1.5" fill="#684027"/><rect x="19" y="21" width="6" height="1.5" fill="#684027"/><use xlink:href="#pl"/><rect x="17" y="3" width="5" height="5" fill="#E4593B"/></pattern>
+<pattern id="c2" width="30" height="24" patternUnits="userSpaceOnUse"><rect x="0" y="14" width="30" height="10" fill="#74492C"/><rect x="0" y="14" width="30" height="2" fill="#8B5E3C"/><rect x="3" y="18" width="7" height="1.5" fill="#684027"/><rect x="19" y="21" width="6" height="1.5" fill="#684027"/><use xlink:href="#pl"/><rect x="17" y="3" width="5" height="5" fill="#F2A33A"/></pattern>
+<pattern id="c3" width="30" height="24" patternUnits="userSpaceOnUse"><rect x="0" y="14" width="30" height="10" fill="#74492C"/><rect x="0" y="14" width="30" height="2" fill="#8B5E3C"/><rect x="3" y="18" width="7" height="1.5" fill="#684027"/><rect x="19" y="21" width="6" height="1.5" fill="#684027"/><use xlink:href="#pl"/><rect x="17" y="3" width="5" height="5" fill="#7B5CC4"/></pattern>
 <g id="ht"><rect x="1" y="0" width="1" height="1"/><rect x="3" y="0" width="1" height="1"/><rect x="0" y="1" width="5" height="1"/><rect x="0" y="2" width="5" height="1"/><rect x="1" y="3" width="3" height="1"/><rect x="2" y="4" width="1" height="1"/></g>
 </defs>
 <rect width="900" height="380" rx="16" fill="#3B2415"/>
@@ -26,26 +26,26 @@
 <circle cx="292" cy="118" r="20" fill="#FFE082" opacity="0.35"><animate attributeName="opacity" values="0.12;0.4;0.12" dur="4s" begin="-1s" repeatCount="indefinite"/><animate attributeName="r" values="18;23;18" dur="4s" begin="-1s" repeatCount="indefinite"/></circle>
 <g fill="#FFFFFF" opacity="0.92"><rect x="168" y="102" width="46" height="9"/><rect x="176" y="95" width="28" height="9"/><rect x="236" y="92" width="34" height="8"/><rect x="244" y="86" width="18" height="8"/></g>
 <path d="M34 190 L96 150 L150 190 Z" fill="#9CCB7E"/><path d="M120 190 L186 156 L240 190 Z" fill="#8FC472"/>
-<rect x="34" y="188" width="300" height="102" fill="#7FC15C"/><rect x="34" y="188" width="300" height="6" fill="#68AE49"/>
-<rect x="58" y="150" width="88" height="58" fill="#F9EDD2" stroke="#D9BE8C" stroke-width="2"/>
-<path d="M50 152 L102 116 L154 152 Z" fill="#C0563B" stroke="#9C4A34" stroke-width="2"/>
-<rect x="126" y="122" width="11" height="24" fill="#9C4A34"/>
-<rect x="66" y="164" width="20" height="16" fill="#8FD3F4" stroke="#5C3A21" stroke-width="2"/>
-<rect x="96" y="176" width="20" height="32" fill="#8B5A2B" stroke="#5C3A21" stroke-width="2"/><rect x="110" y="190" width="3" height="3" fill="#F6E7C8"/>
-<rect x="40" y="190" width="288" height="26" fill="url(#c1)"/>
-<rect x="40" y="216" width="288" height="26" fill="url(#c2)"/>
-<rect x="40" y="242" width="288" height="26" fill="url(#c3)"/>
-<rect x="183" y="203" width="14" height="9" rx="3" fill="#FBF1DC" stroke="#C9A97A" stroke-width="1.5"/>
-<rect x="194" y="198" width="7" height="7" rx="2" fill="#FBF1DC" stroke="#C9A97A" stroke-width="1.5"/>
-<rect x="195" y="195" width="4" height="3" fill="#E4593B"/><rect x="201" y="201" width="3" height="2" fill="#F2A33A"/>
-<rect x="197" y="200" width="1.6" height="1.6" fill="#233018"/><rect x="186" y="212" width="2" height="4" fill="#F2A33A"/><rect x="192" y="212" width="2" height="4" fill="#F2A33A"/>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-7;0,0" dur="2.6s" begin="-0.9s" repeatCount="indefinite"/>
-<rect x="283" y="252" width="3" height="7" fill="#4C9A34"/><rect x="276" y="250" width="7" height="3" fill="#6BC24A"/>
-<ellipse cx="284" cy="274" rx="13" ry="12" fill="#8BD34F" stroke="#5FA832" stroke-width="2"/>
-<rect x="277" y="270" width="4" height="6" fill="#233018"/><rect x="287" y="270" width="4" height="6" fill="#233018"/>
-<rect x="278" y="271" width="2" height="2" fill="#EAF6FF"/><rect x="288" y="271" width="2" height="2" fill="#EAF6FF"/>
-<rect x="276" y="284" width="4" height="3" fill="#5FA832"/><rect x="288" y="284" width="4" height="3" fill="#5FA832"/></g>
-<g fill="#FFF6CC"><rect x="304" y="244" width="3" height="11"/><rect x="300" y="248" width="11" height="3"/><animate attributeName="opacity" values="0;1;0" dur="2.2s" begin="-0.4s" repeatCount="indefinite"/></g>
+<rect x="34" y="186" width="300" height="104" fill="#7FC15C"/><rect x="34" y="186" width="300" height="5" fill="#68AE49"/>
+<rect x="58" y="148" width="88" height="54" fill="#F9EDD2" stroke="#D9BE8C" stroke-width="2"/>
+<path d="M50 150 L102 114 L154 150 Z" fill="#C0563B" stroke="#9C4A34" stroke-width="2"/>
+<rect x="126" y="120" width="11" height="24" fill="#9C4A34"/>
+<rect x="66" y="160" width="20" height="16" fill="#8FD3F4" stroke="#5C3A21" stroke-width="2"/>
+<rect x="96" y="172" width="20" height="30" fill="#8B5A2B" stroke="#5C3A21" stroke-width="2"/><rect x="110" y="186" width="3" height="3" fill="#F6E7C8"/>
+<rect x="40" y="194" width="288" height="24" fill="url(#c1)"/>
+<rect x="40" y="218" width="288" height="24" fill="url(#c2)"/>
+<rect x="40" y="242" width="288" height="24" fill="url(#c3)"/>
+<rect x="40" y="266" width="288" height="24" fill="url(#c1)"/>
+<rect x="183" y="199" width="14" height="9" rx="3" fill="#FBF1DC" stroke="#C9A97A" stroke-width="1.5"/>
+<rect x="194" y="194" width="7" height="7" rx="2" fill="#FBF1DC" stroke="#C9A97A" stroke-width="1.5"/>
+<rect x="195" y="191" width="4" height="3" fill="#E4593B"/><rect x="201" y="197" width="3" height="2" fill="#F2A33A"/>
+<rect x="197" y="196" width="1.6" height="1.6" fill="#233018"/><rect x="186" y="208" width="2" height="4" fill="#F2A33A"/><rect x="192" y="208" width="2" height="4" fill="#F2A33A"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-6;0,0" dur="2.6s" begin="-0.9s" repeatCount="indefinite"/>
+<rect x="265" y="270" width="3" height="7" fill="#4C9A34"/><rect x="258" y="268" width="7" height="3" fill="#6BC24A"/>
+<ellipse cx="266" cy="288" rx="12" ry="11" fill="#8BD34F" stroke="#5FA832" stroke-width="2"/>
+<rect x="259" y="284" width="4" height="6" fill="#233018"/><rect x="269" y="284" width="4" height="6" fill="#233018"/>
+<rect x="260" y="285" width="2" height="2" fill="#EAF6FF"/><rect x="270" y="285" width="2" height="2" fill="#EAF6FF"/></g>
+<g fill="#FFF6CC"><rect x="290" y="262" width="3" height="10"/><rect x="287" y="265" width="10" height="3"/><animate attributeName="opacity" values="0;1;0" dur="2.2s" begin="-0.4s" repeatCount="indefinite"/></g>
 </g>
 <rect x="34" y="84" width="300" height="206" fill="none" stroke="#5C3A21" stroke-width="3"/>
 <g>
