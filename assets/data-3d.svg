@@ -76,22 +76,22 @@
     <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.45s" fill="freeze"/>
     <animateTransform attributeName="transform" type="translate" values="0 55; 0 0" dur="0.9s" begin="0.45s" fill="freeze"/>
     <ellipse cx="213" cy="384" rx="48" ry="7" fill="#22d3ee" opacity="0.16"/>
-    <rect x="170" y="300" width="70" height="80" fill="url(#front)"/>
-    <polygon points="170,300 186,288 256,288 240,300" fill="#4df0ff" opacity="0.92"/>
-    <polygon points="240,300 256,288 256,368 240,380" fill="#062733"/>
-    <text x="213" y="278" font-size="14" font-weight="700" fill="#7fe3ff" text-anchor="middle" font-family="'Inter','Segoe UI',Arial,sans-serif">2/5</text>
-    <text x="213" y="405" font-size="12.5" fill="#a8c8de" text-anchor="middle" font-family="'Inter','PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif">Python</text>
+    <rect x="170" y="220" width="70" height="160" fill="url(#front)"/>
+    <polygon points="170,220 186,208 256,208 240,220" fill="#4df0ff" opacity="0.92"/>
+    <polygon points="240,220 256,208 256,368 240,380" fill="#062733"/>
+    <text x="213" y="198" font-size="14" font-weight="700" fill="#7fe3ff" text-anchor="middle" font-family="'Inter','Segoe UI',Arial,sans-serif">4/5</text>
+    <text x="213" y="405" font-size="12.5" fill="#a8c8de" text-anchor="middle" font-family="'Inter','PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif">Java</text>
   </g>
 
   <g opacity="0">
     <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.7s" fill="freeze"/>
     <animateTransform attributeName="transform" type="translate" values="0 55; 0 0" dur="0.9s" begin="0.7s" fill="freeze"/>
     <ellipse cx="313" cy="384" rx="48" ry="7" fill="#22d3ee" opacity="0.16"/>
-    <rect x="270" y="340" width="70" height="40" fill="url(#front)"/>
-    <polygon points="270,340 286,328 356,328 340,340" fill="#4df0ff" opacity="0.92"/>
-    <polygon points="340,340 356,328 356,368 340,380" fill="#062733"/>
-    <text x="313" y="318" font-size="14" font-weight="700" fill="#7fe3ff" text-anchor="middle" font-family="'Inter','Segoe UI',Arial,sans-serif">1/5</text>
-    <text x="313" y="405" font-size="12.5" fill="#a8c8de" text-anchor="middle" font-family="'Inter','PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif">Git</text>
+    <rect x="270" y="260" width="70" height="120" fill="url(#front)"/>
+    <polygon points="270,260 286,248 356,248 340,260" fill="#4df0ff" opacity="0.92"/>
+    <polygon points="340,260 356,248 356,368 340,380" fill="#062733"/>
+    <text x="313" y="238" font-size="14" font-weight="700" fill="#7fe3ff" text-anchor="middle" font-family="'Inter','Segoe UI',Arial,sans-serif">3/5</text>
+    <text x="313" y="405" font-size="12.5" fill="#a8c8de" text-anchor="middle" font-family="'Inter','PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif">Python</text>
   </g>
 
   <g opacity="0">
