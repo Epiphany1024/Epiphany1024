@@ -51,14 +51,42 @@ online · occasionally slacking · zero downtime so far
 
 ## 🧰 Gear
 
-| Item | Purpose |
-| :-- | :-- |
-| ☕ Java | Main language, starting from "it compiles" |
-| 🐍 Python | Small scripts, slowly turning into tools |
-| 🌿 Git | Version control, learning the conventions |
-| 📝 Markdown | Docs, and this page |
-| 🤖 AI tools | Research, refactors, getting things done faster |
-| 📚 LeetCode | The current training ground |
+<div align="center">
+
+<kbd>
+<kbd>LANGUAGES</kbd><br/><br/>
+<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" />
+&nbsp;
+<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" />
+</kbd>
+
+&nbsp;&nbsp;
+
+<kbd>
+<kbd>TOOLS</kbd><br/><br/>
+<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" />
+&nbsp;
+<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code" />
+&nbsp;
+<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" alt="IntelliJ" />
+</kbd>
+
+&nbsp;&nbsp;
+
+<kbd>
+<kbd>LEARNING</kbd><br/><br/>
+<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" />
+&nbsp;
+<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" />
+&nbsp;
+<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/markdown/markdown-original.svg" alt="Markdown" />
+</kbd>
+
+<br/><br/>
+
+<sub>Java is the main one, Python comes easy, the rest are still at "just installed the environment".</sub>
+
+</div>
 
 ## 📊 Data Panel
 
@@ -75,6 +103,16 @@ online · occasionally slacking · zero downtime so far
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Epiphany1024&show_icons=true&hide_border=false&border_color=0B2133&border_radius=14&bg_color=20,05090F,0B2133&title_color=22D3EE&text_color=A8C8DE&icon_color=7FE3FF&card_width=285" alt="stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Epiphany1024&layout=compact&hide_border=false&border_color=0B2133&border_radius=14&bg_color=20,05090F,0B2133&title_color=22D3EE&text_color=A8C8DE&card_width=285" alt="langs" />
 <img height="165" src="https://streak-stats.demolab.com?user=Epiphany1024&background=0B2133&border=0B2133&border_radius=14&stroke=22D3EE&ring=22D3EE&fire=7FE3FF&currStreakNum=EAF6FF&currStreakLabel=22D3EE&sideNums=A8C8DE&sideLabels=5B7FA6&dates=5B7FA6&card_width=285" alt="streak" />
+
+</div>
+
+## 🏅 Trophy Wall
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Epiphany1024&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=6&margin-h=6" alt="trophies" />
+
+<sub>Most of them are grey right now — it only counts real commits. Every lit one is one you actually earned.</sub>
 
 </div>
 
@@ -168,6 +206,7 @@ online · occasionally slacking · zero downtime so far
 
 - 🌌 A shooting star crosses the banner now and then — patience required
 - 🌗 The top image lives in `assets/day-night.jpg`; no more dead external link
+- 🏅 The trophy wall is generated — it only counts real commits, not how well you talk
 - 📊 The radar breathes and the 2026 node keeps pulsing
 - 📡 The spectrum bars on the live header never stop moving
 - 🐼 The panda banner from v1 is retired in `assets/banner.svg`
