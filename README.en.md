@@ -50,11 +50,19 @@ online · occasionally slacking · zero downtime so far
 | 🤖 AI tools | Research, refactors, getting things done faster |
 | 📚 LeetCode | The current training ground |
 
-## 📊 Data Panel
+## 📊 Data Panel · 3D
 
-| 📈 Overview | 🧠 Languages | 🔥 Streak |
-| :--: | :--: | :--: |
-| <img height="160" src="https://github-readme-stats.vercel.app/api?username=Epiphany1024&show_icons=true&hide_border=true&theme=tokyonight&card_width=290" alt="stats" /> | <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Epiphany1024&layout=compact&hide_border=true&theme=tokyonight&card_width=290" alt="langs" /> | <img height="160" src="https://streak-stats.demolab.com?user=Epiphany1024&theme=tokyonight&hide_border=true&card_width=290" alt="streak" /> |
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/data-3d.svg" width="100%" alt="3D skill panel" />
+
+<div align="center">
+
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=Epiphany1024&show_icons=true&hide_border=true&theme=tokyonight&card_width=290" alt="stats" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Epiphany1024&layout=compact&hide_border=true&theme=tokyonight&card_width=290" alt="langs" />
+<img height="160" src="https://streak-stats.demolab.com?user=Epiphany1024&theme=tokyonight&hide_border=true&card_width=290" alt="streak" />
+
+<sub>↑ the 3D chart is self-assessed skill levels; the three cards below are live GitHub data</sub>
+
+</div>
 
 ## 📜 Timeline
 
@@ -79,6 +87,31 @@ online · occasionally slacking · zero downtime so far
 1. `git pull` before you commit — don't create your own problems
 2. No secrets in the repo; `.env` is ignored, always
 3. Name branches properly, no `test1` / `test2`
+
+## ⌨️ Life Shortcuts
+
+| Shortcut | What it really does |
+| :-- | :-- |
+| `Ctrl + S` | Save progress, then go to bed |
+| `Ctrl + Z` | Undo yesterday's dumb sentence (won't work) |
+| `Ctrl + A` | Select today's todo list, then close it |
+| `Ctrl + C` | Copy someone's solution, then make it mine |
+| `F5` | Refresh my mood |
+
+## 🐛 Bug Museum
+
+| Symptom | Cause | Cure |
+| :-- | :-- | :-- |
+| `IndexError` | Out of range | Count the indices in your head first |
+| `IndentationError` | Tabs vs spaces | One file, one style |
+| Nothing changed | Didn't save / didn't pull | Ctrl+S and `git pull` are two bars of soap |
+| Works on my machine | Different environment | Ask "what version are you on" |
+
+## 🧩 A Tiny Riddle
+
+> One line of code. Delete it and the program still runs. Keep it and the program still runs. But without it, you can't sleep. What is it?
+
+Stuck? Ask in [Issues](https://github.com/Epiphany1024/Epiphany1024/issues). Hint: it's a comment.
 
 ## 🗂 Repositories
 
@@ -111,8 +144,8 @@ online · occasionally slacking · zero downtime so far
 ## 🥚 Easter Eggs
 
 - 🌌 A shooting star crosses the banner now and then — patience required
+- 📊 The 3D bars grow in one by one, left to right
 - 🐼 The panda banner from v1 is retired in `assets/banner.svg`
 - 🍬 Drop anything in [Issues](https://github.com/Epiphany1024/Epiphany1024/issues), I reply
-- 🎧 When it's too much, close the laptop and come back tomorrow
 
 <div align="center"><sub>✧･ﾟ keep shipping ･ﾟ✧</sub></div>
