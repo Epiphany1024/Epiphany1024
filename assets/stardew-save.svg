@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380" font-family="'Fira Code','PingFang SC','Hiragino Sans GB','Microsoft YaHei',monospace">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A7DCF7"/><stop offset="1" stop-color="#DDF2FE"/></linearGradient>
+<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4C9A34"/><stop offset="1" stop-color="#6BC24A"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE08A"/><stop offset="1" stop-color="#C98A1E"/></linearGradient>
+<clipPath id="sc"><rect x="34" y="84" width="300" height="206"/></clipPath>
+<pattern id="c1" width="26" height="30" patternUnits="userSpaceOnUse"><rect x="0" y="21" width="26" height="9" fill="#74492C"/><rect x="0" y="21" width="26" height="2.5" fill="#8B5E3C"/><rect x="11" y="9" width="3" height="13" fill="#4C9A34"/><rect x="7" y="12" width="4" height="3" fill="#6BC24A"/><rect x="14" y="15" width="4" height="3" fill="#6BC24A"/><rect x="10" y="4" width="5" height="5" fill="#E4593B"/></pattern>
+<pattern id="c2" width="26" height="30" patternUnits="userSpaceOnUse"><rect x="0" y="21" width="26" height="9" fill="#74492C"/><rect x="0" y="21" width="26" height="2.5" fill="#8B5E3C"/><rect x="11" y="9" width="3" height="13" fill="#4C9A34"/><rect x="7" y="12" width="4" height="3" fill="#6BC24A"/><rect x="14" y="15" width="4" height="3" fill="#6BC24A"/><rect x="10" y="4" width="5" height="5" fill="#F2A33A"/></pattern>
+<pattern id="c3" width="26" height="30" patternUnits="userSpaceOnUse"><rect x="0" y="21" width="26" height="9" fill="#74492C"/><rect x="0" y="21" width="26" height="2.5" fill="#8B5E3C"/><rect x="11" y="9" width="3" height="13" fill="#4C9A34"/><rect x="7" y="12" width="4" height="3" fill="#6BC24A"/><rect x="14" y="15" width="4" height="3" fill="#6BC24A"/><rect x="10" y="4" width="5" height="5" fill="#7B5CC4"/></pattern>
+<g id="ht"><rect x="1" y="0" width="1" height="1"/><rect x="3" y="0" width="1" height="1"/><rect x="0" y="1" width="5" height="1"/><rect x="0" y="2" width="5" height="1"/><rect x="1" y="3" width="3" height="1"/><rect x="2" y="4" width="1" height="1"/></g>
+</defs>
+<rect width="900" height="380" rx="16" fill="#3B2415"/>
+<rect x="6" y="6" width="888" height="368" rx="12" fill="#8B5A2B"/>
+<rect x="12" y="12" width="876" height="356" rx="9" fill="#5C3A21"/>
+<rect x="18" y="18" width="864" height="344" rx="6" fill="#F6E7C8"/>
+<rect x="18" y="18" width="864" height="344" rx="6" fill="none" stroke="#E8D2AB" stroke-width="2"/>
+<rect x="26" y="26" width="8" height="8" rx="2" fill="#C9A97A"/><rect x="866" y="26" width="8" height="8" rx="2" fill="#C9A97A"/><rect x="26" y="346" width="8" height="8" rx="2" fill="#C9A97A"/><rect x="866" y="346" width="8" height="8" rx="2" fill="#C9A97A"/>
+<text x="34" y="54" font-size="20" font-weight="700" fill="#3B2415" letter-spacing="2">星露谷存档</text>
+<text x="164" y="53" font-size="10.5" fill="#A9886A" letter-spacing="2.4">STARDEW VALLEY · SAVE FILE 01</text>
+<text x="866" y="54" font-size="12" fill="#A9886A" text-anchor="end" letter-spacing="1">🌱 第 3 年 · 春季 · 第 3 天</text>
+<line x1="34" y1="68" x2="866" y2="68" stroke="#D8BD93" stroke-width="2" stroke-dasharray="7 6"/>
+<g clip-path="url(#sc)">
+<rect x="34" y="84" width="300" height="206" fill="url(#sky)"/>
+<circle cx="292" cy="118" r="13" fill="#FFE082"/><circle cx="292" cy="118" r="13" fill="none" stroke="#FFD24A" stroke-width="2"/>
+<circle cx="292" cy="118" r="20" fill="#FFE082" opacity="0.35"><animate attributeName="opacity" values="0.12;0.4;0.12" dur="4s" begin="-1s" repeatCount="indefinite"/><animate attributeName="r" values="18;23;18" dur="4s" begin="-1s" repeatCount="indefinite"/></circle>
+<g fill="#FFFFFF" opacity="0.92"><rect x="168" y="102" width="46" height="9"/><rect x="176" y="95" width="28" height="9"/><rect x="236" y="92" width="34" height="8"/><rect x="244" y="86" width="18" height="8"/></g>
+<path d="M34 190 L96 150 L150 190 Z" fill="#9CCB7E"/><path d="M120 190 L186 156 L240 190 Z" fill="#8FC472"/>
+<rect x="34" y="188" width="300" height="102" fill="#7FC15C"/><rect x="34" y="188" width="300" height="6" fill="#68AE49"/>
+<rect x="58" y="150" width="88" height="58" fill="#F9EDD2" stroke="#D9BE8C" stroke-width="2"/>
+<path d="M50 152 L102 116 L154 152 Z" fill="#C0563B" stroke="#9C4A34" stroke-width="2"/>
+<rect x="126" y="122" width="11" height="24" fill="#9C4A34"/>
+<rect x="66" y="164" width="20" height="16" fill="#8FD3F4" stroke="#5C3A21" stroke-width="2"/>
+<rect x="96" y="176" width="20" height="32" fill="#8B5A2B" stroke="#5C3A21" stroke-width="2"/><rect x="110" y="190" width="3" height="3" fill="#F6E7C8"/>
+<rect x="183" y="201" width="14" height="9" rx="3" fill="#FBF1DC" stroke="#C9A97A" stroke-width="1.5"/>
+<rect x="194" y="196" width="7" height="7" rx="2" fill="#FBF1DC" stroke="#C9A97A" stroke-width="1.5"/>
+<rect x="195" y="193" width="4" height="3" fill="#E4593B"/><rect x="201" y="199" width="3" height="2" fill="#F2A33A"/>
+<rect x="197" y="198" width="1.6" height="1.6" fill="#233018"/><rect x="186" y="210" width="2" height="4" fill="#F2A33A"/><rect x="192" y="210" width="2" height="4" fill="#F2A33A"/>
+<rect x="40" y="195" width="288" height="30" fill="url(#c1)"/>
+<rect x="40" y="225" width="288" height="30" fill="url(#c2)"/>
+<rect x="40" y="255" width="288" height="30" fill="url(#c3)"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,258;0,252;0,258" dur="2.6s" begin="-0.9s" repeatCount="indefinite"/>
+<rect x="257" y="236" width="3" height="7" fill="#4C9A34"/><rect x="250" y="234" width="7" height="3" fill="#6BC24A"/>
+<ellipse cx="258" cy="258" rx="13" ry="12" fill="#8BD34F" stroke="#5FA832" stroke-width="2"/>
+<rect x="251" y="254" width="4" height="6" fill="#233018"/><rect x="261" y="254" width="4" height="6" fill="#233018"/>
+<rect x="252" y="255" width="2" height="2" fill="#EAF6FF"/><rect x="262" y="255" width="2" height="2" fill="#EAF6FF"/>
+<rect x="250" y="267" width="4" height="4" fill="#5FA832"/><rect x="262" y="267" width="4" height="4" fill="#5FA832"/></g>
+<g fill="#FFF6CC"><rect x="276" y="230" width="3" height="11"/><rect x="272" y="234" width="11" height="3"/><animate attributeName="opacity" values="0;1;0" dur="2.2s" begin="-0.4s" repeatCount="indefinite"/></g>
+</g>
+<rect x="34" y="84" width="300" height="206" fill="none" stroke="#5C3A21" stroke-width="3"/>
+<g>
+<rect x="34" y="302" width="42" height="42" rx="4" fill="#FBF1DC" stroke="#5C3A21" stroke-width="2"/><rect x="37" y="305" width="36" height="36" rx="2" fill="#EFDCB8" opacity="0.55"/>
+<path d="M64 335 L50 315" stroke="#8B5A2B" stroke-width="3.4" stroke-linecap="round"/><path d="M42 316 Q53 307 64 316" stroke="#9FB3C8" stroke-width="4" fill="none" stroke-linecap="round"/>
+</g>
+<g>
+<rect x="84" y="302" width="42" height="42" rx="4" fill="#FBF1DC" stroke="#5C3A21" stroke-width="2"/><rect x="87" y="305" width="36" height="36" rx="2" fill="#EFDCB8" opacity="0.55"/>
+<path d="M114 335 L102 314" stroke="#8B5A2B" stroke-width="3.4" stroke-linecap="round"/><path d="M91 312 h11 v4 h-11 z" fill="#9FB3C8" stroke="#5C6B7A" stroke-width="1.2"/><path d="M91 312 h4 v9 h-4 z" fill="#9FB3C8" stroke="#5C6B7A" stroke-width="1.2"/>
+</g>
+<g>
+<rect x="134" y="302" width="42" height="42" rx="4" fill="#FBF1DC" stroke="#5C3A21" stroke-width="2"/><rect x="137" y="305" width="36" height="36" rx="2" fill="#EFDCB8" opacity="0.55"/>
+<path d="M143 335 L166 312" stroke="#8B5A2B" stroke-width="3"/><path d="M166 312 q6 9 1 15" stroke="#D8BD93" stroke-width="1.5" fill="none"/><circle cx="166" cy="328" r="2.5" fill="#E4593B"/>
+</g>
+<g>
+<rect x="184" y="302" width="42" height="42" rx="4" fill="#FBF1DC" stroke="#5C3A21" stroke-width="2"/><rect x="187" y="305" width="36" height="36" rx="2" fill="#EFDCB8" opacity="0.55"/>
+<path d="M205 306 L209 314 L209 326 L201 326 L201 314 Z" fill="#C7D6E4" stroke="#5C6B7A" stroke-width="1.4"/><rect x="204" y="310" width="2" height="14" fill="#9FB3C8"/>
+<rect x="196" y="326" width="18" height="4" rx="1" fill="#C98A1E" stroke="#A86F12" stroke-width="1"/><rect x="203" y="330" width="4" height="8" fill="#8B5A2B" stroke="#5C3A21" stroke-width="1"/><rect x="202" y="337" width="6" height="3" rx="1" fill="#C98A1E"/>
+</g>
+<g>
+<rect x="234" y="302" width="42" height="42" rx="4" fill="#FBF1DC" stroke="#5C3A21" stroke-width="2"/><rect x="237" y="305" width="36" height="36" rx="2" fill="#EFDCB8" opacity="0.55"/>
+<circle cx="255" cy="323" r="9" fill="#E4593B" stroke="#B23B24" stroke-width="2"/><rect x="254" y="309" width="3" height="6" fill="#5C3A21"/><rect x="257" y="310" width="6" height="3" fill="#4C9A34"/>
+</g>
+<text x="356" y="104" font-size="10.5" fill="#A9886A" letter-spacing="2.4">FARMER · 农场主</text>
+<text x="356" y="136" font-size="27" font-weight="700" fill="#3B2415">天才小熊猫</text>
+<text x="356" y="160" font-size="12.5" fill="#7A5A3A">农场「熊猫谷」 · 内蒙古自治区 · 白天跑现场，夜里有矿</text>
+<circle cx="365" cy="184" r="9" fill="url(#gold)" stroke="#A86F12" stroke-width="2"/>
+<text x="365" y="188" font-size="9" font-weight="700" fill="#7A4A0A" text-anchor="middle">g</text>
+<text x="382" y="190" font-size="19" font-weight="700" fill="#C98A1E">12,480</text>
+<text x="468" y="189" font-size="11" fill="#A9886A">存款：十九个月没涨，最近开始动了</text>
+<text x="674" y="189" font-size="11" fill="#A9886A">好感度</text>
+<use xlink:href="#ht" xmlns:xlink="http://www.w3.org/1999/xlink" transform="translate(712,180) scale(1.7)" fill="#E4593B"/>
+<use xlink:href="#ht" xmlns:xlink="http://www.w3.org/1999/xlink" transform="translate(725.4,180) scale(1.7)" fill="#E4593B"/>
+<use xlink:href="#ht" xmlns:xlink="http://www.w3.org/1999/xlink" transform="translate(738.8,180) scale(1.7)" fill="#E4593B"/>
+<use xlink:href="#ht" xmlns:xlink="http://www.w3.org/1999/xlink" transform="translate(752.2,180) scale(1.7)" fill="#E4593B"/>
+<use xlink:href="#ht" xmlns:xlink="http://www.w3.org/1999/xlink" transform="translate(765.6,180) scale(1.7)" fill="#E4593B"/>
+<use xlink:href="#ht" xmlns:xlink="http://www.w3.org/1999/xlink" transform="translate(779,180) scale(1.7)" fill="#E4593B"/>
+<use xlink:href="#ht" xmlns:xlink="http://www.w3.org/1999/xlink" transform="translate(792.4,180) scale(1.7)" fill="#DDC6A0"/>
+<use xlink:href="#ht" xmlns:xlink="http://www.w3.org/1999/xlink" transform="translate(805.8,180) scale(1.7)" fill="#DDC6A0"/>
+<use xlink:href="#ht" xmlns:xlink="http://www.w3.org/1999/xlink" transform="translate(819.2,180) scale(1.7)" fill="#DDC6A0"/>
+<use xlink:href="#ht" xmlns:xlink="http://www.w3.org/1999/xlink" transform="translate(832.6,180) scale(1.7)" fill="#DDC6A0"/>
+<text x="356" y="218" font-size="12" fill="#7A5A3A">体力</text>
+<rect x="398" y="207" width="468" height="14" rx="7" fill="#E4D0AC" stroke="#C9A97A" stroke-width="1.5"/>
+<rect x="400" y="209" width="366" height="10" rx="5" fill="url(#bar)"/>
+<rect x="400" y="209" width="366" height="10" rx="5" fill="#FFFFFF" opacity="0.18"><animate attributeName="opacity" values="0.05;0.3;0.05" dur="3.2s" begin="-1.4s" repeatCount="indefinite"/></rect>
+<line x1="441.5" y1="209" x2="441.5" y2="219" stroke="#F6E7C8" stroke-width="1.2" opacity="0.55"/><line x1="483" y1="209" x2="483" y2="219" stroke="#F6E7C8" stroke-width="1.2" opacity="0.55"/><line x1="524.5" y1="209" x2="524.5" y2="219" stroke="#F6E7C8" stroke-width="1.2" opacity="0.55"/><line x1="566" y1="209" x2="566" y2="219" stroke="#F6E7C8" stroke-width="1.2" opacity="0.55"/><line x1="607.5" y1="209" x2="607.5" y2="219" stroke="#F6E7C8" stroke-width="1.2" opacity="0.55"/><line x1="649" y1="209" x2="649" y2="219" stroke="#F6E7C8" stroke-width="1.2" opacity="0.55"/><line x1="690.5" y1="209" x2="690.5" y2="219" stroke="#F6E7C8" stroke-width="1.2" opacity="0.55"/><line x1="732" y1="209" x2="732" y2="219" stroke="#F6E7C8" stroke-width="1.2" opacity="0.55"/><line x1="773.5" y1="209" x2="773.5" y2="219" stroke="#F6E7C8" stroke-width="1.2" opacity="0.55"/>
+<text x="356" y="249" font-size="12" fill="#7A5A3A">耕种</text><rect x="402" y="240" width="382" height="11" rx="5.5" fill="#E4D0AC" stroke="#C9A97A" stroke-width="1.2"/><rect x="404" y="242" width="149.6" height="7" rx="3.5" fill="url(#bar)"/><text x="792" y="249" font-size="10" fill="#A9886A">写代码</text><text x="866" y="250" font-size="11.5" font-weight="700" fill="#7A5A3A" text-anchor="end">4</text>
+<text x="356" y="269" font-size="12" fill="#7A5A3A">采矿</text><rect x="402" y="260" width="382" height="11" rx="5.5" fill="#E4D0AC" stroke="#C9A97A" stroke-width="1.2"/><rect x="404" y="262" width="112.2" height="7" rx="3.5" fill="url(#bar)"/><text x="792" y="269" font-size="10" fill="#A9886A">刷题</text><text x="866" y="270" font-size="11.5" font-weight="700" fill="#7A5A3A" text-anchor="end">3</text>
+<text x="356" y="289" font-size="12" fill="#7A5A3A">觅食</text><rect x="402" y="280" width="382" height="11" rx="5.5" fill="#E4D0AC" stroke="#C9A97A" stroke-width="1.2"/><rect x="404" y="282" width="74.8" height="7" rx="3.5" fill="url(#bar)"/><text x="792" y="289" font-size="10" fill="#A9886A">读源码</text><text x="866" y="290" font-size="11.5" font-weight="700" fill="#7A5A3A" text-anchor="end">2</text>
+<text x="356" y="309" font-size="12" fill="#7A5A3A">钓鱼</text><rect x="402" y="300" width="382" height="11" rx="5.5" fill="#E4D0AC" stroke="#C9A97A" stroke-width="1.2"/><rect x="404" y="302" width="74.8" height="7" rx="3.5" fill="url(#bar)"/><text x="792" y="309" font-size="10" fill="#A9886A">等灵感</text><text x="866" y="310" font-size="11.5" font-weight="700" fill="#7A5A3A" text-anchor="end">2</text>
+<text x="356" y="329" font-size="12" fill="#7A5A3A">战斗</text><rect x="402" y="320" width="382" height="11" rx="5.5" fill="#E4D0AC" stroke="#C9A97A" stroke-width="1.2"/><rect x="404" y="322" width="37.4" height="7" rx="3.5" fill="url(#bar)"/><text x="792" y="329" font-size="10" fill="#A9886A">修 Bug</text><text x="866" y="330" font-size="11.5" font-weight="700" fill="#7A5A3A" text-anchor="end">1</text>
+<text x="356" y="352" font-size="10.5" fill="#A9886A" letter-spacing="1">存档状态：在线 · 第 3 年 · 未弃坑</text>
+<g fill="#68AE49" opacity="0.8"><rect x="806" y="344" width="4" height="7"/><rect x="814" y="341" width="4" height="10"/><rect x="822" y="345" width="4" height="6"/></g>
+</svg>
