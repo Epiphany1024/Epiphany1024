@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="anime night sakura banner">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#160d29"/>
+      <stop offset="0.48" stop-color="#3a1a4d"/>
+      <stop offset="1" stop-color="#8a3f6d"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe9f6" stop-opacity="0.95"/>
+      <stop offset="0.55" stop-color="#ffb7d5" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ffb7d5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff9ecd" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffd9ea" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#ff9ecd" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="260" rx="24" fill="url(#night)"/>
+  <circle cx="706" cy="86" r="118" fill="url(#moonGlow)"/>
+  <circle cx="706" cy="86" r="44" fill="#ffeff7" opacity="0.92"/>
+  <circle cx="722" cy="74" r="44" fill="#2a1338" opacity="0.55"/>
+
+  <g fill="#ffe9f6">
+    <circle cx="120" cy="38" r="1.8"><animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="248" cy="60" r="1.4"><animate attributeName="opacity" values="1;0.15;1" dur="4.2s" repeatCount="indefinite"/></circle>
+    <circle cx="392" cy="30" r="2"><animate attributeName="opacity" values="0.3;0.95;0.3" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="540" cy="52" r="1.5"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="838" cy="196" r="1.8"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="470" cy="212" r="1.4"><animate attributeName="opacity" values="0.8;0.2;0.8" dur="5s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <g stroke="#4b2a3f" stroke-width="7" fill="none" stroke-linecap="round">
+    <path d="M902 12 C 840 26 790 48 742 88"/>
+    <path d="M812 40 C 818 62 816 78 806 98"/>
+  </g>
+  <g fill="#ffb7d5">
+    <circle cx="806" cy="102" r="9"><animate attributeName="r" values="9;10.5;9" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="866" cy="30" r="7"><animate attributeName="r" values="7;8.4;7" dur="4.4s" repeatCount="indefinite"/></circle>
+    <circle cx="746" cy="92" r="6" opacity="0.85"/>
+    <circle cx="812" cy="44" r="5" opacity="0.7"/>
+  </g>
+  <g fill="#ffe0ef">
+    <circle cx="806" cy="102" r="3"/><circle cx="866" cy="30" r="2.4"/><circle cx="746" cy="92" r="2"/>
+  </g>
+
+  <g>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0; 46 210" dur="9s" repeatCount="indefinite"/>
+      <path d="M0 0 C6 -5 14 -2 14 5 C14 12 6 15 0 9 Z" fill="#ffb7d5" opacity="0.85" transform="translate(196,26) rotate(18)"/>
+    </g>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0; -34 190" dur="11s" repeatCount="indefinite"/>
+      <path d="M0 0 C6 -5 14 -2 14 5 C14 12 6 15 0 9 Z" fill="#ffc9de" opacity="0.75" transform="translate(352,10) rotate(-24)"/>
+    </g>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0; 26 200" dur="13s" repeatCount="indefinite"/>
+      <path d="M0 0 C6 -5 14 -2 14 5 C14 12 6 15 0 9 Z" fill="#ff9ecd" opacity="0.7" transform="translate(478,54) rotate(40)"/>
+    </g>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0; -20 170" dur="10s" repeatCount="indefinite"/>
+      <path d="M0 0 C6 -5 14 -2 14 5 C14 12 6 15 0 9 Z" fill="#ffd9ea" opacity="0.8" transform="translate(620,34) rotate(-12)"/>
+    </g>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0; 30 190" dur="12s" repeatCount="indefinite"/>
+      <path d="M0 0 C6 -5 14 -2 14 5 C14 12 6 15 0 9 Z" fill="#ffb7d5" opacity="0.65" transform="translate(760,120) rotate(28)"/>
+    </g>
+  </g>
+
+  <g font-family="'Hiragino Sans','Yu Gothic','PingFang SC','Microsoft YaHei',Arial,sans-serif">
+    <text x="64" y="72" font-size="12" letter-spacing="6" fill="#e6a8c8">SELF-TAUGHT · BUILDING IN PUBLIC</text>
+    <text x="62" y="128" font-size="44" font-weight="700" fill="#ffffff" letter-spacing="2">天才小熊猫</text>
+    <text x="64" y="164" font-size="18" fill="#ffd9ea">毎日ちょっとずつ · 每天进步一点点</text>
+    <text x="64" y="196" font-size="13" fill="#cfa8c6" letter-spacing="2">HOHHOT · PYTHON · GIT · LEETCODE</text>
+  </g>
+  <rect x="62" y="212" width="300" height="1.6" fill="url(#line)"/>
+</svg>
