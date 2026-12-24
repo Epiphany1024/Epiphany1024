@@ -89,9 +89,11 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Epiphany1024&show_icons=true&hide_border=false&border_color=8B5A2B&border_radius=14&bg_color=20,F7E9C9,EFDDB6&title_color=3B2415&text_color=5C3A21&icon_color=C98B4B&locale=cn&card_width=285" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Epiphany1024&layout=compact&hide_border=false&border_color=8B5A2B&border_radius=14&bg_color=20,F7E9C9,EFDDB6&title_color=3B2415&text_color=5C3A21&locale=cn&card_width=285" alt="langs" />
-<img height="165" src="https://streak-stats.demolab.com?user=Epiphany1024&background=F7E9C9&border=8B5A2B&border_radius=14&stroke=8B5A2B&ring=E0A63C&fire=C6543F&currStreakNum=3B2415&currStreakLabel=8B5A2B&sideNums=5C3A21&sideLabels=8B5A2B&dates=9A7A55&locale=zh_Hans&card_width=285" alt="streak" />
+<img src="https://img.shields.io/github/last-commit/Epiphany1024/Epiphany1024?label=%E6%9C%80%E8%BF%91%E6%8F%90%E4%BA%A4&color=8B5A2B&labelColor=3B2415&style=for-the-badge" alt="last commit" />
+<img src="https://img.shields.io/github/stars/Epiphany1024/Epiphany1024?label=star&color=8B5A2B&labelColor=3B2415&style=for-the-badge" alt="stars" />
+<img src="https://img.shields.io/github/followers/Epiphany1024?label=%E5%85%B3%E6%B3%A8%E8%80%85&color=8B5A2B&labelColor=3B2415&style=for-the-badge" alt="followers" />
+
+<sub>三个数字是 GitHub 现拉的，改完这页，「最近提交」自己就动了。</sub>
 
 </div>
 
@@ -188,11 +190,9 @@
 
 <div align="center">
 
-> 「先跑通，再优化。」
->
-> 「今天不写，明天更难。」
->
-> 「今天种下的，明天才长出来。」
+<i>「先跑通，再优化。」</i><br/>
+<i>「今天不写，明天更难。」</i><br/>
+<i>「今天种下的，明天才长出来。」</i>
 
 </div>
 
@@ -200,7 +200,6 @@
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/%E5%86%99%E9%82%AE%E4%BB%B6-gxl2020%40126.com-E0A63C?style=for-the-badge&labelColor=3B2415&logo=minutemailer&logoColor=3B2415)](mailto:gxl2020@126.com)
 [![GitHub](https://img.shields.io/badge/Epiphany1024-8B5A2B?style=for-the-badge&logo=github&logoColor=F5CC72)](https://github.com/Epiphany1024)
 [![Issue](https://img.shields.io/badge/%E7%95%99%E8%A8%80-Issues-8B5A2B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Epiphany1024/Epiphany1024/issues)
 [![Top](https://img.shields.io/badge/%E5%9B%9E%E5%88%B0%E9%A1%B6%E9%83%A8-3B2415?style=for-the-badge&logo=github&logoColor=F5CC72)](https://github.com/Epiphany1024/Epiphany1024)
@@ -212,5 +211,7 @@
 <a href="https://github.com/settings/appearance"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/moon.svg" width="32" alt="暗色" /></a>
 
 </div>
+
+<div align="center"><sub>也欢迎写信：<a href="mailto:gxl2020@126.com">gxl2020@126.com</a></sub></div>
 
 <div align="center"><sub>✧･ﾟ 明天见，记得浇地 ･ﾟ✧</sub></div>

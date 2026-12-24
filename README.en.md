@@ -89,9 +89,11 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Epiphany1024&show_icons=true&hide_border=false&border_color=8B5A2B&border_radius=14&bg_color=20,F7E9C9,EFDDB6&title_color=3B2415&text_color=5C3A21&icon_color=C98B4B&card_width=285" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Epiphany1024&layout=compact&hide_border=false&border_color=8B5A2B&border_radius=14&bg_color=20,F7E9C9,EFDDB6&title_color=3B2415&text_color=5C3A21&card_width=285" alt="langs" />
-<img height="165" src="https://streak-stats.demolab.com?user=Epiphany1024&background=F7E9C9&border=8B5A2B&border_radius=14&stroke=8B5A2B&ring=E0A63C&fire=C6543F&currStreakNum=3B2415&currStreakLabel=8B5A2B&sideNums=5C3A21&sideLabels=8B5A2B&dates=9A7A55&card_width=285" alt="streak" />
+<img src="https://img.shields.io/github/last-commit/Epiphany1024/Epiphany1024?label=last%20commit&color=8B5A2B&labelColor=3B2415&style=for-the-badge" alt="last commit" />
+<img src="https://img.shields.io/github/stars/Epiphany1024/Epiphany1024?label=stars&color=8B5A2B&labelColor=3B2415&style=for-the-badge" alt="stars" />
+<img src="https://img.shields.io/github/followers/Epiphany1024?label=followers&color=8B5A2B&labelColor=3B2415&style=for-the-badge" alt="followers" />
+
+<sub>Pulled live from GitHub — edit this page and "last commit" moves by itself.</sub>
 
 </div>
 
@@ -188,11 +190,9 @@ Farming by day, mining by night. That is the loop in Stardew Valley, and roughly
 
 <div align="center">
 
-> "Make it run, then make it right."
->
-> "Skip today, and tomorrow gets heavier."
->
-> "What you plant today only grows tomorrow."
+<i>"Make it run, then make it right."</i><br/>
+<i>"Skip today, and tomorrow gets heavier."</i><br/>
+<i>"What you plant today only grows tomorrow."</i>
 
 </div>
 
@@ -200,7 +200,6 @@ Farming by day, mining by night. That is the loop in Stardew Valley, and roughly
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-gxl2020%40126.com-E0A63C?style=for-the-badge&labelColor=3B2415&logo=minutemailer&logoColor=3B2415)](mailto:gxl2020@126.com)
 [![GitHub](https://img.shields.io/badge/Epiphany1024-8B5A2B?style=for-the-badge&logo=github&logoColor=F5CC72)](https://github.com/Epiphany1024)
 [![Issue](https://img.shields.io/badge/Say%20hi-Issues-8B5A2B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Epiphany1024/Epiphany1024/issues)
 [![Top](https://img.shields.io/badge/Back%20to%20top-3B2415?style=for-the-badge&logo=github&logoColor=F5CC72)](https://github.com/Epiphany1024/Epiphany1024)
@@ -212,5 +211,7 @@ Farming by day, mining by night. That is the loop in Stardew Valley, and roughly
 <a href="https://github.com/settings/appearance"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/moon.svg" width="32" alt="Dark" /></a>
 
 </div>
+
+<div align="center"><sub>Or just write: <a href="mailto:gxl2020@126.com">gxl2020@126.com</a></sub></div>
 
 <div align="center"><sub>✧･ﾟ see you tomorrow — remember to water ･ﾟ✧</sub></div>
