@@ -85,7 +85,9 @@
 
 <p align="right"><a href="https://github.com/Epiphany1024/Epiphany1024/commits/main"><img src="https://img.shields.io/badge/%E7%9C%8B%E7%9C%9F%E5%AE%9E%E6%8F%90%E4%BA%A4-8B5A2B?style=for-the-badge&labelColor=3B2415&logo=git&logoColor=F5CC72" alt="real commits" /></a></p>
 
-## 📈 实时数据
+## 📈 实时数据 · 贡献田块
+
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/farm-contrib.svg" width="100%" alt="近一年贡献田块" />
 
 <div align="center">
 
@@ -93,7 +95,7 @@
 <img src="https://img.shields.io/github/stars/Epiphany1024/Epiphany1024?label=star&color=8B5A2B&labelColor=3B2415&style=for-the-badge" alt="stars" />
 <img src="https://img.shields.io/github/followers/Epiphany1024?label=%E5%85%B3%E6%B3%A8%E8%80%85&color=8B5A2B&labelColor=3B2415&style=for-the-badge" alt="followers" />
 
-<sub>三个数字是 GitHub 现拉的，改完这页，「最近提交」自己就动了。</sub>
+<sub>田块是真的，一格就是一天；三个数字是 GitHub 现拉的。荒了一年，最近才开始翻土。</sub>
 
 </div>
 

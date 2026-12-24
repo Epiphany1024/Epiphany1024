@@ -85,7 +85,9 @@
 
 <p align="right"><a href="https://github.com/Epiphany1024/Epiphany1024/commits/main"><img src="https://img.shields.io/badge/Real%20commits-8B5A2B?style=for-the-badge&labelColor=3B2415&logo=git&logoColor=F5CC72" alt="real commits" /></a></p>
 
-## 📈 Live data
+## 📈 Live data · contribution field
+
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/farm-contrib.svg" width="100%" alt="contribution field, last 12 months" />
 
 <div align="center">
 
@@ -93,7 +95,7 @@
 <img src="https://img.shields.io/github/stars/Epiphany1024/Epiphany1024?label=stars&color=8B5A2B&labelColor=3B2415&style=for-the-badge" alt="stars" />
 <img src="https://img.shields.io/github/followers/Epiphany1024?label=followers&color=8B5A2B&labelColor=3B2415&style=for-the-badge" alt="followers" />
 
-<sub>Pulled live from GitHub — edit this page and "last commit" moves by itself.</sub>
+<sub>The field is real — one cell is one day. The three numbers are pulled live from GitHub. A whole year fallow; the tilling just started.</sub>
 
 </div>
 
