@@ -51,14 +51,42 @@ $ uptime
 
 ## 🧰 装备栏
 
-| 装备 | 用途 |
-| :-- | :-- |
-| ☕ Java | 主力语言，从「能编译」开始练 |
-| 🐍 Python | 写小脚本，慢慢往「小工具」上靠 |
-| 🌿 Git | 版本管理，正在学提交规范 |
-| 📝 Markdown | 写文档、写这一页 |
-| 🤖 AI 工具 | 查资料、改代码、把活干掉得快一点 |
-| 📚 LeetCode | 当前的练功房 |
+<div align="center">
+
+<kbd>
+<kbd>语言</kbd><br/><br/>
+<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" />
+&nbsp;
+<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" />
+</kbd>
+
+&nbsp;&nbsp;
+
+<kbd>
+<kbd>工具</kbd><br/><br/>
+<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" />
+&nbsp;
+<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code" />
+&nbsp;
+<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" alt="IntelliJ" />
+</kbd>
+
+&nbsp;&nbsp;
+
+<kbd>
+<kbd>正在学</kbd><br/><br/>
+<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" />
+&nbsp;
+<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" />
+&nbsp;
+<img width="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/markdown/markdown-original.svg" alt="Markdown" />
+</kbd>
+
+<br/><br/>
+
+<sub>Java 是主力，Python 是顺手，其余还在「刚装好环境」这个阶段。</sub>
+
+</div>
 
 ## 📊 数据面板
 
@@ -75,6 +103,16 @@ $ uptime
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Epiphany1024&show_icons=true&hide_border=false&border_color=0B2133&border_radius=14&bg_color=20,05090F,0B2133&title_color=22D3EE&text_color=A8C8DE&icon_color=7FE3FF&locale=cn&card_width=285" alt="stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Epiphany1024&layout=compact&hide_border=false&border_color=0B2133&border_radius=14&bg_color=20,05090F,0B2133&title_color=22D3EE&text_color=A8C8DE&locale=cn&card_width=285" alt="langs" />
 <img height="165" src="https://streak-stats.demolab.com?user=Epiphany1024&background=0B2133&border=0B2133&border_radius=14&stroke=22D3EE&ring=22D3EE&fire=7FE3FF&currStreakNum=EAF6FF&currStreakLabel=22D3EE&sideNums=A8C8DE&sideLabels=5B7FA6&dates=5B7FA6&locale=zh_Hans&card_width=285" alt="streak" />
+
+</div>
+
+## 🏅 奖杯墙
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Epiphany1024&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=6&margin-h=6" alt="trophies" />
+
+<sub>现在大多数是灰的，它只看真实提交。每点亮一座，都是自己交出来的。</sub>
 
 </div>
 
@@ -168,6 +206,7 @@ $ uptime
 
 - 🌌 banner 里偶尔会划过一颗流星，等它出现需要一点耐心
 - 🌗 头图来自 `assets/day-night.jpg`，现在已经不怕外链失效
+- 🏅 奖杯墙是自动生成的，只看真实提交，不看你多会说
 - 📊 数据面板里雷达图会呼吸，曲线上的 2026 节点在跳
 - 📡 实时数据条上那排频谱会一直动，是真的在「跳」
 - 🐼 第一版的熊猫 banner 没删，躺在 `assets/banner.svg` 里退役
