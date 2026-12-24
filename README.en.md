@@ -24,18 +24,7 @@
 
 ## 🖥 whoami
 
-```bash
-$ whoami
-Epiphany1024 — equipment sourcing by day, code by night
-
-$ cat status.txt
-[learning]  Java / Python / LeetCode
-[building]  my LeetCode solutions repo
-[offline]   asleep the moment I hit the pillow
-
-$ uptime
-online · occasionally slacking · zero downtime so far
-```
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/terminal-en.svg" width="100%" alt="terminal: whoami" />
 
 <p align="right"><a href="https://github.com/Epiphany1024?tab=repositories"><img src="https://img.shields.io/badge/All%20repos-5b7fa6?style=for-the-badge&labelColor=0b1b2e&logo=github&logoColor=7fe3ff" alt="all repos" /></a></p>
 
@@ -206,6 +195,7 @@ online · occasionally slacking · zero downtime so far
 
 - 🌌 A shooting star crosses the banner now and then — patience required
 - 🌗 The top image lives in `assets/day-night.jpg`; no more dead external link
+- 🖥 The terminal block is `assets/terminal-en.svg`, typed line by line, cursor blinking at the end
 - 🏅 The trophy wall is generated — it only counts real commits, not how well you talk
 - 📊 The radar breathes and the 2026 node keeps pulsing
 - 📡 The spectrum bars on the live header never stop moving
