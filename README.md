@@ -4,8 +4,8 @@
 
 <a href="https://github.com/Epiphany1024/Epiphany1024"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-22d3ee?style=for-the-badge&labelColor=0b1b2e" alt="中文" /></a>
 <a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="https://img.shields.io/badge/EN-5b7fa6?style=for-the-badge&labelColor=0b1b2e" alt="English" /></a>
-<a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/%E4%BA%AE%E8%89%B2-f4f7fb?style=for-the-badge&labelColor=0b1b2e" alt="亮色" /></a>
-<a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/%E6%9A%97%E8%89%B2-0b1b2e?style=for-the-badge&labelColor=22d3ee" alt="暗色" /></a>
+<a href="https://github.com/settings/appearance"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/sun.svg" width="38" alt="亮色" /></a>
+<a href="https://github.com/settings/appearance"><img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/moon.svg" width="38" alt="暗色" /></a>
 
 <br/>
 
@@ -196,6 +196,7 @@
 - 🌌 banner 里偶尔会划过一颗流星，等它出现需要一点耐心
 - 🌗 头图来自 `assets/day-night.jpg`，现在已经不怕外链失效
 - 🖥 终端那一块是自己画的 `assets/terminal.svg`，会一行行打出来，最后光标一直闪
+- ☀️ 顶上那个小太阳和小月亮也是手画的（`assets/sun.svg` / `assets/moon.svg`），它们只是带你去设置里换主题
 - 🏅 奖杯墙是自动生成的，只看真实提交，不看你多会说
 - 📊 数据面板里雷达图会呼吸，曲线上的 2026 节点在跳
 - 📡 实时数据条上那排频谱会一直动，是真的在「跳」
