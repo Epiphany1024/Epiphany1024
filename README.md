@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://aka.doubaocdn.com/s/k8hpzt7VVg" width="100%" alt="白天跑现场 · 晚上写代码" />
+<img src="https://aka.doubaocdn.com/s/nqVlUds5gY" width="100%" alt="白天跑现场 · 晚上写代码" />
 
 <a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/%E2%98%80%EF%B8%8F-%E4%BA%AE%E8%89%B2-f4f7fb?style=for-the-badge&labelColor=0b1b2e" alt="亮色" /></a>
 <a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/%F0%9F%8C%99-%E6%9A%97%E8%89%B2-0b1b2e?style=for-the-badge&labelColor=22d3ee" alt="暗色" /></a>
