@@ -1,3 +1,7 @@
+<div align="right">
+<a href="https://github.com/Epiphany1024/Epiphany1024"><img src="./assets/zh-cyber.svg" width="30" alt="中文" /></a>&nbsp;<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="./assets/en-cyber.svg" width="30" alt="English" /></a>&nbsp;<a href="https://github.com/settings/appearance"><img src="./assets/sun-cyber.svg" width="30" alt="亮色" /></a>&nbsp;<a href="https://github.com/settings/appearance"><img src="./assets/moon-cyber.svg" width="30" alt="暗色" /></a>
+</div>
+
 ### 👋 Hi there
 
 <div align="center">
@@ -131,15 +135,12 @@ The wall counts commits, not talk. So it's fairly empty right now — but every 
 [![Issue](https://img.shields.io/badge/say%20hi-Issues-0891B2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Epiphany1024/Epiphany1024/issues)
 [![Top](https://img.shields.io/badge/back%20to%20top-0B1120?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/Epiphany1024/Epiphany1024)
 
-<br/>
-
-<a href="https://github.com/Epiphany1024/Epiphany1024"><img src="./assets/zh-cyber.svg" width="34" alt="中文" /></a>
-<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="./assets/en-cyber.svg" width="34" alt="English" /></a>
-<a href="https://github.com/settings/appearance"><img src="./assets/sun-cyber.svg" width="34" alt="light" /></a>
-<a href="https://github.com/settings/appearance"><img src="./assets/moon-cyber.svg" width="34" alt="dark" /></a>
-
 </div>
 
 <div align="center"><sub>Or just email me: <a href="mailto:gxl2020@126.com">gxl2020@126.com</a> · Inner Mongolia, China</sub></div>
 
 <div align="center"><sub>✧･ﾟ signal still up, see you tomorrow ･ﾟ✧</sub></div>
+
+<div align="center">
+<img src="./assets/dragon-cyber.svg" width="100%" alt="code dragon swimming in the clouds" />
+</div>
