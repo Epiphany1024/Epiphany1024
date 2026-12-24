@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://aka.doubaocdn.com/s/jofMVRV8Og" width="150" alt="avatar" />
-
 <img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/banner-anime.svg" width="100%" alt="banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=FFB7D5&center=true&vCenter=true&width=620&lines=Slowly+but+surely.;One+small+commit+a+day.;Keep+learning%2C+keep+growing." alt="typing" />
