@@ -1,1 +1,124 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="168" viewBox="0 0 900 168" role="img"><rect width="900" height="168" rx="14" fill="#0E1526"/><rect x="2" y="2" width="896" height="164" rx="12" fill="none" stroke="#22D3EE" stroke-width="1.4" opacity="0.85"/><text x="24" y="28" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC',monospace" font-size="12" letter-spacing="2" fill="#7C8CA8">// 成就矩阵 · ACHIEVEMENTS</text><rect x="24" y="42" width="112" height="106" rx="6" fill="#0A1322" stroke="#22D3EE" stroke-width="1.3"/><rect x="24" y="42" width="112" height="106" rx="6" fill="#22D3EE" opacity="0.07"/><circle cx="80" cy="82" r="15" fill="none" stroke="#22D3EE" stroke-width="2"/><path d="M74 82 l4 5 l9 -10" fill="none" stroke="#22D3EE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="80" y="132" text-anchor="middle" font-family="'Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" fill="#E6F1FF">开张</text><rect x="146" y="42" width="112" height="106" rx="6" fill="#0A1322" stroke="#F472B6" stroke-width="1.3"/><rect x="146" y="42" width="112" height="106" rx="6" fill="#F472B6" opacity="0.07"/><circle cx="202" cy="82" r="15" fill="none" stroke="#F472B6" stroke-width="2"/><path d="M196 82 l4 5 l9 -10" fill="none" stroke="#F472B6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="202" y="132" text-anchor="middle" font-family="'Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" fill="#E6F1FF">第一版主页</text><rect x="268" y="42" width="112" height="106" rx="6" fill="#0A1322" stroke="#A3E635" stroke-width="1.3"/><rect x="268" y="42" width="112" height="106" rx="6" fill="#A3E635" opacity="0.07"/><circle cx="324" cy="82" r="15" fill="none" stroke="#A3E635" stroke-width="2"/><path d="M318 82 l4 5 l9 -10" fill="none" stroke="#A3E635" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="324" y="132" text-anchor="middle" font-family="'Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" fill="#E6F1FF">第一次 commit</text><rect x="390" y="42" width="112" height="106" rx="6" fill="#0A1322" stroke="#FBBF24" stroke-width="1.3"/><rect x="390" y="42" width="112" height="106" rx="6" fill="#FBBF24" opacity="0.07"/><circle cx="446" cy="82" r="15" fill="none" stroke="#FBBF24" stroke-width="2"/><path d="M440 82 l4 5 l9 -10" fill="none" stroke="#FBBF24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="446" y="132" text-anchor="middle" font-family="'Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" fill="#E6F1FF">重新开机</text><rect x="512" y="42" width="112" height="106" rx="6" fill="#0A1322" stroke="#26313F" stroke-width="1.3" opacity="0.8"/><path d="M559 88 v-8 a9 9 0 0 1 18 0 v8" fill="none" stroke="#41505F" stroke-width="2.4"/><rect x="557" y="88" width="22" height="16" rx="3" fill="none" stroke="#41505F" stroke-width="2.2"/><text x="568" y="132" text-anchor="middle" font-family="'Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" fill="#7C8CA8">100 次 commit</text><rect x="634" y="42" width="112" height="106" rx="6" fill="#0A1322" stroke="#26313F" stroke-width="1.3" opacity="0.8"/><path d="M681 88 v-8 a9 9 0 0 1 18 0 v8" fill="none" stroke="#41505F" stroke-width="2.4"/><rect x="679" y="88" width="22" height="16" rx="3" fill="none" stroke="#41505F" stroke-width="2.2"/><text x="690" y="132" text-anchor="middle" font-family="'Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" fill="#7C8CA8">被 star 一次</text><rect x="756" y="42" width="112" height="106" rx="6" fill="#0A1322" stroke="#26313F" stroke-width="1.3" opacity="0.8"/><path d="M803 88 v-8 a9 9 0 0 1 18 0 v8" fill="none" stroke="#41505F" stroke-width="2.4"/><rect x="801" y="88" width="22" height="16" rx="3" fill="none" stroke="#41505F" stroke-width="2.2"/><text x="812" y="132" text-anchor="middle" font-family="'Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11" fill="#7C8CA8">连续 30 天</text><path d="M10 24 L10 10 L24 10 M876 10 L890 10 L890 24 M10 144 L10 158 L24 158 M876 158 L890 158 L890 144" fill="none" stroke="#F472B6" stroke-width="2" stroke-linecap="square"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="264" viewBox="0 0 1200 264" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F1728"/><stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset=".55" stop-color="#A3E635"/><stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".18"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .hdr{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:12px;letter-spacing:2px;fill:#7C8CA8}
+      .cnt{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:11px;letter-spacing:1px;fill:#8FE9FF}
+      .nm{font-family:'Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;font-size:13.5px;text-anchor:middle;fill:#E6F1FF}
+      .cp{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:10.5px;letter-spacing:.6px;text-anchor:middle;fill:#7C8CA8}
+      .nmL{fill:#7C8CA8}
+      .sp{opacity:.85}
+    </style>
+  </defs>
+
+  <rect width="1200" height="264" rx="18" fill="url(#bg)"/>
+  <rect x="1.2" y="1.2" width="1197.6" height="261.6" rx="17" fill="none" stroke="#1E2A44" stroke-width="1.4"/>
+  <ellipse cx="600" cy="70" rx="520" ry="70" fill="url(#halo)"/>
+
+  <text class="hdr" x="34" y="40">// 成就矩阵 · ACHIEVEMENTS</text>
+  <text class="cnt" x="1166" y="40" text-anchor="end">4 / 7 已点亮</text>
+  <rect x="1000" y="48" width="166" height="6" rx="3" fill="#16202F"/>
+  <rect x="1000" y="48" width="95" height="6" rx="3" fill="url(#bar)"/>
+
+  <!-- 1 开张 -->
+  <g>
+    <rect x="43" y="66" width="148" height="178" rx="18" fill="#0A1322" stroke="#22D3EE" stroke-width="1.4"/>
+    <rect x="43" y="66" width="148" height="178" rx="18" fill="#22D3EE" opacity=".06"/>
+    <circle cx="117" cy="122" r="27" fill="#0B1524" stroke="#22D3EE" stroke-width="2"/>
+    <circle cx="117" cy="122" r="20" fill="#22D3EE" opacity=".12"/>
+    <path d="M110 121 L110 143" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M110 121 L128 127 L110 133 Z" fill="#22D3EE"/>
+    <path d="M79 81 L80.9 86.1 L86 88 L80.9 89.9 L79 95 L77.1 89.9 L72 88 L77.1 86.1 Z" fill="#22D3EE" class="sp">
+      <animate attributeName="opacity" values=".9;.25;.9" dur="3.4s" repeatCount="indefinite"/>
+    </path>
+    <g><circle cx="175" cy="88" r="9.5" fill="#22D3EE" opacity=".9"/><path d="M171 88 l3 3.4 l5.4 -6" fill="none" stroke="#061018" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><text class="nm" x="117" y="188">开张</text>
+    <text class="cp" x="117" y="208">2021.10</text>
+  </g>
+
+  <!-- 2 第一版主页 -->
+  <g>
+    <rect x="204" y="66" width="148" height="178" rx="18" fill="#0A1322" stroke="#F472B6" stroke-width="1.4"/>
+    <rect x="204" y="66" width="148" height="178" rx="18" fill="#F472B6" opacity=".06"/>
+    <circle cx="278" cy="122" r="27" fill="#0B1524" stroke="#F472B6" stroke-width="2"/>
+    <circle cx="278" cy="122" r="20" fill="#F472B6" opacity=".12"/>
+    <rect x="265" y="122" width="26" height="20" rx="3.5" fill="none" stroke="#F472B6" stroke-width="2"/>
+    <path d="M265 128.5 L291 128.5" stroke="#F472B6" stroke-width="1.8"/>
+    <circle cx="270" cy="125.2" r="1.3" fill="#F472B6"/>
+    <path d="M240 81 L241.9 86.1 L247 88 L241.9 89.9 L240 95 L238.1 89.9 L233 88 L238.1 86.1 Z" fill="#F472B6" class="sp">
+      <animate attributeName="opacity" values=".9;.25;.9" dur="4.1s" begin=".6s" repeatCount="indefinite"/>
+    </path>
+    <g><circle cx="336" cy="88" r="9.5" fill="#F472B6" opacity=".9"/><path d="M332 88 l3 3.4 l5.4 -6" fill="none" stroke="#061018" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><text class="nm" x="278" y="188">第一版主页</text>
+    <text class="cp" x="278" y="208">GITHUB PAGES</text>
+  </g>
+
+  <!-- 3 第一次 commit -->
+  <g>
+    <rect x="365" y="66" width="148" height="178" rx="18" fill="#0A1322" stroke="#A3E635" stroke-width="1.4"/>
+    <rect x="365" y="66" width="148" height="178" rx="18" fill="#A3E635" opacity=".06"/>
+    <circle cx="439" cy="122" r="27" fill="#0B1524" stroke="#A3E635" stroke-width="2"/>
+    <circle cx="439" cy="122" r="20" fill="#A3E635" opacity=".12"/>
+    <path d="M429 110 L429 134" stroke="#A3E635" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M429 122 C437 122 445 120 449 114" fill="none" stroke="#A3E635" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="429" cy="108" r="3.6" fill="#A3E635"/>
+    <circle cx="429" cy="136" r="3.6" fill="#A3E635"/>
+    <circle cx="450" cy="112" r="3.6" fill="#A3E635"/>
+    <path d="M401 81 L402.9 86.1 L408 88 L402.9 89.9 L401 95 L399.1 89.9 L394 88 L399.1 86.1 Z" fill="#A3E635" class="sp">
+      <animate attributeName="opacity" values=".9;.25;.9" dur="3.8s" begin="1.2s" repeatCount="indefinite"/>
+    </path>
+    <g><circle cx="497" cy="88" r="9.5" fill="#A3E635" opacity=".9"/><path d="M493 88 l3 3.4 l5.4 -6" fill="none" stroke="#061018" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><text class="nm" x="439" y="188">第一次 commit</text>
+    <text class="cp" x="439" y="208">HELLO WORLD</text>
+  </g>
+
+  <!-- 4 重新开机 -->
+  <g>
+    <rect x="526" y="66" width="148" height="178" rx="18" fill="#0A1322" stroke="#FBBF24" stroke-width="1.4"/>
+    <rect x="526" y="66" width="148" height="178" rx="18" fill="#FBBF24" opacity=".06"/>
+    <circle cx="600" cy="122" r="27" fill="#0B1524" stroke="#FBBF24" stroke-width="2"/>
+    <circle cx="600" cy="122" r="20" fill="#FBBF24" opacity=".12"/>
+    <path d="M591 125 A11 11 0 1 0 609 125" fill="none" stroke="#FBBF24" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M600 117 L600 130" stroke="#FBBF24" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M562 81 L563.9 86.1 L569 88 L563.9 89.9 L562 95 L560.1 89.9 L555 88 L560.1 86.1 Z" fill="#FBBF24" class="sp">
+      <animate attributeName="opacity" values=".9;.25;.9" dur="4.6s" begin="1.8s" repeatCount="indefinite"/>
+    </path>
+    <g><circle cx="658" cy="88" r="9.5" fill="#FBBF24" opacity=".9"/><path d="M654 88 l3 3.4 l5.4 -6" fill="none" stroke="#061018" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><text class="nm" x="600" y="188">重新开机</text>
+    <text class="cp" x="600" y="208">2026.12</text>
+  </g>
+
+  <!-- 5 锁 -->
+  <g opacity=".72">
+    <rect x="687" y="66" width="148" height="178" rx="18" fill="#0A1322" stroke="#2C3949" stroke-width="1.4" stroke-dasharray="6 5"/>
+    <circle cx="761" cy="122" r="27" fill="#0B1524" stroke="#33414F" stroke-width="2"/>
+    <path d="M754 130 L754 124 A7 7 0 0 1 768 124 L768 130" fill="none" stroke="#4A5A6B" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="751" y="130" width="20" height="15" rx="3" fill="none" stroke="#4A5A6B" stroke-width="2.2"/>
+    <text class="nm nmL" x="761" y="188">100 次 commit</text>
+    <text class="cp" x="761" y="208">门槛 100 次</text>
+  </g>
+
+  <!-- 6 锁 -->
+  <g opacity=".72">
+    <rect x="848" y="66" width="148" height="178" rx="18" fill="#0A1322" stroke="#2C3949" stroke-width="1.4" stroke-dasharray="6 5"/>
+    <circle cx="922" cy="122" r="27" fill="#0B1524" stroke="#33414F" stroke-width="2"/>
+    <path d="M915 130 L915 124 A7 7 0 0 1 929 124 L929 130" fill="none" stroke="#4A5A6B" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="912" y="130" width="20" height="15" rx="3" fill="none" stroke="#4A5A6B" stroke-width="2.2"/>
+    <text class="nm nmL" x="922" y="188">被 star 一次</text>
+    <text class="cp" x="922" y="208">等第一个 ⭐</text>
+  </g>
+
+  <!-- 7 锁 -->
+  <g opacity=".72">
+    <rect x="1009" y="66" width="148" height="178" rx="18" fill="#0A1322" stroke="#2C3949" stroke-width="1.4" stroke-dasharray="6 5"/>
+    <circle cx="1083" cy="122" r="27" fill="#0B1524" stroke="#33414F" stroke-width="2"/>
+    <path d="M1076 130 L1076 124 A7 7 0 0 1 1090 124 L1090 130" fill="none" stroke="#4A5A6B" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="1073" y="130" width="20" height="15" rx="3" fill="none" stroke="#4A5A6B" stroke-width="2.2"/>
+    <text class="nm nmL" x="1083" y="188">连续 30 天</text>
+    <text class="cp" x="1083" y="208">门槛 30 天</text>
+  </g>
+</svg>
