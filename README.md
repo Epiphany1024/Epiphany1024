@@ -1,15 +1,13 @@
 <div align="center">
 
-<a href="https://github.com/Epiphany1024"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-ff9ecd?style=flat-square" alt="中文" /></a>
-<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="https://img.shields.io/badge/English-33333f?style=flat-square" alt="English" /></a>
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/banner-cyber.svg" width="100%" alt="banner" />
 
-<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/banner-anime.svg" width="100%" alt="banner" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=22D3EE&center=true&vCenter=true&width=620&lines=Hello%2C+world.;One+commit+a+day.;Keep+shipping." alt="typing" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=FFB7D5&center=true&vCenter=true&width=620&lines=Slowly+but+surely.;One+small+commit+a+day.;Keep+learning%2C+keep+growing." alt="typing" />
-
-![visitors](https://komarev.com/ghpvc/?username=Epiphany1024&label=visitors&color=ff9ecd&style=flat-square)
-[![Email](https://img.shields.io/badge/gxl2020%40126.com-ff9ecd?style=flat-square&logo=minutemailer&logoColor=white)](mailto:gxl2020@126.com)
-![Status](https://img.shields.io/badge/status-%E6%85%A2%E6%85%A2%E9%95%BF%E5%A4%A7%E4%B8%AD-a0e7e5?style=flat-square)
+<a href="https://github.com/Epiphany1024"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-22d3ee?style=flat-square&labelColor=0b1b2e" alt="中文" /></a>
+<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="https://img.shields.io/badge/EN-5b7fa6?style=flat-square&labelColor=0b1b2e" alt="English" /></a>
+![visitors](https://komarev.com/ghpvc/?username=Epiphany1024&label=visitors&color=22d3ee&style=flat-square)
+[![Email](https://img.shields.io/badge/gxl2020%40126.com-0b1b2e?style=flat-square&logo=minutemailer&logoColor=22d3ee)](mailto:gxl2020@126.com)
 
 <sub>呼和浩特 · 现场服务 / 工业设备采购 · 自学编程中</sub>
 
@@ -17,38 +15,43 @@
 
 ---
 
-## 🎴 角色卡
+## 🖥 whoami
 
-| 属性 | 设定 |
-| :-- | :-- |
-| **名字** | 天才小熊猫（Epiphany1024） |
-| **职业** | 白天：工业设备采购 / 现场服务<br>夜晚：自学编程的练功人 |
-| **据点** | 呼和浩特 |
-| **类型** | 慢热型 · 长期主义 · 不刷进度条只刷 commit |
-| **装备** | Python · Git · Markdown · AI 辅助工具 |
-| **主线任务** | 把这个账号从「空白页」养成「能看懂的成长记录」 |
-| **弱点** | 一打开短视频就忘了时间（正在克服） |
+```bash
+$ whoami
+天才小熊猫 · 白天跑现场，晚上写代码
 
-## 🌸 技能树
+$ cat status.txt
+[learning]  Python / Git / LeetCode
+[building]  LeetCode 题解仓库
+[offline]   一沾枕头就睡
 
-| 技能 | 熟练度 | 备注 |
+$ uptime
+在线中 · 偶尔摸鱼 · 暂无宕机
+```
+
+## 🎮 角色面板
+
+| 属性 | 数值 | 说明 |
 | :-- | :-- | :-- |
-| 算法 · 力扣 | ▰▰▰▱▱ | 整理题解仓库中 |
-| Python 基础 | ▰▰▱▱▱ | 语法 + 写小脚本 |
-| Git / GitHub | ▰▱▱▱▱ | 刚起步，正在学规范 |
-| 把事拆成步骤 | ▰▰▰▰▱ | 工作里练出来的，算特技 |
+| 体力 STR | ▰▰▰▰▱ | 扛设备练出来的 |
+| 智力 INT | ▰▰▰▱▱ | 正在加载 |
+| 敏捷 DEX | ▰▰▱▱▱ | 手速一般，脑子先到 |
+| 毅力 CON | ▰▰▰▰▱ | 慢，但不停 |
+| 魅力 CHA | ▰▱▱▱▱ | 见光死 (｡•́︿•̀｡) |
 
-> 熟练度是自己估的，不夹带水分 (๑•̀ㅂ•́)و✧
+> 满级不存在，慢慢加点点
 
-## 📜 当前任务
+## 🏆 成就进度
 
-- [x] 建一个能看的主页（就是这一页）
-- [ ] 把 LeetCode 题解仓库按难度整理完
-- [ ] 用 Python 写出第一个真正能用的小工具
-- [ ] 把 `Epiphany.github.io` 做成个人小站
-- [ ] 连续 30 天每天一个 commit
+- [x] 建立一个能看的主页
+- [x] 学会用 Git 提交第一版
+- [ ] 第一个 100 次 commit
+- [ ] 第一个自己写的工具
+- [ ] 第一次被人 star
+- [ ] 连续 30 天不断更
 
-## 🗂 我的小窝
+## 🗂 仓库
 
 | 仓库 | 里面有什么 |
 | :-- | :-- |
@@ -56,42 +59,42 @@
 | [Epiphany.github.io](https://github.com/Epiphany1024/Epiphany.github.io) | 个人主页（GitHub Pages） |
 | [Epiphany1024](https://github.com/Epiphany1024/Epiphany1024) | 就是你现在看的这一页 |
 
-## 📊 一点小数据
+## 📊 数据面板
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Epiphany1024&show_icons=true&hide_border=true&theme=radical&locale=cn&card_width=340" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Epiphany1024&layout=compact&hide_border=true&theme=radical&locale=cn" alt="top langs" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Epiphany1024&show_icons=true&hide_border=true&theme=tokyonight&locale=cn&card_width=340" alt="stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Epiphany1024&layout=compact&hide_border=true&theme=tokyonight&locale=cn" alt="top langs" />
 
-<img src="https://streak-stats.demolab.com?user=Epiphany1024&theme=radical&hide_border=true&locale=zh_Hans&card_width=560" alt="streak" />
+<img src="https://streak-stats.demolab.com?user=Epiphany1024&theme=tokyonight&hide_border=true&locale=zh_Hans&card_width=560" alt="streak" />
 
 </div>
 
-## 💬 今日台词
+## 💬 台词本
 
 <div align="center">
 
-> 「慢慢来，比较快。」
+> 「先跑通，再优化。」
 >
-> 「每天一个 commit，比一次性攒一百个有用。」
+> 「今天不写，明天更难。」
 
 </div>
 
-## 💌 找我最快的方式
+## 📮 联系
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/%E5%86%99%E9%82%AE%E4%BB%B6-gxl2020%40126.com-ff9ecd?style=for-the-badge&logo=minutemailer&logoColor=white)](mailto:gxl2020@126.com)
-[![GitHub](https://img.shields.io/badge/Epiphany1024-33333f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Epiphany1024)
-[![Issue](https://img.shields.io/badge/%E7%95%99%E8%A8%80-Issues-a0e7e5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Epiphany1024/Epiphany1024/issues)
+[![Email](https://img.shields.io/badge/%E5%86%99%E9%82%AE%E4%BB%B6-gxl2020%40126.com-22d3ee?style=for-the-badge&labelColor=0b1b2e&logo=minutemailer&logoColor=22d3ee)](mailto:gxl2020@126.com)
+[![GitHub](https://img.shields.io/badge/Epiphany1024-0b1b2e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Epiphany1024)
+[![Issue](https://img.shields.io/badge/%E7%95%99%E8%A8%80-Issues-5b7fa6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Epiphany1024/Epiphany1024/issues)
 
 </div>
 
-## 🥚 隐藏要素
+## 🥚 彩蛋
 
-- 🌸 banner 里的樱花真的在飘，盯着看五秒能接住一片
-- 🐼 上一版的熊猫没走，在仓库 `assets/banner.svg` 里待机
-- 🍬 在 [Issues](https://github.com/Epiphany1024/Epiphany1024/issues) 随便说句话，我会认真回
-- 🌙 月亮旁边那圈光会呼吸，不信刷新一次
+- 🌌 banner 里偶尔会划过一颗流星，等它出现需要一点耐心
+- 🐼 第一版的熊猫 banner 没删，躺在 `assets/banner.svg` 里退役
+- 🍬 在 [Issues](https://github.com/Epiphany1024/Epiphany1024/issues) 说句话，我会认真回
+- 🎧 抗不住的时候就合上电脑，明天再来
 
-<div align="center"><sub>✧･ﾟ 一日一歩 · 慢慢变强 ･ﾟ✧</sub></div>
+<div align="center"><sub>✧･ﾟ keep shipping ･ﾟ✧</sub></div>
