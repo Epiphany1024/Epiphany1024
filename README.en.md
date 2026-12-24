@@ -165,6 +165,20 @@
 | [Epiphany.github.io](https://github.com/Epiphany1024/Epiphany.github.io) | Personal page (GitHub Pages) |
 | [Epiphany1024](https://github.com/Epiphany1024/Epiphany1024) | The page you're reading |
 
+## 🔭 Showcase
+
+<img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/showcase-astroterm.svg" width="100%" alt="astroterm" />
+
+**astroterm** is a real star map that runs in your terminal — pure C, drawing stars, planets and constellations with plain characters, moon phases included.
+
+Not my repo. It's the source I've been picking apart lately, for three things:
+
+- how spherical coordinates get flattened into a character grid
+- how it holds dozens of frames per second in pure text
+- how a CLI should write `--help` and tab completion
+
+<p align="right"><a href="https://github.com/da-luce/astroterm"><img src="https://img.shields.io/badge/Open%20the%20repo-5b7fa6?style=for-the-badge&labelColor=0b1b2e&logo=github&logoColor=7fe3ff" alt="open repo" /></a></p>
+
 ## 💬 Lines I Live By
 
 <div align="center">
@@ -198,6 +212,7 @@
 - 🌗 The top image lives in `assets/day-night.jpg`; no more dead external link
 - 🖥 The terminal block is `assets/terminal-en.svg` — the Hello，World！！！ title is hand-written, lines typed one by one, cursor blinking at the end
 - ☀️ All six little icons on this page are hand-drawn SVG: `assets/zh.svg`, `assets/en.svg`, `assets/sun.svg`, `assets/moon.svg` — four up top, two in the footer, zero third-party badges
+- 🔭 The star card in the showcase is hand-drawn too, and those three breathing dots are mine, not the original project's
 - 🏅 The trophy wall is generated — it only counts real commits, not how well you talk
 - 📊 The radar breathes and the 2026 node keeps pulsing
 - 📡 The spectrum bars on the live header never stop moving
