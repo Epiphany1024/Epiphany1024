@@ -11,7 +11,7 @@
 
 <img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/banner-cyber.svg" width="100%" alt="banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=22D3EE&center=true&vCenter=true&width=620&lines=Hello%2C+world.;Java+%26+Python.;Keep+shipping." alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=22D3EE&center=true&vCenter=true&width=620&height=90&lines=%3C%2F%3E;%7B%20Epiphany1024%20%7D;Java%20%C2%B7%20Python%20%C2%B7%20LeetCode;printf(%22keep%20shipping%22);" alt="typing" />
 
 ![visitors](https://komarev.com/ghpvc/?username=Epiphany1024&label=visitors&color=22d3ee&style=flat-square)
 [![Email](https://img.shields.io/badge/gxl2020%40126.com-0b1b2e?style=flat-square&logo=minutemailer&logoColor=22d3ee)](mailto:gxl2020@126.com)
