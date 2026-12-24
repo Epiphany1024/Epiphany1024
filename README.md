@@ -55,13 +55,13 @@
 
 [![](./profile-3d-contrib/profile-night-rainbow.svg)](https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/profile-3d-contrib/profile-night-rainbow.svg)
 
-<img src="./assets/contrib-cyber.svg" width="100%" alt="贡献矩阵" />
+<img src="./assets/radial-cyber.svg" width="100%" alt="活跃度环形报告" />
 
 <img src="https://img.shields.io/github/last-commit/Epiphany1024/Epiphany1024?label=%E6%9C%80%E8%BF%91%E6%8F%90%E4%BA%A4&color=0891B2&labelColor=0B1120&style=for-the-badge" alt="last commit" />
 <img src="https://img.shields.io/github/stars/Epiphany1024/Epiphany1024?label=star&color=0891B2&labelColor=0B1120&style=for-the-badge" alt="stars" />
 <img src="https://img.shields.io/github/followers/Epiphany1024?label=%E5%85%B3%E6%B3%A8%E8%80%85&color=0891B2&labelColor=0B1120&style=for-the-badge" alt="followers" />
 
-<sub>上面那张 3D 图是 GitHub Actions 每小时自动跑的，一格一天，真数据；下面那张是我自己画的同一个数据。十九个月没提交，所以整片地都是暗的。</sub>
+<sub>上面那张 3D 图是 GitHub Actions 每小时自动跑的，一格一天，真数据；下面那张是同一批数字的另一张脸：六维进度环。十九个月没提交，所以整片地都是暗的，六维里也有一半是 0。</sub>
 
 </div>
 

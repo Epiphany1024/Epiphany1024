@@ -55,13 +55,13 @@ This page is my practice ground. It isn't finished, and it keeps changing.
 
 [![](./profile-3d-contrib/profile-night-rainbow.svg)](https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/profile-3d-contrib/profile-night-rainbow.svg)
 
-<img src="./assets/contrib-cyber.svg" width="100%" alt="contrib matrix" />
+<img src="./assets/radial-cyber.svg" width="100%" alt="radial report" />
 
 <img src="https://img.shields.io/github/last-commit/Epiphany1024/Epiphany1024?label=last%20commit&color=0891B2&labelColor=0B1120&style=for-the-badge" alt="last commit" />
 <img src="https://img.shields.io/github/stars/Epiphany1024/Epiphany1024?label=star&color=0891B2&labelColor=0B1120&style=for-the-badge" alt="stars" />
 <img src="https://img.shields.io/github/followers/Epiphany1024?label=followers&color=0891B2&labelColor=0B1120&style=for-the-badge" alt="followers" />
 
-<sub>The 3D chart above is generated hourly by GitHub Actions — one cell per day, real data. The one below is the same data drawn by hand. Nineteen months without a commit, so most of the field is dark.</sub>
+<sub>The 3D chart above is generated hourly by GitHub Actions — one cell per day, real data. Below it, the same numbers from another angle: a six-axis progress ring. Nineteen months without a commit, so the field is dark and half the ring is zero.</sub>
 
 </div>
 
