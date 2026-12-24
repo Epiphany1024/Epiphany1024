@@ -40,7 +40,30 @@ $ uptime
 | 毅力 CON | ▰▰▰▰▱ | 慢，但不停 |
 | 魅力 CHA | ▰▱▱▱▱ | 见光死 (｡•́︿•̀｡) |
 
-> 满级不存在，慢慢加点点
+## 🧰 装备栏
+
+| 装备 | 用途 |
+| :-- | :-- |
+| 🐍 Python | 写小脚本，慢慢往「小工具」上靠 |
+| 🌿 Git | 版本管理，正在学提交规范 |
+| 📝 Markdown | 写文档、写这一页 |
+| 🤖 AI 工具 | 查资料、改代码、把活干掉得快一点 |
+| 📚 LeetCode | 当前的练功房 |
+
+## 📊 数据面板
+
+| 📈 概况 | 🧠 语言 | 🔥 连续 |
+| :--: | :--: | :--: |
+| <img height="160" src="https://github-readme-stats.vercel.app/api?username=Epiphany1024&show_icons=true&hide_border=true&theme=tokyonight&locale=cn&card_width=290" alt="stats" /> | <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Epiphany1024&layout=compact&hide_border=true&theme=tokyonight&locale=cn&card_width=290" alt="langs" /> | <img height="160" src="https://streak-stats.demolab.com?user=Epiphany1024&theme=tokyonight&hide_border=true&locale=zh_Hans&card_width=290" alt="streak" /> |
+
+## 📜 年表
+
+| 时间 | 发生了什么 |
+| :-- | :-- |
+| 2021.10 | 注册 GitHub，建了第一个仓库 `Epiphany.github.io` |
+| 2024.02 | 建 LeetCode 仓库，开始刷题 |
+| 2025.05 | 最后一波提交，然后安静了十九个月 |
+| 2026.12 | 重新开张，把主页从头做了一遍 |
 
 ## 🏆 成就进度
 
@@ -51,6 +74,12 @@ $ uptime
 - [ ] 第一次被人 star
 - [ ] 连续 30 天不断更
 
+## 📌 三条规矩
+
+1. 提交前先 `git pull`，不找自己麻烦
+2. 密钥不进仓库，`.env` 一律 ignore
+3. 分支名写清楚，不叫 `test1` `test2`
+
 ## 🗂 仓库
 
 | 仓库 | 里面有什么 |
@@ -58,17 +87,6 @@ $ uptime
 | [LeetCode](https://github.com/Epiphany1024/LeetCode) | 力扣刷题与题解，按难度整理 |
 | [Epiphany.github.io](https://github.com/Epiphany1024/Epiphany.github.io) | 个人主页（GitHub Pages） |
 | [Epiphany1024](https://github.com/Epiphany1024/Epiphany1024) | 就是你现在看的这一页 |
-
-## 📊 数据面板
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Epiphany1024&show_icons=true&hide_border=true&theme=tokyonight&locale=cn&card_width=340" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Epiphany1024&layout=compact&hide_border=true&theme=tokyonight&locale=cn" alt="top langs" />
-
-<img src="https://streak-stats.demolab.com?user=Epiphany1024&theme=tokyonight&hide_border=true&locale=zh_Hans&card_width=560" alt="streak" />
-
-</div>
 
 ## 💬 台词本
 
