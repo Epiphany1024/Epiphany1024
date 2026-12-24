@@ -91,7 +91,7 @@
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Epiphany1024&show_icons=true&hide_border=false&border_color=0B2133&border_radius=14&bg_color=20,05090F,0B2133&title_color=22D3EE&text_color=A8C8DE&icon_color=7FE3FF&card_width=285" alt="stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Epiphany1024&layout=compact&hide_border=false&border_color=0B2133&border_radius=14&bg_color=20,05090F,0B2133&title_color=22D3EE&text_color=A8C8DE&card_width=285" alt="langs" />
-<img height="165" src="https://streak-stats.demolab.com?user=Epiphany1024&background=0B2133&border=0B2133&border_radius=14&stroke=22D3EE&ring=22D3EE&fire=7FE3FF&currStreakNum=EAF6FF&currStreakLabel=22D3EE&sideNums=A8C8DE&sideLabels=5B7FA6&dates=5B7FA6&locale=zh_Hans&card_width=285" alt="streak" />
+<img height="165" src="https://streak-stats.demolab.com?user=Epiphany1024&background=0B2133&border=0B2133&border_radius=14&stroke=22D3EE&ring=22D3EE&fire=7FE3FF&currStreakNum=EAF6FF&currStreakLabel=22D3EE&sideNums=A8C8DE&sideLabels=5B7FA6&dates=5B7FA6&card_width=285" alt="streak" />
 
 </div>
 
