@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://aka.doubaocdn.com/s/k8hpzt7VVg" width="100%" alt="field by day, code by night" />
+<img src="https://aka.doubaocdn.com/s/nqVlUds5gY" width="100%" alt="field by day, code by night" />
 
 <a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/%E2%98%80%EF%B8%8F-Light-f4f7fb?style=for-the-badge&labelColor=0b1b2e" alt="Light" /></a>
 <a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/%F0%9F%8C%99-Dark-0b1b2e?style=for-the-badge&labelColor=22d3ee" alt="Dark" /></a>
