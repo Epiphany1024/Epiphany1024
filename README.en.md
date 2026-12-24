@@ -93,9 +93,9 @@ This page is my practice ground. It isn't finished, and it keeps changing.
 
 ### 🥇 Badges
 
-<img src="./assets/badges-cyber.svg" width="100%" alt="Six hand-made badges: five years on GitHub, LeetCode grinding, Java with coffee, one Python snake, the first Hello World, Hohhot" />
+<img src="./assets/badges-cyber.svg" width="100%" alt="Six hand-made badges: five years on GitHub, LeetCode grinding, Java with coffee, one Python snake, the first Hello World, Inner Mongolia" />
 
-Six badges, all self-issued — nobody had to approve them: five years on GitHub, LeetCode grinding, Java with coffee, one Python snake, the first Hello World, and the coordinates of Hohhot.
+Six badges, all self-issued — nobody had to approve them: five years on GitHub, LeetCode grinding, Java with coffee, one Python snake, the first Hello World, and a yurt for Inner Mongolia.
 
 None were won by luck, none were bought. A few more are still being drawn; I'll hang them up when they're done.
 
