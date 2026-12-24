@@ -1,5 +1,12 @@
 <div align="center">
 
+<img src="https://aka.doubaocdn.com/s/k8hpzt7VVg" width="100%" alt="白天跑现场 · 晚上写代码" />
+
+<a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/%E2%98%80%EF%B8%8F-%E4%BA%AE%E8%89%B2-f4f7fb?style=for-the-badge&labelColor=0b1b2e" alt="亮色" /></a>
+<a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/%F0%9F%8C%99-%E6%9A%97%E8%89%B2-0b1b2e?style=for-the-badge&labelColor=22d3ee" alt="暗色" /></a>
+
+<br/>
+
 <img src="https://raw.githubusercontent.com/Epiphany1024/Epiphany1024/main/assets/banner-cyber.svg" width="100%" alt="banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=22D3EE&center=true&vCenter=true&width=620&lines=Hello%2C+world.;Java+%26+Python.;Keep+shipping." alt="typing" />
@@ -29,12 +36,6 @@ $ cat status.txt
 $ uptime
 在线中 · 偶尔摸鱼 · 暂无宕机
 ```
-
-## 🌗 双面人生
-
-<img src="https://aka.doubaocdn.com/s/nyYa3dJ0iC" width="100%" alt="白天跑现场，晚上写代码" />
-
-<sub>左：白天 · 卡车、设备、扬起来的土；右：夜里 · 屏幕光、咖啡、没跑通的代码。中间那只熊猫负责两边都不翻车。</sub>
 
 ## 🎮 角色面板
 
@@ -160,7 +161,7 @@ $ uptime
 ## 🥚 彩蛋
 
 - 🌌 banner 里偶尔会划过一颗流星，等它出现需要一点耐心
-- 🌗 双面人生那张图里，熊猫抱的本子上没写字，因为文字总是生成歪的
+- 🌗 最上面那张图里，熊猫抱的本子上没写字，因为文字总是生成歪的
 - 📊 数据面板里雷达图会呼吸，曲线上的 2026 节点在跳
 - 📡 实时数据条上那排频谱会一直动，是真的在「跳」
 - 🔘 按钮实验室里的分段控件会自己切换，开关会自己拨，toast 会自己蹦出来
