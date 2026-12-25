@@ -107,6 +107,14 @@
 - 给主页接了 GitHub Actions，每小时把我的贡献画成 3D 图
 - 正在学的：Java 集合与并发、SQL 基础、把现场报表自动化
 
+<div align="center">
+
+<img src="./assets/day-night.jpg" width="78%" alt="左边是白天的工业现场，右边是夜里的书桌与屏幕，中间坐着一只捧着书的小熊猫" />
+
+<sub>左边是白天的现场，右边是夜里的屏幕，中间那只熊猫在看书。</sub>
+
+</div>
+
 ### 🥇 Badges
 
 <img src="./assets/badges-cyber.svg" width="100%" alt="六枚自制徽章：入坑五年、刷题中、咖啡驱动、蟒蛇一条、第一声问候、内蒙古" />
