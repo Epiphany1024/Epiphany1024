@@ -22,35 +22,19 @@
 
 <img src="./assets/char-sheet-en.svg" width="100%" alt="Character sheet: CLASS field service & procurement; ORIGIN Inner Mongolia; FACTION non-CS self-taught; LEVEL day Lv.99 / night Lv.1; STR 88, PATIENCE 92, CAFFEINE 75, MEMORY 4G; skills Loop Porter, Tear Down & Rebuild, Scroll of Mencius; status online by day, invisible by night; gear Java, LeetCode, Mencius, the site toolkit; achievements 1 unlocked, 2 pending" />
 
-<details>
-<summary>Plain text (easy to copy and search)</summary>
-
-- 🦺 CLASS: field service & procurement (side quest: writing bugs, and fixing them)
-- 🍃 ORIGIN: Inner Mongolia (windy; sand gets into the keyboard)
-- 🏷️ FACTION: non-CS, self-taught (start from zero, slowly it clicks)
-- 📈 LEVEL: day Lv.99 (site-walk mode) ｜ night Lv.1 (one problem, from scratch)
-- 📊 ATTRIBUTES: 💪 STR 88 (can carry the gear) ｜ 🧘 PATIENCE 92 (can wait for a build) ｜ 🔋 CAFFEINE 75 (good for a second cup) ｜ 🧠 MEMORY 4G (small, but enough)
-- ✨ SKILLS
-  - Loop Porter: hand the repetitive sheet to a for loop — 0 mana, 0 cooldown. I sit, the machine carries.
-  - Tear Down & Rebuild: take the clumsy way apart, lay it out, put it back. Costs three hours of sleep.
-  - Scroll of Mencius: passive — +10 ATK while the will is being ground.
-- 🌙 STATUS: online by day, invisible by night; debuff: "just one last problem" at 11 p.m.
-- 🎒 GEAR: ☕ Java, one blade ・ 📚 LeetCode, one volume ・ 📖 Mencius, half a scroll ・ 🔧 the site toolkit
-- 🏆 ACHIEVEMENTS
-  - ✅ Handed a repetitive sheet to a loop — the machine obeyed, first time
-  - ⬜ Build something other people actually want to use
-  - 🔒 Hidden 「Earned It」: one day the job title won't need writing down
-- 🌱 Hand the repetitive work to the little loop, again today
-
-</details>
-
 ### 🤗 Welcome
 
->[![](https://img.shields.io/github/stars/Epiphany1024/Epiphany1024?color=22d3ee&logo=github)](https://github.com/Epiphany1024/Epiphany1024)
-[![](https://img.shields.io/github/followers/Epiphany1024?color=f472b6&logo=github)](https://github.com/Epiphany1024?tab=followers)
-[![](https://img.shields.io/badge/LeetCode-solutions-ffa116?logo=leetcode&logoColor=white)](https://github.com/Epiphany1024/LeetCode)
-[![](https://img.shields.io/badge/Email-gxl2020%40126.com-0b1120?logo=minutemailer&logoColor=22d3ee)](mailto:gxl2020@126.com)
-![visitors](https://komarev.com/ghpvc/?username=Epiphany1024&label=visitors&color=0891b2&style=flat)
+<img src="./assets/welcome-cyber-en.svg" width="100%" alt="Welcome: the door is unlocked, come in" />
+
+<div align="center">
+
+[![Profile](https://img.shields.io/badge/profile-Epiphany1024-0891B2?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/Epiphany1024)
+[![Solutions](https://img.shields.io/badge/solutions-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://github.com/Epiphany1024/LeetCode)
+[![Email](https://img.shields.io/badge/email-gxl2020%40126.com-0B1120?style=for-the-badge&logo=minutemailer&logoColor=22D3EE)](mailto:gxl2020@126.com)
+
+<sub>![visitors](https://komarev.com/ghpvc/?username=Epiphany1024&label=visitors&color=0891b2&style=flat-square)</sub>
+
+</div>
 
 ### 🖥 whoami
 
@@ -97,14 +81,16 @@
 
 ### 🏊 More repos
 
-<details open>
-<summary>click to expand ...</summary>
+<img src="./assets/repos-cyber-en.svg" width="100%" alt="Three repos: site 2021.10, LeetCode 2024.02, this page 2026.12" />
 
-| Project | Stars | Forks | Remark |
-| :-- | :-- | :-- | :-- |
-| [LeetCode](https://github.com/Epiphany1024/LeetCode) | ![](https://img.shields.io/github/stars/Epiphany1024/LeetCode?color=22d3ee&logo=github) | ![](https://img.shields.io/github/forks/Epiphany1024/LeetCode?color=f472b6&logo=github) | solutions and notes, sorted by difficulty |
-| [Epiphany.github.io](https://github.com/Epiphany1024/Epiphany.github.io) | ![](https://img.shields.io/github/stars/Epiphany1024/Epiphany.github.io?color=22d3ee&logo=github) | ![](https://img.shields.io/github/forks/Epiphany1024/Epiphany.github.io?color=f472b6&logo=github) | personal site (GitHub Pages) |
-| [Epiphany1024](https://github.com/Epiphany1024/Epiphany1024) | ![](https://img.shields.io/github/stars/Epiphany1024/Epiphany1024?color=22d3ee&logo=github) | ![](https://img.shields.io/github/forks/Epiphany1024/Epiphany1024?color=f472b6&logo=github) | the page you're reading |
+<details>
+<summary>Read them as a timeline</summary>
+
+| When | Repo | In one line |
+| :-- | :-- | :-- |
+| ● 2021.10 | [Epiphany.github.io](https://github.com/Epiphany1024/Epiphany.github.io) | the personal site; the oldest repo, still served by GitHub Pages |
+| ● 2024.02 | [LeetCode](https://github.com/Epiphany1024/LeetCode) | started grinding; solutions stacked by difficulty, one folder each |
+| ● 2026.12 | [Epiphany1024](https://github.com/Epiphany1024/Epiphany1024) | this page, cyberpunk, every asset hand-written SVG |
 
 </details>
 
