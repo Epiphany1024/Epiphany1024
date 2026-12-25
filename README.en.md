@@ -1,3 +1,11 @@
+<div align="center">
+
+<img src="./assets/day-night.jpg" width="100%" alt="Industrial site by day on the left, desk and screen by night on the right, a small panda reading in the middle" />
+
+<sub>Site on the left, screen on the right; the panda in the middle is reading.</sub>
+
+</div>
+
 <div align="right">
 <a href="https://github.com/Epiphany1024/Epiphany1024"><img src="./assets/zh-cyber.svg" width="30" alt="中文" /></a>&nbsp;<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="./assets/en-cyber.svg" width="30" alt="English" /></a>&nbsp;<a href="https://github.com/settings/appearance"><img src="./assets/sun-cyber.svg" width="30" alt="亮色" /></a>&nbsp;<a href="https://github.com/settings/appearance"><img src="./assets/moon-cyber.svg" width="30" alt="暗色" /></a>
 </div>
@@ -106,14 +114,6 @@
 - re-skinned this page from farm style to cyberpunk, every asset drawn as SVG by hand
 - wired GitHub Actions to render my contributions as a 3D chart every hour
 - learning: Java collections and concurrency, SQL basics, automating site reports
-
-<div align="center">
-
-<img src="./assets/day-night.jpg" width="78%" alt="Industrial site by day on the left, desk and screen by night on the right, a small panda reading in the middle" />
-
-<sub>Site on the left, screen on the right; the panda in the middle is reading.</sub>
-
-</div>
 
 ### 🥇 Badges
 
