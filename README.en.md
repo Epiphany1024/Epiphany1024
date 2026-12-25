@@ -107,6 +107,14 @@
 - wired GitHub Actions to render my contributions as a 3D chart every hour
 - learning: Java collections and concurrency, SQL basics, automating site reports
 
+<div align="center">
+
+<img src="./assets/day-night.jpg" width="78%" alt="Industrial site by day on the left, desk and screen by night on the right, a small panda reading in the middle" />
+
+<sub>Site on the left, screen on the right; the panda in the middle is reading.</sub>
+
+</div>
+
 ### 🥇 Badges
 
 <img src="./assets/badges-cyber.svg" width="100%" alt="Six hand-made badges: five years on GitHub, LeetCode grinding, Java with coffee, one Python snake, the first Hello World, Inner Mongolia" />
