@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/day-night.jpg" width="100%" alt="左边是白天的工业现场，右边是夜里的书桌与屏幕，中间坐着一只摧着书的小熊猫" />
+<img src="./assets/day-night.jpg" width="100%" alt="左边是白天的工业现场，右边是夜里的书桌与屏幕，中间坐着一只捧着书的小熊猫" />
 
 <sub>左边是白天的现场，右边是夜里的屏幕，中间那只熊猫在看书。</sub>
 

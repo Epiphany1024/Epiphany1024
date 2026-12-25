@@ -42,9 +42,9 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/trinib/trinib/main/images/terminal.gif" width="52%" alt="A terminal screen: green characters rain down, ASCII draws a maze and a little train trailing balloons" />
+<img src="./assets/term-cyber.svg" width="100%" alt="Night log: 22:10 back home and boot up, 22:41 a for loop takes the repetitive work, 23:20 one problem solved, 00:07 compiled first try, 00:08 fixed by 00:40, 01:02 shut down" />
 
-<sub>Left alone, this machine scribbles on its own screen: first a maze, then a little train trailing balloons.</sub>
+<sub>After hours this machine keeps its own log: hand the repetitive work to a for, solve one problem, argue with the compiler, then shut down. Same script every night.</sub>
 
 <img src="./assets/divider-cyber.svg" width="100%">
 
