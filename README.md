@@ -40,6 +40,16 @@
 
 <img src="./assets/board-cyber.svg" width="100%" alt="whoami" />
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/trinib/trinib/main/images/terminal.gif" width="52%" alt="终端屏幕：绿色字符雨落下来，ASCII 拼出一座迷宫和一列挂满气球的小火车" />
+
+<sub>这台机器一闲下来就在屏幕上爬字：先是一座迷宫，再是一列挂满气球的小火车。</sub>
+
+<img src="./assets/divider-cyber.svg" width="100%">
+
+</div>
+
 ### 🧰 语言工具
 
 [![My Skills](https://skillicons.dev/icons?i=java,python,git,github,vscode,idea,mysql,linux,md,bash,windows)](https://github.com/Epiphany1024)
