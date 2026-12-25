@@ -67,13 +67,13 @@
 
 <img src="./assets/radial-cyber.svg" width="100%" alt="radial report" />
 
-<img src="./assets/activity-recorder.svg" width="100%" alt="Activity recorder: 5 active days in 12 months, current streak 2, longest streak 2, with a 52-week dot grid" />
+<img src="./assets/activity-recorder.svg" width="100%" alt="Activity recorder: 5 active days in 12 months, current streak 2, longest streak 2, with a 52-week grid and a little snake crawling across it" />
 
 <img src="https://img.shields.io/github/last-commit/Epiphany1024/Epiphany1024?label=last%20commit&color=0891B2&labelColor=0B1120&style=for-the-badge" alt="last commit" />
 <img src="https://img.shields.io/github/stars/Epiphany1024/Epiphany1024?label=star&color=0891B2&labelColor=0B1120&style=for-the-badge" alt="stars" />
 <img src="https://img.shields.io/github/followers/Epiphany1024?label=followers&color=0891B2&labelColor=0B1120&style=for-the-badge" alt="followers" />
 
-<sub>The 3D chart above is generated hourly by GitHub Actions — one cell per day, real data. In the middle, the same numbers from another angle: a six-axis progress ring. At the bottom, an activity recorder: active days, streaks, and a 52-week dot grid. It counts public commits only, which is why so few cells are lit — and those nineteen blank months are still on the sheet.</sub>
+<sub>The 3D chart above is generated hourly by GitHub Actions — one cell per day, real data. In the middle, the same numbers from another angle: a six-axis progress ring. At the bottom, an activity recorder: active days, streaks, and a 52-week grid that a little snake crawls across, eating the dots as it passes. It counts public commits only, which is why so few cells are lit — and those nineteen blank months are still on the sheet.</sub>
 
 </div>
 
