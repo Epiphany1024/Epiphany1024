@@ -22,35 +22,19 @@
 
 <img src="./assets/char-sheet.svg" width="100%" alt="角色卡：职业 技术工・现场服务与采购；出生地 内蒙古；阵营 非科班・自学派；等级 白天 Lv.99 / 夜里 Lv.1；属性 体力 88、耐心 92、咖啡抗性 75、内存 4G；技能 循环小搬运、拆了重装、孟子卷・珍藏；状态 白天上线夜里隐身；装备 Java、LeetCode、孟子、现场家什；成就 1 已完成 2 待解锁" />
 
-<details>
-<summary>文字版（方便复制和搜索）</summary>
-
-- 🦺 职业：技术工・现场服务与采购（副业：写小 bug，也修小 bug）
-- 🍃 出生地：内蒙古（风大，键盘缝里也进沙）
-- 🏷️ 阵营：非科班・自学派（从头学起，慢慢就会了）
-- 📈 等级：白天 Lv.99（现场溜达模式）｜夜里 Lv.1（抱着一本题，从头刷）
-- 📊 属性：💪 体力 88（扛得动设备）｜🧘 耐心 92（等得起编译）｜🔋 咖啡抗性 75（够撑到第二杯）｜🧠 内存 4G（小是小，够用就行）
-- ✨ 技能
-  - 「循环小搬运」：重复的表格交给 for，耗蓝 0，冷却 0—— 我坐着，机器替我搬。
-  - 「拆了重装」：笨办法拆开、摆齐、再装回去，代价是三个小时不困。
-  - 「孟子卷・珍藏」：被动心法，苦其心志时，攻击力 +10。
-- 🌙 状态：白天上线，夜里隐身；debuff 是十一点还说「再刷最后一题呀」
-- 🎒 装备：☕ Java 一把、📚 LeetCode 一册、📖 孟子半卷、🔧 现场那套家什
-- 🏆 成就
-  - ✅ 把一张重复的表格交给循环，机器头一回听我使唤
-  - ⬜ 写点别人愿意用的小东西
-  - 🔒 隐藏成就「名副其实」：有一天，名片上那四个字写不写都算数
-- 🌱 今天也把重复的活儿，交给小循环吧
-
-</details>
-
 ### 🤗 欢迎来访
 
->[![](https://img.shields.io/github/stars/Epiphany1024/Epiphany1024?color=22d3ee&logo=github)](https://github.com/Epiphany1024/Epiphany1024)
-[![](https://img.shields.io/github/followers/Epiphany1024?color=f472b6&logo=github)](https://github.com/Epiphany1024?tab=followers)
-[![](https://img.shields.io/badge/LeetCode-%E9%A2%98%E8%A7%A3-ffa116?logo=leetcode&logoColor=white)](https://github.com/Epiphany1024/LeetCode)
-[![](https://img.shields.io/badge/Email-gxl2020%40126.com-0b1120?logo=minutemailer&logoColor=22d3ee)](mailto:gxl2020@126.com)
-![visitors](https://komarev.com/ghpvc/?username=Epiphany1024&label=visitors&color=0891b2&style=flat)
+<img src="./assets/welcome-cyber.svg" width="100%" alt="欢迎来访：门没锁，进来随便逛" />
+
+<div align="center">
+
+[![主页](https://img.shields.io/badge/%E4%B8%BB%E9%A1%B5-Epiphany1024-0891B2?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/Epiphany1024)
+[![题解](https://img.shields.io/badge/%E9%A2%98%E8%A7%A3-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://github.com/Epiphany1024/LeetCode)
+[![写信](https://img.shields.io/badge/%E5%86%99%E4%BF%A1-gxl2020%40126.com-0B1120?style=for-the-badge&logo=minutemailer&logoColor=22D3EE)](mailto:gxl2020@126.com)
+
+<sub>![visitors](https://komarev.com/ghpvc/?username=Epiphany1024&label=visitors&color=0891b2&style=flat-square)</sub>
+
+</div>
 
 ### 🖥 whoami
 
@@ -97,14 +81,16 @@
 
 ### 🏊 更多仓库
 
-<details open>
-<summary>点击展开 ...</summary>
+<img src="./assets/repos-cyber.svg" width="100%" alt="三个仓库：站点 2021.10、LeetCode 2024.02、这一页 2026.12" />
 
-| 项目 | Stars | Forks | 备注 |
-| :-- | :-- | :-- | :-- |
-| [LeetCode](https://github.com/Epiphany1024/LeetCode) | ![](https://img.shields.io/github/stars/Epiphany1024/LeetCode?color=22d3ee&logo=github) | ![](https://img.shields.io/github/forks/Epiphany1024/LeetCode?color=f472b6&logo=github) | 力扣刷题与题解，按难度整理 |
-| [Epiphany.github.io](https://github.com/Epiphany1024/Epiphany.github.io) | ![](https://img.shields.io/github/stars/Epiphany1024/Epiphany.github.io?color=22d3ee&logo=github) | ![](https://img.shields.io/github/forks/Epiphany1024/Epiphany.github.io?color=f472b6&logo=github) | 个人主页（GitHub Pages） |
-| [Epiphany1024](https://github.com/Epiphany1024/Epiphany1024) | ![](https://img.shields.io/github/stars/Epiphany1024/Epiphany1024?color=22d3ee&logo=github) | ![](https://img.shields.io/github/forks/Epiphany1024/Epiphany1024?color=f472b6&logo=github) | 就是你现在看的这一页 |
+<details>
+<summary>按时间轴看这三个仓库</summary>
+
+| 时间 | 仓库 | 一句话 |
+| :-- | :-- | :-- |
+| ● 2021.10 | [Epiphany.github.io](https://github.com/Epiphany1024/Epiphany.github.io) | 个人主页，最早的仓库，GitHub Pages 一直挂着 |
+| ● 2024.02 | [LeetCode](https://github.com/Epiphany1024/LeetCode) | 开始刷题，题解按难度一题一夹 |
+| ● 2026.12 | [Epiphany1024](https://github.com/Epiphany1024/Epiphany1024) | 就是这一页，赛博朋克版，素材全是手写 SVG |
 
 </details>
 
