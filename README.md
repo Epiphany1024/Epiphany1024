@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/day-night.jpg" width="100%" alt="左边是白天的工业现场，右边是夜里的书桌与屏幕，中间坐着一只捧着书的小熊猫" />
+<img src="./assets/day-night.jpg" width="100%" alt="左边是白天的工业现场，右边是夜里的书桌与屏幕，中间坐着一只摧着书的小熊猫" />
 
 <sub>左边是白天的现场，右边是夜里的屏幕，中间那只熊猫在看书。</sub>
 
@@ -42,9 +42,9 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/trinib/trinib/main/images/terminal.gif" width="52%" alt="终端屏幕：绿色字符雨落下来，ASCII 拼出一座迷宫和一列挂满气球的小火车" />
+<img src="./assets/term-cyber.svg" width="100%" alt="终端日志：22:10 收工开机、22:41 写了个 for 搬走重复活、23:20 刷过一题、00:07 一次编译通过、00:08 改到 00:40、01:02 关机" />
 
-<sub>这台机器一闲下来就在屏幕上爬字：先是一座迷宫，再是一列挂满气球的小火车。</sub>
+<sub>收工以后这台机器会自己记日志：把重复的活交给 for，刷一题，跟编译器磨两句，然后关机。每晚重来一遍。</sub>
 
 <img src="./assets/divider-cyber.svg" width="100%">
 
