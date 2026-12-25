@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=7000&pause=3000&color=22D3EE&center=true&vCenter=true&width=620&height=60&lines=%3C%2F%3E;%E7%99%BD%E5%A4%A9%E5%B9%B2%E6%B4%BB%20%C2%B7%20%E6%99%9A%E4%B8%8A%E5%86%99%E4%BB%A3%E7%A0%81;%E6%85%A2%E4%B8%80%E7%82%B9%E6%B2%A1%E4%BA%8B%EF%BC%8C%E5%88%AB%E4%B8%8B%E7%BA%BF)](https://github.com/Epiphany1024)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=7000&pause=3000&color=22D3EE&center=true&vCenter=true&width=620&height=60&lines=%3C%2F%3E;%E7%99%BD%E5%A4%A9%E5%BF%99%E4%B8%89%E9%A4%90%20%C2%B7%20%E5%A4%9C%E9%87%8C%E6%95%B2%E9%94%AE%E7%9B%98;%E6%85%A2%E4%B8%80%E7%82%B9%E6%B2%A1%E4%BA%8B%EF%BC%8C%E5%88%AB%E4%B8%8B%E7%BA%BF)](https://github.com/Epiphany1024)
 
 <img src="./assets/divider-cyber.svg" width="100%">
 
@@ -14,13 +14,13 @@
 
 <img align='right' src="./assets/day-night.jpg" width="420" />
 
-我不是程序员，至少名片上不是。白天忙的是跟代码无关的活，晚上回住处开电脑，写 Java、刷 LeetCode、改这个主页，两摊子互不打扰。
+我不是程序员，名片上也没有这四个字。白天做的是跟代码无关的事，晚上回屋开灯，写 Java、刷 LeetCode、改这一页。日出各忙各的，入夜各归各位——两不相欠。
 
-我学的东西跟计算机八竿子打不着。第一次觉得写代码有意思，是发现自己能把一段重复的表格整理交给一个循环——那种“原来我可以指挥机器”的感觉，比任何教程都管用。
+我学的东西，跟计算机不沾边。第一次觉得写代码有意思，是能把一段重复的表格交给一个循环：我坐着，它跑着，机器头一回听我使唤。
 
-《孟子·告子下》那段话挺长：“**故天将降大任于斯人也，必先苦其心志，劳其筋骨，饿其体肤，空乏其身，行拂乱其所为，所以动心忍性，曾益其所不能。**”说白了就是：老天要把一件大事交到谁手上，先让他心志受苦、筋骨劳累、饿肚子、手里没钱、做什么都不顺，借这些磨他的性子、长他的本事。我不觉得这是在许诺什么大任，它更像在说一件很土的事——想干成点什么，先得把那些枯燥、费劲、没人愿意接的活扛下来。所以我现在做的也很简单：把手头那些笨办法，一个一个换成代码。
+《孟子·告子下》：“**故天将降大任于斯人也，必先苦其心志，劳其筋骨，饿其体肤，空乏其身，行拂乱其所为，所以动心忍性，曾益其所不能。**”两千多年过去，这话还压手。我不等大任，只把手上那些笨办法，一个一个换成代码。
 
-这个主页就是练习场。它不完美，但它一直在更新。
+这个主页不是作品，是练习场：没有完工那天，只有下一次提交。
 
 ### 🤗 欢迎来访
 
@@ -94,10 +94,6 @@
 ### 🥇 Badges
 
 <img src="./assets/badges-cyber.svg" width="100%" alt="六枚自制徽章：入坑五年、刷题中、咖啡驱动、蟒蛇一条、第一声问候、内蒙古" />
-
-六枚都是自己给自己发的，没等谁批：入坑五年、LeetCode 刷题中、Java 配咖啡、Python 一条蛇、第一声 Hello World，还有一顶内蒙古的蒙古包。
-
-没有一枚是抽奖抽来的，也没有一枚是买的。后面还有几枚在画，画好了再挂上来。
 
 <details>
 <summary>更多（时间线 / 快捷键 / 错误博物馆）</summary>
