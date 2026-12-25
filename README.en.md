@@ -12,15 +12,29 @@
 
 </div>
 
-<img align='right' src="./assets/day-night.jpg" width="420" />
+<img src="./assets/char-sheet-en.svg" width="100%" alt="Character sheet: CLASS field service & procurement; ORIGIN Inner Mongolia; FACTION non-CS self-taught; LEVEL day Lv.99 / night Lv.1; STR 88, PATIENCE 92, CAFFEINE 75, MEMORY 4G; skills Loop Porter, Tear Down & Rebuild, Scroll of Mencius; status online by day, invisible by night; gear Java, LeetCode, Mencius, the site toolkit; achievements 1 unlocked, 2 pending" />
 
-I'm not a programmer — the words aren't on my business card. By day I do work that has nothing to do with code; at night I switch on the lamp, write Java, grind LeetCode, edit this page. Sun up, each to his own; sun down, each to his own — no debts between them.
+<details>
+<summary>Plain text (easy to copy and search)</summary>
 
-What I studied has nothing to do with computers. The first time code felt interesting was handing a repetitive spreadsheet to a loop: I sit, it runs. For once the machine did as it was told.
+- 🦺 CLASS: field service & procurement (side quest: writing bugs, and fixing them)
+- 🍃 ORIGIN: Inner Mongolia (windy; sand gets into the keyboard)
+- 🏷️ FACTION: non-CS, self-taught (start from zero, slowly it clicks)
+- 📈 LEVEL: day Lv.99 (site-walk mode) ｜ night Lv.1 (one problem, from scratch)
+- 📊 ATTRIBUTES: 💪 STR 88 (can carry the gear) ｜ 🧘 PATIENCE 92 (can wait for a build) ｜ 🔋 CAFFEINE 75 (good for a second cup) ｜ 🧠 MEMORY 4G (small, but enough)
+- ✨ SKILLS
+  - Loop Porter: hand the repetitive sheet to a for loop — 0 mana, 0 cooldown. I sit, the machine carries.
+  - Tear Down & Rebuild: take the clumsy way apart, lay it out, put it back. Costs three hours of sleep.
+  - Scroll of Mencius: passive — +10 ATK while the will is being ground.
+- 🌙 STATUS: online by day, invisible by night; debuff: "just one last problem" at 11 p.m.
+- 🎒 GEAR: ☕ Java, one blade ・ 📚 LeetCode, one volume ・ 📖 Mencius, half a scroll ・ 🔧 the site toolkit
+- 🏆 ACHIEVEMENTS
+  - ✅ Handed a repetitive sheet to a loop — the machine obeyed, first time
+  - ⬜ Build something other people actually want to use
+  - 🔒 Hidden 「Earned It」: one day the job title won't need writing down
+- 🌱 Hand the repetitive work to the little loop, again today
 
-Mencius, Gaozi II: “**When heaven is about to lay a great charge on a man, it first tortures his will, wears out his sinews, starves his body, leaves him empty-handed, and crosses whatever he sets out to do — so as to stir his heart, harden his temper, and add to what he could not yet do.**” Two thousand years on, the words still have weight. I'm not waiting for the great charge; I just take the clumsy ways at hand and swap them, one at a time, for code.
-
-This page isn't a work — it's a practice ground. No finish line, only the next commit.
+</details>
 
 ### 🤗 Welcome
 
