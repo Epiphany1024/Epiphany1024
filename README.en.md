@@ -40,6 +40,16 @@
 
 <img src="./assets/board-cyber-en.svg" width="100%" alt="whoami" />
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/trinib/trinib/main/images/terminal.gif" width="52%" alt="A terminal screen: green characters rain down, ASCII draws a maze and a little train trailing balloons" />
+
+<sub>Left alone, this machine scribbles on its own screen: first a maze, then a little train trailing balloons.</sub>
+
+<img src="./assets/divider-cyber.svg" width="100%">
+
+</div>
+
 ### 🧰 Languages & tools
 
 [![My Skills](https://skillicons.dev/icons?i=java,python,git,github,vscode,idea,mysql,linux,md,bash,windows)](https://github.com/Epiphany1024)
