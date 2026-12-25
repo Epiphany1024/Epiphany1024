@@ -1,3 +1,11 @@
+<div align="center">
+
+<img src="./assets/day-night.jpg" width="100%" alt="左边是白天的工业现场，右边是夜里的书桌与屏幕，中间坐着一只捧着书的小熊猫" />
+
+<sub>左边是白天的现场，右边是夜里的屏幕，中间那只熊猫在看书。</sub>
+
+</div>
+
 <div align="right">
 <a href="https://github.com/Epiphany1024/Epiphany1024"><img src="./assets/zh-cyber.svg" width="30" alt="中文" /></a>&nbsp;<a href="https://github.com/Epiphany1024/Epiphany1024/blob/main/README.en.md"><img src="./assets/en-cyber.svg" width="30" alt="English" /></a>&nbsp;<a href="https://github.com/settings/appearance"><img src="./assets/sun-cyber.svg" width="30" alt="亮色" /></a>&nbsp;<a href="https://github.com/settings/appearance"><img src="./assets/moon-cyber.svg" width="30" alt="暗色" /></a>
 </div>
@@ -106,14 +114,6 @@
 - 主页从农场风整页换成赛博朋克，素材全是自己写的 SVG
 - 给主页接了 GitHub Actions，每小时把我的贡献画成 3D 图
 - 正在学的：Java 集合与并发、SQL 基础、把现场报表自动化
-
-<div align="center">
-
-<img src="./assets/day-night.jpg" width="78%" alt="左边是白天的工业现场，右边是夜里的书桌与屏幕，中间坐着一只捧着书的小熊猫" />
-
-<sub>左边是白天的现场，右边是夜里的屏幕，中间那只熊猫在看书。</sub>
-
-</div>
 
 ### 🥇 Badges
 
