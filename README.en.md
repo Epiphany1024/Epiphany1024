@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=7000&pause=3000&color=22D3EE&center=true&vCenter=true&width=620&height=60&lines=%3C%2F%3E;work%20by%20day%2C%20code%20at%20night;slow%20is%20fine%2C%20just%20don%27t%20go%20offline)](https://github.com/Epiphany1024)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=7000&pause=3000&color=22D3EE&center=true&vCenter=true&width=620&height=60&lines=%3C%2F%3E;bread%20by%20day%2C%20code%20by%20night;slow%20is%20fine%2C%20just%20don%27t%20go%20offline)](https://github.com/Epiphany1024)
 
 <img src="./assets/divider-cyber.svg" width="100%">
 
@@ -14,13 +14,13 @@
 
 <img align='right' src="./assets/day-night.jpg" width="420" />
 
-I'm not a programmer — at least not on my business card. My days go to work that has nothing to do with code; at night I open the laptop, write Java, grind LeetCode, and keep editing this page. The two never really mix.
+I'm not a programmer — the words aren't on my business card. By day I do work that has nothing to do with code; at night I switch on the lamp, write Java, grind LeetCode, edit this page. Sun up, each to his own; sun down, each to his own — no debts between them.
 
-My background has nothing to do with computers. The first time code felt interesting was when I realised I could hand a repetitive spreadsheet job to a loop — that "I can actually direct a machine" feeling beats any tutorial.
+What I studied has nothing to do with computers. The first time code felt interesting was handing a repetitive spreadsheet to a loop: I sit, it runs. For once the machine did as it was told.
 
-Mencius (Gaozi II) wrote a long sentence about it: “**When heaven is about to lay a great charge on a man, it first tortures his will, wears out his sinews, starves his body, leaves him empty-handed, and crosses whatever he sets out to do — so as to stir his heart, harden his temper, and add to what he could not yet do.**” In plain words: whoever is handed something big gets his will ground down, his body worn out, his stomach emptied and his plans wrecked first, and that is how the temper is hardened and the ability grows. I don't read it as a promise of greatness. It sounds like something plainer: to get anything done, you first carry the dull, heavy work nobody wants. So what I do is simple — take the clumsy manual ways at hand and replace them, one at a time, with code.
+Mencius, Gaozi II: “**When heaven is about to lay a great charge on a man, it first tortures his will, wears out his sinews, starves his body, leaves him empty-handed, and crosses whatever he sets out to do — so as to stir his heart, harden his temper, and add to what he could not yet do.**” Two thousand years on, the words still have weight. I'm not waiting for the great charge; I just take the clumsy ways at hand and swap them, one at a time, for code.
 
-This page is my practice ground. It isn't finished, and it keeps changing.
+This page isn't a work — it's a practice ground. No finish line, only the next commit.
 
 ### 🤗 Welcome
 
@@ -94,10 +94,6 @@ This page is my practice ground. It isn't finished, and it keeps changing.
 ### 🥇 Badges
 
 <img src="./assets/badges-cyber.svg" width="100%" alt="Six hand-made badges: five years on GitHub, LeetCode grinding, Java with coffee, one Python snake, the first Hello World, Inner Mongolia" />
-
-Six badges, all self-issued — nobody had to approve them: five years on GitHub, LeetCode grinding, Java with coffee, one Python snake, the first Hello World, and a yurt for Inner Mongolia.
-
-None were won by luck, none were bought. A few more are still being drawn; I'll hang them up when they're done.
 
 <details>
 <summary>More (timeline / hotkeys / error museum)</summary>
